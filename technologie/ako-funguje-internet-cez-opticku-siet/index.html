@@ -1,0 +1,1131 @@
+<!doctype html>
+
+<html lang="sk">
+<head>
+<title>Ako funguje internet cez optickú sieť? | NetSpace</title><style id="rocket-critical-css">:root{--blue:#007bff;--indigo:#6610f2;--purple:#6f42c1;--pink:#e83e8c;--red:#dc3545;--orange:#fd7e14;--yellow:#ffc107;--green:#28a745;--teal:#20c997;--cyan:#17a2b8;--white:#fff;--gray:#6c757d;--gray-dark:#343a40;--primary:#007bff;--secondary:#6c757d;--success:#28a745;--info:#17a2b8;--warning:#ffc107;--danger:#dc3545;--light:#f8f9fa;--dark:#343a40;--breakpoint-xs:0;--breakpoint-sm:576px;--breakpoint-md:768px;--breakpoint-lg:992px;--breakpoint-xl:1200px;--font-family-sans-serif:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji";--font-family-monospace:SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace}*,::after,::before{box-sizing:border-box}html{font-family:sans-serif;line-height:1.15;-webkit-text-size-adjust:100%}header,section{display:block}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji";font-size:1rem;font-weight:400;line-height:1.5;color:#212529;text-align:left;background-color:#fff}h1,h4,h6{margin-top:0;margin-bottom:.5rem}p{margin-top:0;margin-bottom:1rem}ul{margin-top:0;margin-bottom:1rem}ul ul{margin-bottom:0}strong{font-weight:bolder}a{color:#007bff;text-decoration:none;background-color:transparent}a:not([href]):not([tabindex]){color:inherit;text-decoration:none}img{vertical-align:middle;border-style:none}svg{overflow:hidden;vertical-align:middle}input{margin:0;font-family:inherit;font-size:inherit;line-height:inherit}input{overflow:visible}::-webkit-file-upload-button{font:inherit;-webkit-appearance:button}h1,h4,h6{margin-bottom:.5rem;font-weight:500;line-height:1.2}h1{font-size:2.5rem}h4{font-size:1.5rem}h6{font-size:1rem}.container{width:100%;padding-right:15px;padding-left:15px;margin-right:auto;margin-left:auto}@media (min-width:576px){.container{max-width:540px}}@media (min-width:768px){.container{max-width:720px}}@media (min-width:992px){.container{max-width:960px}}@media (min-width:1200px){.container{max-width:1140px}}.row{display:-ms-flexbox;display:flex;-ms-flex-wrap:wrap;flex-wrap:wrap;margin-right:-15px;margin-left:-15px}.col-lg-4,.col-lg-8{position:relative;width:100%;padding-right:15px;padding-left:15px}@media (min-width:992px){.col-lg-4{-ms-flex:0 0 33.333333%;flex:0 0 33.333333%;max-width:33.333333%}.col-lg-8{-ms-flex:0 0 66.666667%;flex:0 0 66.666667%;max-width:66.666667%}}.d-flex{display:-ms-flexbox!important;display:flex!important}.align-items-center{-ms-flex-align:center!important;align-items:center!important}html{box-sizing:border-box;-ms-overflow-style:scrollbar}*,::after,::before{box-sizing:inherit}.container{width:100%;padding-right:15px;padding-left:15px;margin-right:auto;margin-left:auto}@media (min-width:576px){.container{max-width:540px}}@media (min-width:768px){.container{max-width:720px}}@media (min-width:992px){.container{max-width:960px}}@media (min-width:1200px){.container{max-width:1140px}}.row{display:-ms-flexbox;display:flex;-ms-flex-wrap:wrap;flex-wrap:wrap;margin-right:-15px;margin-left:-15px}.col-lg-4,.col-lg-8{position:relative;width:100%;padding-right:15px;padding-left:15px}@media (min-width:992px){.col-lg-4{-ms-flex:0 0 33.333333%;flex:0 0 33.333333%;max-width:33.333333%}.col-lg-8{-ms-flex:0 0 66.666667%;flex:0 0 66.666667%;max-width:66.666667%}}.d-flex{display:-ms-flexbox!important;display:flex!important}.align-items-center{-ms-flex-align:center!important;align-items:center!important}:root{--netspace-blue:0,169,224;--netspace-light-blue:0,184,244;--netspace-green:122,184,0;--netspace-light-green:141,212,0;--netspace-cyan:195,0,158;--netspace-light-cyan:217,0,176;--netspace-default:237,28,36;--netspace-head:45,66,85;--netspace-head-light:45,66,85;--netspace-text:100,117,132}@font-face{font-family:'Flexo';src:url(/netspace-navrh/wp-content/themes/netspace/fonts/Flexo-Regular.eot);src:url(/netspace-navrh/wp-content/themes/netspace/fonts/Flexo-Regular.eot?#iefix) format('embedded-opentype'),url(/netspace-navrh/wp-content/themes/netspace/fonts/Flexo-Regular.woff2) format('woff2'),url(/netspace-navrh/wp-content/themes/netspace/fonts/Flexo-Regular.woff) format('woff'),url(/netspace-navrh/wp-content/themes/netspace/fonts/Flexo-Regular.svg#Flexo-Regular) format('svg');font-weight:normal;font-style:normal;font-display:swap}@font-face{font-family:'Flexo';src:url(/netspace-navrh/wp-content/themes/netspace/fonts/Flexo-Black.eot);src:url(/netspace-navrh/wp-content/themes/netspace/fonts/Flexo-Black.eot?#iefix) format('embedded-opentype'),url(/netspace-navrh/wp-content/themes/netspace/fonts/Flexo-Black.woff2) format('woff2'),url(/netspace-navrh/wp-content/themes/netspace/fonts/Flexo-Black.woff) format('woff'),url(/netspace-navrh/wp-content/themes/netspace/fonts/Flexo-Black.svg#Flexo-Black) format('svg');font-weight:900;font-style:normal;font-display:swap}html{min-height:100%}body{margin:0;padding:0;font-family:'Flexo';font-weight:normal;font-size:0.9em;color:rgb(var(--netspace-text));letter-spacing:0.5px;min-height:100%;overflow-x:hidden}a{color:#fff;text-decoration:none}h1,h4{font-weight:bold;color:rgb(var(--netspace-head))}p{font-size:1rem}.p-lr30{padding-left:30px;padding-right:30px}.p-t50{padding-top:50px}header{background:#fff;background-size:120%;width:100%;min-height:100vh}header.page{min-height:120px!important}.ns-top-bar{width:100%;display:block;position:absolute;background:rgb(var(--netspace-head));color:#fff;top:0;padding:0.8em 2em;animation:fadinDown 0.5s;z-index:999}.ns-menu-bar{width:100%;position:absolute;top:70px;color:#fff;padding:0 2em;animation:fadin 0.5s;z-index:999}.ns-logo{float:left;max-width:150px;animation:fadinLeft 0.5s;display:inline-block}.ns-logo img{float:left;width:100%}.slogan{float:left;width:auto}.ns-burger{background:rgb(var(--netspace-cyan));z-index:99;position:fixed;border-radius:50%;display:inline-block;padding:0;width:60px;height:60px;text-align:center;top:3em;right:3em;z-index:9999}.ns-burger-icon{width:50%;height:50%;margin-top:15px;display:inline-block;background:url(/netspace-navrh/wp-content/themes/netspace/img/nav-close.svg) center center;background-size:100%;background-repeat:no-repeat}.ns-burger-icon.active{background:url(/netspace-navrh/wp-content/themes/netspace/img/nav-open.svg) center center}.burger-hide{display:none;animation:fadin 0.2s}#ns_burger_menu{width:100%;min-height:100vh;background:#fff;position:fixed;z-index:9995;top:0;left:0;border-radius:0;transform:all 250s ease-in-out;filter:opacity(0);visibility:hidden}.burger-widget{position:relative;z-index:2}.ontop-menu{padding:0;margin:0;float:left;list-style:none}.ontop-menu li{padding:0;margin:0;float:left;width:100%}.ontop-menu li a,.ontop-menu li.menu-unclickable a{color:rgb(var(--netspace-head));font-size:1rem;text-transform:uppercase;float:left;display:inline-block;font-size:1.4rem;padding:0.2em 1em;float:left;font-weight:bold;width:100%}.ontop-menu li.menu-item-has-children ul.sub-menu{list-style:none;margin:0;padding:0;float:left;width:auto;border-radius:15px;display:none}.ontop-menu li.menu-item-has-children ul.sub-menu li{float:left;margin:0;padding:0;width:100%}.ontop-menu li.menu-item-has-children ul.sub-menu li a{font-weight:normal;padding-left:35px;display:inline-block;float:left;font-size:1rem}.ontop-menu li.menu-item-has-children ul.sub-menu li a:before{content:'';width:15px;height:3px;display:inline-block;position:relative;border-radius:2px;background-color:rgb(var(--netspace-cyan));left:-10px;bottom:3px}.burger-widget.cta-kontakt h6{font-weight:bold;color:rgb(var(--netspace-cyan))}.burger-widget.cta-kontakt ul,.burger-widget.cta-nuo ul.cta-nuo-burger-list{margin:30px 0;padding:0;list-style:none;font-size:1rem}.burger-widget.cta-kontakt ul a{color:rgb(var(--netspace-text))}.burger-widget.cta-nuo ul.cta-nuo-burger-list li{margin-left:14px;padding-left:10px}.burger-widget.cta-nuo .cta-nuo-burger-link{font-size:1rem;display:inline-block;padding:1em;border-radius:30px;background-color:rgb(var(--netspace-cyan))}#ns_burger_menu .c-gray-b{background:#f6f9fb;width:95vh;height:95vh;display:block;position:absolute;border-radius:50%;top:5vh;right:-10vw;z-index:0}.tb-menu{display:inline-block;padding:0;margin:0;float:right;list-style:none;width:auto}.tb-menu li{float:left}.tb-menu li a{padding:0 1em;opacity:0.75}.tb-menu li a i{margin-right:0.5em}.tb-menu li:first-child a,.tb-menu li:last-child a{font-weight:bold;opacity:1}.ns-main-menu{width:auto;float:right;margin-top:2px}.main-menu{display:inline-block;padding:0;margin:0;float:left;list-style:none}.main-menu li{float:left}.main-menu li a,.main-menu li.menu-unclickable a{display:inline-block;text-transform:uppercase;padding:0.8em 1em 0.7em 1em;border:1px solid transparent;border-radius:8px;font-size:1rem;color:rgb(var(--netspace-head))}.main-menu li.menu-item-has-children ul.sub-menu{display:none;position:absolute;max-width:280px;list-style-type:none;margin:0;padding:10px 0 0 0}.main-menu li.menu-item-has-children ul.sub-menu li{float:left;width:100%;display:none;opacity:0}.main-menu li.menu-item-has-children ul.sub-menu li:first-child a{border-top-left-radius:8px;border-top-right-radius:8px}.main-menu li.menu-item-has-children ul.sub-menu li:last-child a{border-bottom-left-radius:8px;border-bottom-right-radius:8px}.main-menu li.menu-item-has-children ul.sub-menu li a{width:100%;display:inline-block;padding:0.8em 1.4em;border:none;background:rgba(var(--netspace-head),1);background:linear-gradient(90deg,rgba(var(--netspace-head),1) 0%,rgba(var(--netspace-head-light),1) 100%);border-radius:0;color:#fff;font-size:1rem;border-top:1px solid #4d6479;position:relative;margin-bottom:-1px}.ns-cta{float:right;margin-left:1em}.ns-cta-menu{display:inline-block;float:left}.ns-cta-menu a{display:inline-block;font-weight:bold;text-transform:uppercase;padding:1em 1.15em 1em 1.15em;border-radius:30px;font-size:1rem;color:rgb(var(--netspace-head))}.ns-cta-menu .nuo-w{float:right;width:60px;min-height:42px;background:url(/netspace-navrh/wp-content/themes/netspace/img/nuo-w.svg) center center;background-repeat:no-repeat;display:none;position:relative;margin-top:-10px;margin-bottom:-10px;margin-left:15px}.ns-cta-menu .nuo-c{display:inline-block;float:right;width:60px;min-height:42px;margin-left:15px;background:url(/netspace-navrh/wp-content/themes/netspace/img/nuo-c.svg) center center;background-repeat:no-repeat;position:relative;margin-top:-10px;margin-bottom:-10px}@media (min-width:1280px){.container{width:100%!important}}@keyframes fadinDown{0%{opacity:0;transform:translateY(-100%);filter:blur(1.5rem)}100%{opacity:1;transform:translateY(0);filter:blur(0)}}@keyframes fadinLeft{0%{opacity:0;transform:translateX(-100%);filter:blur(1.5rem)}100%{opacity:1;transform:translateX(0);filter:blur(0)}}@keyframes fadin{0%{opacity:0;filter:blur(1.5rem)}100%{opacity:1;filter:blur(0)}}.ns-content{animation:fadin 0.5s}.ns-content h1,.ns-content h4,.ns-content h6{margin-bottom:1em}.ns-content ul{margin:3em 0;font-size:1rem}.ns-content ul li{margin:0.5em 0;padding-left:0.5em}.sidebar-item{position:absolute;top:0;left:0;width:95%;height:100%;border-left:2px dashed rgba(var(--netspace-text),0.1);margin-left:20px}.sticky-element{position:-webkit-sticky;position:sticky;top:0;z-index:9000;background:#fff}ul.sticky-menu-side{padding:0 30px;margin:0 0 35px 0;list-style:none!important;background:#fff}ul.sticky-menu-side li{padding:10px 0;margin:0;border-bottom:1px solid #f5f7f9}ul.sticky-menu-side li:last-child{border-bottom:none}ul.sticky-menu-side li a{color:rgb(var(--netspace-text));padding:0 10px;display:inline-block;width:100%}ul.sticky-menu-side li a:before{content:'';width:15px;height:3px;display:inline-block;position:relative;border-radius:2px;background-color:rgb(var(--netspace-cyan));left:-10px;bottom:3px}.side-contact{padding:0 30px 10px 30px;margin-bottom:20px}.side-contact h6{font-weight:bold;color:rgb(var(--netspace-head))}.side-contact .side-contact-list{margin:0 0 20px 0;padding:0}.side-contact .side-contact-list li{margin:0;padding:0}.side-contact .side-contact-list li a{color:rgb(var(--netspace-text))}h4.blog-feed{margin-bottom:1.5em}h4.blog-feed:after{content:'';width:40px;height:3px;border-radius:2px;background:rgb(var(--netspace-cyan));display:block;position:relative;bottom:-5px}.blog-img-desc{float:left;width:100%;margin-bottom:50px}.blog-desc .addtoany_shortcode{float:right}.blog-img-desc .blog-img-wrap{border-radius:15px;width:100%;height:450px;background-position:center center!important;background-size:cover!important}.blog-desc{margin:15px 0}.blog-img-desc .blog-desc ul{float:left;margin:0;padding:0}.blog-img-desc .blog-desc ul li{display:inline-block;float:left;margin:0 20px 0 0;padding:0}.blog-img-desc .blog-desc ul li:first-child{color:rgb(var(--netspace-cyan))}.blog-img-desc .blog-desc ul li:first-child::first-letter{text-transform:uppercase}.blog-img-desc .blog-desc ul li a{color:rgb(var(--netspace-text))}.c-bg-content{position:fixed;width:80vh;height:80vh;top:10vh;left:-10vh;background:transparent;border:100px solid rgba(var(--netspace-head),1);opacity:0.025;border-radius:50%;display:none;z-index:-99}#ns_cta_phone_bottom{width:100%;padding:10px 30px;text-align:center;background-color:#f6f9fb;color:#fff;position:fixed;bottom:0;z-index:9989;display:none;box-shadow:1px 78px 15px -78px rgba(0,0,0,0.35) inset;-webkit-box-shadow:1px 78px 15px -78px rgba(0,0,0,0.35) inset;-moz-box-shadow:1px 78px 15px -78px rgba(0,0,0,0.35) inset}#ns_cta_phone_bottom i{font-size:1rem;color:rgb(var(--netspace-cyan));margin-right:10px}#ns_cta_phone_bottom a{color:rgb(var(--netspace-head));font-weight:bold;font-size:1rem}#cookie-notice{min-width:0px!important;max-width:250px!important;border-radius:15px;left:20px!important;bottom:20px;font-size:12px!important;text-align:left!important}.cookie-notice-container{padding:15px!important;text-align:left!important}#cookie-notice .cn-button{margin:0px!important}.cn-close-icon{top:auto!important;bottom:15px}.cn-button.bootstrap{background-color:rgb(var(--netspace-cyan))!important}@media (max-width:1024px){#cookie-notice{min-width:100%!important;border-radius:0px;left:0!important;bottom:0;font-size:12px!important;text-align:left!important}}@media (max-width:1024px){header{min-height:100vh}.burger-widget.cta-kontakt{display:none}.burger-widget.cta-nuo{display:none}header.page{min-height:30px!important}p{font-size:0.9rem}}@media (max-width:600px){.ns-content{padding-left:10px;padding-right:10px}}@media (max-width:1024px){.ns-top-bar{display:none}}@media (min-width:1024px) and (max-width:1680px){.ns-top-bar .slogan{display:none}}@media (max-width:600px){.ns-cta{display:none}.ns-menu-bar{top:30px}.ns-logo{max-width:100px}.ns-main-menu{display:none}}@media (min-width:600px) and (max-width:1024px){.ns-cta{display:block;margin-right:100px}.ns-main-menu{display:none}.ns-menu-bar{top:30px}}@media (min-width:1024px) and (max-width:1280px){.ns-cta{display:none}.main-menu li a{padding:0.8em 0.3em 0.7em 0.3em}}@media (min-width:1280px) and (max-width:1640px){.main-menu li a{padding:0.8em 0.3em 0.7em 0.3em}}@media (max-width:1024px){.ns-burger{top:1em;right:1em}}@media (max-width:600px){.ns-content h4{font-size:1.4rem}.ns-content h1{font-size:1.8rem}.ns-content ul{margin:2em 0;padding:0 1em;font-size:0.9rem}}@media (max-width:1024px){.blog-img-desc{margin-top:30px}.blog-img-desc .blog-img-wrap{height:250px}.blog-desc .addtoany_shortcode{margin-top:0.5em;float:left}.blog-desc .addtoany_shortcode a span{height:24px!important;width:24px!important}}@media (max-width:1024px){.ns-burger{position:fixed;display:inline-block!important;width:50px;height:50px;top:2em;right:2em;background:rgba(255,255,255,0.7)}.ns-burger-icon.active{background:url(/netspace-navrh/wp-content/themes/netspace/img/nav-open-ns.svg) center center}.ns-burger-icon{margin-top:12px;background:url(/netspace-navrh/wp-content/themes/netspace/img/nav-close-ns.svg) center center}}@media (max-width:600px){.sidebar-item{position:relative;top:auto;left:auto;margin-left:0;width:100%;border-left:none}.sticky-element{position:relative;top:auto;z-index:9000;background:#fff}.side-contact{padding-left:0px;padding-right:0px}h4.blog-feed{font-size:1.4rem}}@media (max-width:600px){.nsphone-hide{display:none}}#cookie-notice{position:fixed;min-width:100%;height:auto;z-index:100000;font-size:13px;letter-spacing:0;line-height:20px;left:0;text-align:center;font-weight:400;font-family:-apple-system,BlinkMacSystemFont,Arial,Roboto,"Helvetica Neue",sans-serif}#cookie-notice,#cookie-notice *{-webkit-box-sizing:border-box;-moz-box-sizing:border-box;box-sizing:border-box}#cookie-notice.cn-animated{-webkit-animation-duration:0.5s!important;animation-duration:0.5s!important;-webkit-animation-fill-mode:both;animation-fill-mode:both}#cookie-notice .cookie-notice-container{display:block}.cn-position-bottom{bottom:0}.cookie-notice-container{padding:15px 30px;text-align:center;width:100%;z-index:2}.cn-close-icon{position:absolute;right:15px;top:50%;margin-top:-10px;width:15px;height:15px;opacity:.5;padding:10px;outline:none}.cn-close-icon:before,.cn-close-icon:after{position:absolute;content:' ';height:15px;width:2px;top:3px;background-color:#fff}.cn-close-icon:before{transform:rotate(45deg)}.cn-close-icon:after{transform:rotate(-45deg)}#cookie-notice .cn-button{margin:0 0 0 10px}.cn-button.bootstrap{font-family:-apple-system,BlinkMacSystemFont,Arial,Roboto,"Helvetica Neue",sans-serif;font-weight:400;font-size:13px;letter-spacing:.25px;line-height:20px;margin:0;text-align:center;text-transform:none;display:inline-block;touch-action:manipulation;white-space:nowrap;outline:none;box-shadow:none;text-shadow:none;border:none;-webkit-border-radius:3px;-moz-border-radius:3px;border-radius:3px;text-decoration:none;padding:8.5px 10px;line-height:1}.cn-button.bootstrap{color:#fff;background:#20C19E}.cn-text-container{margin:0 0 6px 0}.cn-text-container,.cn-buttons-container{display:inline-block}#cookie-notice.cookie-notice-visible.cn-effect-fade{-webkit-animation-name:fadeIn;animation-name:fadeIn}#cookie-notice.cn-effect-fade{-webkit-animation-name:fadeOut;animation-name:fadeOut}@-webkit-keyframes fadeIn{from{opacity:0}to{opacity:1}}@keyframes fadeIn{from{opacity:0}to{opacity:1}}@-webkit-keyframes fadeOut{from{opacity:1}to{opacity:0}}@keyframes fadeOut{from{opacity:1}to{opacity:0}}@media all and (max-width:900px){.cookie-notice-container #cn-notice-text{display:block}.cookie-notice-container #cn-notice-buttons{display:block}#cookie-notice .cn-button{margin:0 5px 5px 5px}}@media all and (max-width:480px){.cookie-notice-container{padding:15px 25px}}.addtoany_list{display:inline;line-height:16px}.addtoany_list a{border:0;box-shadow:none;display:inline-block;font-size:16px;padding:0 4px;vertical-align:middle}.addtoany_list a span{display:inline-block;float:none}.addtoany_list.a2a_kit_size_32 a{font-size:32px}.addtoany_list.a2a_kit_size_32 a:not(.addtoany_special_service)>span{height:32px;line-height:32px;width:32px}.addtoany_list a:not(.addtoany_special_service)>span{border-radius:4px;display:inline-block;opacity:1}.wpcf7 form .wpcf7-response-output{margin:2em 0.5em 1em;padding:0.2em 1em;border:2px solid #00a0d2}.wpcf7 form.init .wpcf7-response-output{display:none}</style>
+
+    <meta charset="utf-8">
+
+    
+    <meta name="description" content="">
+    <meta name="author" content="uniqino">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+   
+    <link rel="preload" href="/netspace-navrh/wp-content/themes/netspace/fonts/Flexo-Regular.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/netspace-navrh/wp-content/themes/netspace/fonts/Flexo-Black.woff2" as="font" type="font/woff2" crossorigin>
+	
+	<script>var wpa_hidden_field = "<span class='wpa_hidden_field' style='display:none;height:0;width:0;'><input type='text' name='rnjyxp4564' value='1' /></span>"; var wpa_add_test = "no";</script>
+<!-- Search Engine Optimization by Rank Math - https://s.rankmath.com/home -->
+<meta name="description" content="Často počujete slovné spojenia „optický internet“ alebo „optická sieť“ a&nbsp;neviete čo znamenajú? Jedná sa o&nbsp;najmodernejšiu technológiu na prenos dát,"/>
+<meta name="robots" content="noindex, nofollow"/>
+<link rel="canonical" href="https://www.netspace.sk/technologie/ako-funguje-internet-cez-opticku-siet/" />
+<meta property="og:locale" content="sk_SK">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Ako funguje internet cez optickú sieť? | NetSpace">
+<meta property="og:description" content="Často počujete slovné spojenia „optický internet“ alebo „optická sieť“ a&nbsp;neviete čo znamenajú? Jedná sa o&nbsp;najmodernejšiu technológiu na prenos dát,">
+<meta property="og:url" content="https://www.netspace.sk/technologie/ako-funguje-internet-cez-opticku-siet/">
+<meta property="og:site_name" content="NetSpace">
+<meta property="article:section" content="Technológie">
+<meta property="og:updated_time" content="2021-05-21T09:35:45+02:00">
+<meta property="og:image" content="https://www.netspace.sk/wp-content/uploads/ako-funguje-opticky-internet-netspace.jpg">
+<meta property="og:image:secure_url" content="https://www.netspace.sk/wp-content/uploads/ako-funguje-opticky-internet-netspace.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="847">
+<meta property="og:image:alt" content="Ako funguje optický internet | NetSpace Blog">
+<meta property="og:image:type" content="image/jpeg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ako funguje internet cez optickú sieť? | NetSpace">
+<meta name="twitter:description" content="Často počujete slovné spojenia „optický internet“ alebo „optická sieť“ a&nbsp;neviete čo znamenajú? Jedná sa o&nbsp;najmodernejšiu technológiu na prenos dát,">
+<meta name="twitter:image" content="https://www.netspace.sk/wp-content/uploads/ako-funguje-opticky-internet-netspace.jpg">
+<script type="application/ld+json" class="rank-math-schema">{"@context":"https://schema.org","@graph":[{"@type":"Place","@id":"https://www.netspace.sk/#place","geo":{"@type":"GeoCoordinates","latitude":"48.544713831056086","longitude":" 19.40924744094876"},"hasMap":"https://www.google.com/maps/search/?api=1&amp;query=48.544713831056086, 19.40924744094876","address":{"@type":"PostalAddress","streetAddress":"Obrancov mieru 3173/13","addressLocality":"Detva","postalCode":"96212","addressCountry":"Slovensko"}},{"@type":"Organization","@id":"https://www.netspace.sk/#organization","name":"NetSpace s.r.o.","url":"https://netspace.sk","email":"recepcia@netspace.sk","address":{"@type":"PostalAddress","streetAddress":"Obrancov mieru 3173/13","addressLocality":"Detva","postalCode":"96212","addressCountry":"Slovensko"},"logo":{"@type":"ImageObject","@id":"https://www.netspace.sk/#logo","url":"https://www.netspace.sk/wp-content/uploads/2021/05/netspace.png","caption":"NetSpace s.r.o.","inLanguage":"sk-SK"},"contactPoint":[{"@type":"ContactPoint","telephone":"+421 45 290 15 15","contactType":"customer support"}],"location":{"@id":"https://www.netspace.sk/#place"}},{"@type":"WebSite","@id":"https://www.netspace.sk/#website","url":"https://www.netspace.sk","name":"NetSpace s.r.o.","publisher":{"@id":"https://www.netspace.sk/#organization"},"inLanguage":"sk-SK"},{"@type":"ImageObject","@id":"https://www.netspace.sk/wp-content/uploads/ako-funguje-opticky-internet-netspace.jpg","url":"https://www.netspace.sk/wp-content/uploads/ako-funguje-opticky-internet-netspace.jpg","width":"1200","height":"847","caption":"Ako funguje optick\u00fd internet | NetSpace Blog","inLanguage":"sk-SK"},{"@type":"BreadcrumbList","@id":"https://www.netspace.sk/technologie/ako-funguje-internet-cez-opticku-siet/#breadcrumb","itemListElement":[{"@type":"ListItem","position":"1","item":{"@id":"https://www.netspace.sk","name":"\u00davod"}},{"@type":"ListItem","position":"2","item":{"@id":"https://www.netspace.sk/./technologie/","name":"Technol\u00f3gie"}},{"@type":"ListItem","position":"3","item":{"@id":"https://www.netspace.sk/technologie/ako-funguje-internet-cez-opticku-siet/","name":"Ako funguje internet cez optick\u00fa sie\u0165?"}}]},{"@type":"Person","@id":"https://www.netspace.sk/author/netspace/","name":"netspace","image":{"@type":"ImageObject","@id":"https://secure.gravatar.com/avatar/906939c12f722e27fe03fd954afa66c3910e9a2e7c9ba24063fe44908a8142b8?s=96&amp;d=mm&amp;r=g","url":"https://secure.gravatar.com/avatar/906939c12f722e27fe03fd954afa66c3910e9a2e7c9ba24063fe44908a8142b8?s=96&amp;d=mm&amp;r=g","caption":"netspace","inLanguage":"sk-SK"},"worksFor":{"@id":"https://www.netspace.sk/#organization"}},{"@type":"WebPage","@id":"https://www.netspace.sk/technologie/ako-funguje-internet-cez-opticku-siet/#webpage","url":"https://www.netspace.sk/technologie/ako-funguje-internet-cez-opticku-siet/","name":"Ako funguje internet cez optick\u00fa sie\u0165? | NetSpace","datePublished":"2021-05-15T10:19:45+02:00","dateModified":"2021-05-21T09:35:45+02:00","author":{"@id":"https://www.netspace.sk/author/netspace/"},"isPartOf":{"@id":"https://www.netspace.sk/#website"},"primaryImageOfPage":{"@id":"https://www.netspace.sk/wp-content/uploads/ako-funguje-opticky-internet-netspace.jpg"},"inLanguage":"sk-SK","breadcrumb":{"@id":"https://www.netspace.sk/technologie/ako-funguje-internet-cez-opticku-siet/#breadcrumb"}},{"@type":"BlogPosting","headline":"Ako funguje internet cez optick\u00fa sie\u0165? | NetSpace","datePublished":"2021-05-15T10:19:45+02:00","dateModified":"2021-05-21T09:35:45+02:00","author":{"@type":"Person","name":"netspace"},"publisher":{"@id":"https://www.netspace.sk/#organization"},"description":"\u010casto po\u010dujete slovn\u00e9 spojenia \u201eoptick\u00fd internet\u201c alebo \u201eoptick\u00e1 sie\u0165\u201c a&nbsp;neviete \u010do znamenaj\u00fa? Jedn\u00e1 sa o&nbsp;najmodernej\u0161iu technol\u00f3giu na prenos d\u00e1t,","name":"Ako funguje internet cez optick\u00fa sie\u0165? | NetSpace","@id":"https://www.netspace.sk/technologie/ako-funguje-internet-cez-opticku-siet/#richSnippet","isPartOf":{"@id":"https://www.netspace.sk/technologie/ako-funguje-internet-cez-opticku-siet/#webpage"},"image":{"@id":"https://www.netspace.sk/wp-content/uploads/ako-funguje-opticky-internet-netspace.jpg"},"inLanguage":"sk-SK","mainEntityOfPage":{"@id":"https://www.netspace.sk/technologie/ako-funguje-internet-cez-opticku-siet/#webpage"}}]}</script>
+<!-- /Rank Math WordPress SEO plugin -->
+
+<link href='https://fonts.gstatic.com' crossorigin rel='preconnect' />
+<link rel="alternate" type="application/rss+xml" title="RSS kanál komentárov webu NetSpace &raquo; ku článku Ako funguje internet cez optickú sieť?" href="https://www.netspace.sk/technologie/ako-funguje-internet-cez-opticku-siet/feed/" />
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{word-wrap:normal!important;border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style*=border-color]){border-style:solid}html :where([style*=border-top-color]){border-top-style:solid}html :where([style*=border-right-color]){border-right-style:solid}html :where([style*=border-bottom-color]){border-bottom-style:solid}html :where([style*=border-left-color]){border-left-style:solid}html :where([style*=border-width]){border-style:solid}html :where([style*=border-top-width]){border-top-style:solid}html :where([style*=border-right-width]){border-right-style:solid}html :where([style*=border-bottom-width]){border-bottom-style:solid}html :where([style*=border-left-width]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
+
+/*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
+</style>
+<style id="wp-block-heading-inline-css">
+h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-background,h3:where(.wp-block-heading).has-background,h4:where(.wp-block-heading).has-background,h5:where(.wp-block-heading).has-background,h6:where(.wp-block-heading).has-background{padding:1.25em 2.375em}h1.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h1.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h2.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h2.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h3.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h3.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h4.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h4.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h5.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h5.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h6.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h6.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]){rotate:180deg}
+/*# sourceURL=/wp-includes/blocks/heading/style.min.css */
+</style>
+<style id="wp-block-list-inline-css">
+ol,ul{box-sizing:border-box}:root :where(.wp-block-list.has-background){padding:1.25em 2.375em}
+/*# sourceURL=/wp-includes/blocks/list/style.min.css */
+</style>
+<style id="wp-block-paragraph-inline-css">
+.is-small-text{font-size:.875em}.is-regular-text{font-size:1em}.is-large-text{font-size:2.25em}.is-larger-text{font-size:3em}.has-drop-cap:not(:focus):first-letter{float:left;font-size:8.4em;font-style:normal;font-weight:100;line-height:.68;margin:.05em .1em 0 0;text-transform:uppercase}body.rtl .has-drop-cap:not(:focus):first-letter{float:none;margin-left:.1em}p.has-drop-cap.has-background{overflow:hidden}:root :where(p.has-background){padding:1.25em 2.375em}:where(p.has-text-color:not(.has-link-color)) a{color:inherit}p.has-text-align-left[style*="writing-mode:vertical-lr"],p.has-text-align-right[style*="writing-mode:vertical-rl"]{rotate:180deg}
+/*# sourceURL=/wp-includes/blocks/paragraph/style.min.css */
+</style>
+<style id="wp-block-spacer-inline-css">
+.wp-block-spacer{clear:both}
+/*# sourceURL=/wp-includes/blocks/spacer/style.min.css */
+</style>
+
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link data-minify="1" rel='preload'  href='/netspace-navrh/wp-content/cache/min/1/wp-content/plugins/honeypot/includes/css/wpa-bbd08c9f484b21952871f9b74bd7e5f4.css' data-rocket-async="style" as="style" onload="this.onload=null;this.rel='stylesheet'" media='all' />
+<link rel='preload'  href='/netspace-navrh/wp-content/plugins/complianz-gdpr/assets/css/cookieblocker.min.css?ver=6.1.2-b-modified-1702392489' data-rocket-async="style" as="style" onload="this.onload=null;this.rel='stylesheet'" media='all' />
+<link rel='preload'  href='/netspace-navrh/wp-content/themes/netspace/css/bootstrap.min.css?ver=1-b-modified-1702392494' data-rocket-async="style" as="style" onload="this.onload=null;this.rel='stylesheet'" media='all' />
+<link rel='preload'  href='/netspace-navrh/wp-content/themes/netspace/css/bootstrap-grid.min.css?ver=1-b-modified-1702392494' data-rocket-async="style" as="style" onload="this.onload=null;this.rel='stylesheet'" media='all' />
+<link data-minify="1" rel='preload'  href='/netspace-navrh/wp-content/cache/min/1/wp-content/themes/netspace/style-5676b15ca5bbb9daa5d07f63924ff29c.css' data-rocket-async="style" as="style" onload="this.onload=null;this.rel='stylesheet'" media='all' />
+<link data-minify="1" rel='preload'  href='/netspace-navrh/wp-content/cache/min/1/wp-content/themes/netspace/responsive-7fbec33713a922aeb73d45474d35a214.css' data-rocket-async="style" as="style" onload="this.onload=null;this.rel='stylesheet'" media='all' />
+<link data-minify="1" rel='preload'  href='/netspace-navrh/wp-content/cache/min/1/wp-content/plugins/simple-lightbox/client/css/app-6a8e53c872371d6af73eb26516a625b1.css' data-rocket-async="style" as="style" onload="this.onload=null;this.rel='stylesheet'" media='all' />
+<link rel='preload'  href='/netspace-navrh/wp-content/plugins/add-to-any/addtoany.min.css?ver=1.15-b-modified-1702392482' data-rocket-async="style" as="style" onload="this.onload=null;this.rel='stylesheet'" media='all' />
+<script   id="jquery-core-js" src="/netspace-navrh/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
+<script  type="text/plain" data-service="addtoany" data-category="marketing"  id="addtoany-js" src="/netspace-navrh/wp-content/plugins/add-to-any/addtoany.min.js?ver=1.1-b-modified-1702392482"></script>
+<link rel="https://api.w.org/" href="https://www.netspace.sk/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://www.netspace.sk/wp-json/wp/v2/posts/341" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://www.netspace.sk/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 7.0.4" />
+<link rel='shortlink' href='/netspace-navrh/?p=341' />
+
+<script type="text/plain" data-service="addtoany" data-category="marketing" data-cfasync="false">
+window.a2a_config=window.a2a_config||{};a2a_config.callbacks=[];a2a_config.overlays=[];a2a_config.templates={};a2a_localize = {
+	Share: "Share",
+	Save: "Save",
+	Subscribe: "Subscribe",
+	Email: "Email",
+	Bookmark: "Bookmark",
+	ShowAll: "Show all",
+	ShowLess: "Show less",
+	FindServices: "Find service(s)",
+	FindAnyServiceToAddTo: "Instantly find any service to add to",
+	PoweredBy: "Powered by",
+	ShareViaEmail: "Share via email",
+	SubscribeViaEmail: "Subscribe via email",
+	BookmarkInYourBrowser: "Bookmark in your browser",
+	BookmarkInstructions: "Press Ctrl+D or \u2318+D to bookmark this page",
+	AddToYourFavorites: "Add to your favorites",
+	SendFromWebOrProgram: "Send from any email address or email program",
+	EmailProgram: "Email program",
+	More: "More&#8230;",
+	ThanksForSharing: "Thanks for sharing!",
+	ThanksForFollowing: "Thanks for following!"
+};
+
+(function(d,s,a,b){a=d.createElement(s);b=d.getElementsByTagName(s)[0];a.async=1;a.src="https://static.addtoany.com/menu/page.js";b.parentNode.insertBefore(a,b);})(document,"script");
+</script>
+<script>document.createElement( "picture" );if(!window.HTMLPictureElement && document.addEventListener) {window.addEventListener("DOMContentLoaded", function() {var s = document.createElement("script");s.src = "/netspace-navrh/wp-content/plugins/webp-express/js/picturefill.min.js";document.body.appendChild(s);});}</script><style>.cmplz-hidden{display:none!important;}</style><link rel="icon" href="/netspace-navrh/wp-content/uploads/cropped-netspace_favicon_512x512-32x32.png" sizes="32x32" />
+<link rel="icon" href="/netspace-navrh/wp-content/uploads/cropped-netspace_favicon_512x512-192x192.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="/netspace-navrh/wp-content/uploads/cropped-netspace_favicon_512x512-180x180.png" />
+<meta name="msapplication-TileImage" content="https://www.netspace.sk/wp-content/uploads/cropped-netspace_favicon_512x512-270x270.png" />
+<style id="wp-custom-css">
+
+.suhlas-text {
+	font-size:0.8em;
+	line-height: 1.3;
+}
+
+.acceptance-suhlas .wpcf7-list-item {
+	margin:0;
+}
+
+.side-widget .contact-form .suhlas-text, .side-widget .contact-form .acceptance-suhlas {
+	color:#fff;
+}
+
+#cmplz-document {
+	max-width:100%;
+}
+
+#cmplz-manage-consent .cmplz-manage-consent {
+-webkit-box-shadow: 0 5px 30px 0 rgb(214 215 216 / 57%) !important; 
+box-shadow: 0 5px 30px 0 rgb(214 215 216 / 57%) !important;
+	z-index:159999 !important;
+}
+
+.cmplz-cookiebanner {
+	z-index:189999 !important;	
+}
+
+#wp-chatbot-board-container .wp-chatbot-header #wp-chatbot-desktop-reload .fa.fa-refresh, #wp-chatbot-board-container .wp-chatbot-header #wp-chatbot-desktop-close .fa.fa-times { color: #ffffff !important; }
+
+#wp-chatbot-notification-container {display:none !important;}
+
+@media (max-width:1024px) {
+	
+#wp-chatbot-chat-container {z-index:179999 !important;width:50%;}
+	
+.wp-chatbot-mobile-full-screen .wp-chatbot-board-container {width:100vw;}
+}
+
+@media (max-width: 768px) {
+#cmplz-manage-consent .cmplz-manage-consent {
+    display: unset !important;
+    bottom: -13px !important;
+	right:15px !important;
+	font-size:11px;
+}
+	
+#cmplz-manage-consent .cmplz-manage-consent {
+    height: 35px !important;
+    width: 35px;
+    border-radius: 50% !important;
+    min-width: unset !important;
+    box-sizing: content-box;
+    bottom: 55px !important;
+}	
+	
+}
+
+.ns-content ul.dot li {
+	position:relative;
+}
+
+.ns-content ul.dot li::marker {
+	content:''
+}
+
+.ns-content ul.dot li:before { 
+	content:'•';
+	font-size:1.6rem;
+	position:absolute !important;
+	top:-7px;
+	left:-12px;
+	color: rgb(195, 0, 158);
+}
+
+.side-nuo-price {
+	top:20px;
+}
+
+
+.ns-content ol li {
+	padding-left:10px;
+	position:relative;
+}
+
+.ns-content ol li::marker {
+	color:#fff;
+}
+
+.ns-content ol li:before {
+	content:'';
+	display:flex;
+	width:28px;
+	height:28px;
+	border-radius:50%;
+	background: rgb(var(--netspace-cyan));
+	position:absolute;
+	left:-28px;
+	top:-4px;
+	z-index:-10;
+}
+</style>
+<noscript><style id="rocket-lazyload-nojs-css">.rll-youtube-player, [data-lazy-src]{display:none !important;}</style></noscript><script>
+/*! loadCSS rel=preload polyfill. [c]2017 Filament Group, Inc. MIT License */
+(function(w){"use strict";if(!w.loadCSS){w.loadCSS=function(){}}
+var rp=loadCSS.relpreload={};rp.support=(function(){var ret;try{ret=w.document.createElement("link").relList.supports("preload")}catch(e){ret=!1}
+return function(){return ret}})();rp.bindMediaToggle=function(link){var finalMedia=link.media||"all";function enableStylesheet(){link.media=finalMedia}
+if(link.addEventListener){link.addEventListener("load",enableStylesheet)}else if(link.attachEvent){link.attachEvent("onload",enableStylesheet)}
+setTimeout(function(){link.rel="stylesheet";link.media="only x"});setTimeout(enableStylesheet,3000)};rp.poly=function(){if(rp.support()){return}
+var links=w.document.getElementsByTagName("link");for(var i=0;i<links.length;i++){var link=links[i];if(link.rel==="preload"&&link.getAttribute("as")==="style"&&!link.getAttribute("data-loadcss")){link.setAttribute("data-loadcss",!0);rp.bindMediaToggle(link)}}};if(!rp.support()){rp.poly();var run=w.setInterval(rp.poly,500);if(w.addEventListener){w.addEventListener("load",function(){rp.poly();w.clearInterval(run)})}else if(w.attachEvent){w.attachEvent("onload",function(){rp.poly();w.clearInterval(run)})}}
+if(typeof exports!=="undefined"){exports.loadCSS=loadCSS}
+else{w.loadCSS=loadCSS}}(typeof global!=="undefined"?global:this))
+</script>    <script data-minify="1" src="/netspace-navrh/wp-content/cache/min/1/jquery-3.6.0.min-f8a949738ef2cd8f3c1780b27be4767e.js" crossorigin="anonymous"></script>
+    
+    <script data-minify="1" src="/netspace-navrh/wp-content/cache/min/1/9dd05211d5-fce8a8c9b82a1020d1fdd71d6a7be48f.js" crossorigin="anonymous"></script>
+    <link data-minify="1" href="/netspace-navrh/wp-content/cache/min/1/aos@2.3.1/dist/aos-6d26c9bb69fbda80cb944e8962bbc9ae.css" data-rocket-async="style" as="style" onload="this.onload=null;this.rel='stylesheet'" rel="preload">
+	<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <script data-minify="1" src="/netspace-navrh/wp-content/cache/min/1/ajax/libs/owl-carousel/1.3.3/owl.carousel.min-95aff92779388c97d144dc1b3ddbedd0.js"></script>
+    
+    <link data-minify="1" href="/netspace-navrh/wp-content/cache/min/1/ajax/libs/owl-carousel/1.3.3/owl.carousel.min-2570c8372ff93caaa16c0dc264b7b0dd.css" data-rocket-async="style" as="style" onload="this.onload=null;this.rel='stylesheet'" rel="preload">
+	
+	<script data-minify="1" src="/netspace-navrh/wp-content/cache/min/1/isotope-layout@3/dist/isotope.pkgd.min-7b26f37c02dcbbb494d32e136afa45d1.js"></script>
+
+<link data-minify="1" rel='preload'  href='/netspace-navrh/wp-content/cache/min/1/wp-content/plugins/contact-form-7/includes/css/styles-51e4e9551f24293f239ed49b5956d722.css' data-rocket-async="style" as="style" onload="this.onload=null;this.rel='stylesheet'" media='all' />
+
+</head>
+
+<body data-rsssl=1 data-cmplz=1 class="">
+
+<header class="page">
+
+    <div class="ns-top-bar">
+		
+		        <div class="slogan">Profesionálne <strong>telekomunikačné riešenia</strong></div>
+				
+        <ul class="tb-menu"> 
+			
+						
+            <li><a href="tel:045 / 290 15 15"><i class="fas fa-phone-alt"></i> 045 / 290 15 15</a> </li>
+						            <li><a href="mailto:recepcia@netspace.sk"><i class="fas fa-envelope"></i> recepcia@netspace.sk </a></li>
+						
+			            <li><a href="https://webmail.netspace.sk/"><i class="fas fa-paper-plane"></i> Webmail</a></li>
+						            <li><a href="/netspace-navrh/prevadzky/" alt="Naše prevádzky"><i class="fas fa-map-marker"></i> Prevádzky</a></li>
+						            <li><a href="/netspace-navrh/nahlasenie-poruchy/" alt="Nahlásenie poruchy"><i class="fas fa-exclamation-triangle"></i> Hlásenie poruchy</a></li>
+						            <li><a href="https://www.nuo.sk/netspace/vzdialena-pomoc" alt="Vzdialená pomoc"><i class="fas fa-mouse"></i> Vzdialená pomoc</a></li>
+						            <li><a href="http://moje.netspace.sk/auto_login" alt="http://moje.netspace.sk/auto_login"><i class="fas fa-users-cog"></i> Zákaznícky portál</a></li>
+			         </ul>
+    
+    </div>
+	
+
+    <div class="ns-menu-bar">
+        
+        <div class="ns-logo">
+			            <a href="/netspace-navrh/">
+            <picture><source data-lazy-srcset="/netspace-navrh/wp-content/webp-express/webp-images/uploads/Netspace_logo_2023_rgb-300x56.png.webp" type="image/webp"><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%200%200'%3E%3C/svg%3E" class="webpexpress-processed" data-lazy-src="/netspace-navrh/wp-content/uploads/Netspace_logo_2023_rgb-300x56.png"><noscript><img src="/netspace-navrh/wp-content/uploads/Netspace_logo_2023_rgb-300x56.png" class="webpexpress-processed"></noscript></picture>
+            </a>
+			        </div>
+		        <div class="ns-cta">
+            <div class="ns-cta-menu">
+                <a href="https://nuo.sk/netspace" target="_blank" alt="NUO - televízia, internet a telefón pre domácnosť"><span class="nuo">Pre domácnosti</span>
+                <div class="nuo-w"></div>
+                <div class="nuo-c"></div>
+				</a>
+                </a>
+            </div>
+        </div>
+				
+        <div class="ns-main-menu">
+		
+		<ul id="menu-hlavne-menu" class="main-menu"><li id="menu-item-1382" class="only-mobile menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1382"><a href="/netspace-navrh/">Úvod</a></li>
+<li id="menu-item-777" class="menu-item menu-item-type-post_type menu-item-object-page current_page_parent menu-item-777"><a href="/netspace-navrh/blog/">Blog</a></li>
+<li id="menu-item-1612" class="menu-unclickable menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-1612"><a>O nás</a>
+<ul class="sub-menu">
+	<li id="menu-item-157" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-157"><a href="/netspace-navrh/spoznajte-netspace/">Netspace</a></li>
+	<li id="menu-item-1634" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1634"><a href="/netspace-navrh/projekty/">Projekty</a></li>
+</ul>
+</li>
+<li id="menu-item-1355" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1355"><a href="/netspace-navrh/dualne-vzdelavanie/">Duálne vzdelávanie</a></li>
+<li id="menu-item-158" class="menu-unclickable menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-158"><a>Pre firmy</a>
+<ul class="sub-menu">
+	<li id="menu-item-159" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-159"><a href="/netspace-navrh/internet-pre-firmy/">Internet</a></li>
+	<li id="menu-item-161" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-161"><a href="/netspace-navrh/pevna-linka-pre-firmy/">Pevná linka</a></li>
+	<li id="menu-item-1855" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1855"><a href="/netspace-navrh/spravca-siete/">Správca siete</a></li>
+	<li id="menu-item-162" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-162"><a href="/netspace-navrh/vystavba-a-sprava-firemnych-sieti/">Výstavba sietí</a></li>
+	<li id="menu-item-160" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-160"><a href="/netspace-navrh/kamerove-systemy-pre-firmy/">Kamerový systém</a></li>
+	<li id="menu-item-163" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-163"><a href="/netspace-navrh/zabezpecovacie-systemy-pre-firmy/">Zabezpečovací systém</a></li>
+	<li id="menu-item-2103" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2103"><a href="/netspace-navrh/zariadenia-pre-seniorov/">Zariadenia pre seniorov</a></li>
+	<li id="menu-item-1075" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1075"><a href="/netspace-navrh/prenajom-vysokozdviznej-plosiny/">Prenájom plošiny</a></li>
+	<li id="menu-item-2169" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2169"><a href="/netspace-navrh/firewall-ako-sluzba/">Firewall ako služba</a></li>
+</ul>
+</li>
+<li id="menu-item-164" class="menu-unclickable menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-164"><a>Pre samosprávy</a>
+<ul class="sub-menu">
+	<li id="menu-item-166" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-166"><a href="/netspace-navrh/verejny-internet-pre-mesta-a-obce/">Verejný internet</a></li>
+	<li id="menu-item-165" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-165"><a href="/netspace-navrh/kamerove-systemy-pre-obce/">Kamerové systémy</a></li>
+</ul>
+</li>
+<li id="menu-item-2200" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2200"><a href="/netspace-navrh/inteligentna-domacnost-alebo-firma-s-home-assistant/">Home Assistant</a></li>
+<li id="menu-item-291" class="menu-unclickable menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-291"><a>Ďalšie služby</a>
+<ul class="sub-menu">
+	<li id="menu-item-168" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-168"><a href="/netspace-navrh/servis-notebookov-a-pocitacov/">Servis</a></li>
+	<li id="menu-item-1983" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1983"><a href="/netspace-navrh/vyjadrenie-k-existencii-telekomunikacnych-zariadeni/">Vyjadrenia k TKZ</a></li>
+	<li id="menu-item-1984" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1984"><a href="https://www.nuo.sk/netspace/cennik-sluzieb">Cenník služieb</a></li>
+	<li id="menu-item-299" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-299"><a href="/netspace-navrh/webhosting/">Domény a hosting</a></li>
+	<li id="menu-item-298" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-298"><a href="/netspace-navrh/server-housing/">Server Housing</a></li>
+</ul>
+</li>
+<li id="menu-item-171" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-171"><a href="/netspace-navrh/kontakt/">Kontakt</a></li>
+<li class="mob-nuo"><a href="https://nuo.sk/netspace/" title="NUO - televízia, internet a telefón pre domácnosti">Pre domácnosti</a></li></ul>
+        </div>
+
+    </div>
+
+    <div id="ns_burger" class="ns-burger burger-hide">
+        <a class="ns-burger-icon active"></a>
+    </div>
+    
+    
+    <div id="ns_burger_menu" class=" d-flex align-items-center">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 d-flex align-items-center">
+                    <div class="burger-widget">
+					
+					<ul id="menu-hlavne-menu-1" class="ontop-menu"><li class="only-mobile menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1382"><a href="/netspace-navrh/">Úvod</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page current_page_parent menu-item-777"><a href="/netspace-navrh/blog/">Blog</a></li>
+<li class="menu-unclickable menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-1612"><a>O nás</a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-157"><a href="/netspace-navrh/spoznajte-netspace/">Netspace</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1634"><a href="/netspace-navrh/projekty/">Projekty</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1355"><a href="/netspace-navrh/dualne-vzdelavanie/">Duálne vzdelávanie</a></li>
+<li class="menu-unclickable menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-158"><a>Pre firmy</a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-159"><a href="/netspace-navrh/internet-pre-firmy/">Internet</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-161"><a href="/netspace-navrh/pevna-linka-pre-firmy/">Pevná linka</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1855"><a href="/netspace-navrh/spravca-siete/">Správca siete</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-162"><a href="/netspace-navrh/vystavba-a-sprava-firemnych-sieti/">Výstavba sietí</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-160"><a href="/netspace-navrh/kamerove-systemy-pre-firmy/">Kamerový systém</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-163"><a href="/netspace-navrh/zabezpecovacie-systemy-pre-firmy/">Zabezpečovací systém</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2103"><a href="/netspace-navrh/zariadenia-pre-seniorov/">Zariadenia pre seniorov</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1075"><a href="/netspace-navrh/prenajom-vysokozdviznej-plosiny/">Prenájom plošiny</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2169"><a href="/netspace-navrh/firewall-ako-sluzba/">Firewall ako služba</a></li>
+</ul>
+</li>
+<li class="menu-unclickable menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-164"><a>Pre samosprávy</a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-166"><a href="/netspace-navrh/verejny-internet-pre-mesta-a-obce/">Verejný internet</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-165"><a href="/netspace-navrh/kamerove-systemy-pre-obce/">Kamerové systémy</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2200"><a href="/netspace-navrh/inteligentna-domacnost-alebo-firma-s-home-assistant/">Home Assistant</a></li>
+<li class="menu-unclickable menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-291"><a>Ďalšie služby</a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-168"><a href="/netspace-navrh/servis-notebookov-a-pocitacov/">Servis</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1983"><a href="/netspace-navrh/vyjadrenie-k-existencii-telekomunikacnych-zariadeni/">Vyjadrenia k TKZ</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1984"><a href="https://www.nuo.sk/netspace/cennik-sluzieb">Cenník služieb</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-299"><a href="/netspace-navrh/webhosting/">Domény a hosting</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-298"><a href="/netspace-navrh/server-housing/">Server Housing</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-171"><a href="/netspace-navrh/kontakt/">Kontakt</a></li>
+<li class="mob-nuo"><a href="https://nuo.sk/netspace/" title="NUO - televízia, internet a telefón pre domácnosti">Pre domácnosti</a></li></ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 d-flex align-items-center">
+                    <div class="burger-widget cta-kontakt">
+						
+						<h4 class="blog-feed"> Kontaktujte nás </h4>
+						
+						
+											
+															
+						<h6>Centrála v Detve</h6>
+						<ul class="burger-list">						
+						<li>Obrancov mieru 3173/13,962 12 Detva</li>
+						<li><a href="mailto:recepcia@netspace.sk">recepcia@netspace.sk</a></li>
+						
+						<li><strong>
+						<a href="tel:045/290 15 15">045/290 15 15</a>
+						</strong></li>
+						
+						</ul>
+						
+																		
+						
+                    </div>
+                </div>
+                <div class="col-lg-4 d-flex  align-items-center">
+                    <div class="burger-widget cta-nuo">
+												<h4 class="blog-feed" title="Televízia, internet a telefonovanie pre domácnosti"> Televízia, internet a telefonovanie pre domácnosti </h4>
+						
+												<ul class="cta-nuo-burger-list">
+							
+							<li>vysokorýchlostný internet až do 2000 Mb/sa</li>							
+						
+							
+							<li>digitálna televízia s viac ako 240 programamia</li>							
+						
+							
+							<li>lacné telefonovanie do celého svetaa</li>							
+						
+												</ul>
+												
+												<a href="https://nuo.sk/netspace" class="cta-nuo-burger-link">Viac o NUO</a>
+												
+						
+												
+                    </div>
+                </div>
+            </div>
+        </div>
+		<div class="c-gray-b"></div>
+     </div>
+	 
+
+	 
+</header>
+<section class="ns-content p-t50" >
+	<div class="container">
+		<div class="row">
+			
+		 <div class="col-lg-8">
+			
+			<div class="blog-img-desc">
+			<div class="blog-img-wrap" style="background:url('/netspace-navrh/wp-content/uploads/ako-funguje-opticky-internet-netspace.jpg')">
+			
+			</div>
+			
+			
+			<div class="blog-desc">
+				
+				<ul>
+					<li>sobota 15 mája, 2021</li>
+					<li><a href="/netspace-navrh/technologie/" title="Technológie | NetSpace Blog">Technológie</a></li>
+					
+				</ul>
+				
+				
+				<div class="addtoany_shortcode"><div class="a2a_kit a2a_kit_size_32 addtoany_list" data-a2a-url="https://www.netspace.sk/technologie/ako-funguje-internet-cez-opticku-siet/" data-a2a-title="Ako funguje internet cez optickú sieť?"><a class="a2a_button_facebook" href="https://www.addtoany.com/add_to/facebook?linkurl=https%3A%2F%2Fwww.netspace.sk%2Ftechnologie%2Fako-funguje-internet-cez-opticku-siet%2F&amp;linkname=Ako%20funguje%20internet%20cez%20optick%C3%BA%20sie%C5%A5%3F" title="Facebook" rel="nofollow noopener" target="_blank"></a><a class="a2a_button_facebook_messenger" href="https://www.addtoany.com/add_to/facebook_messenger?linkurl=https%3A%2F%2Fwww.netspace.sk%2Ftechnologie%2Fako-funguje-internet-cez-opticku-siet%2F&amp;linkname=Ako%20funguje%20internet%20cez%20optick%C3%BA%20sie%C5%A5%3F" title="Facebook Messenger" rel="nofollow noopener" target="_blank"></a><a class="a2a_button_whatsapp" href="https://www.addtoany.com/add_to/whatsapp?linkurl=https%3A%2F%2Fwww.netspace.sk%2Ftechnologie%2Fako-funguje-internet-cez-opticku-siet%2F&amp;linkname=Ako%20funguje%20internet%20cez%20optick%C3%BA%20sie%C5%A5%3F" title="WhatsApp" rel="nofollow noopener" target="_blank"></a><a class="a2a_button_viber" href="https://www.addtoany.com/add_to/viber?linkurl=https%3A%2F%2Fwww.netspace.sk%2Ftechnologie%2Fako-funguje-internet-cez-opticku-siet%2F&amp;linkname=Ako%20funguje%20internet%20cez%20optick%C3%BA%20sie%C5%A5%3F" title="Viber" rel="nofollow noopener" target="_blank"></a><a class="a2a_button_twitter" href="https://www.addtoany.com/add_to/twitter?linkurl=https%3A%2F%2Fwww.netspace.sk%2Ftechnologie%2Fako-funguje-internet-cez-opticku-siet%2F&amp;linkname=Ako%20funguje%20internet%20cez%20optick%C3%BA%20sie%C5%A5%3F" title="Twitter" rel="nofollow noopener" target="_blank"></a><a class="a2a_button_email" href="https://www.addtoany.com/add_to/email?linkurl=https%3A%2F%2Fwww.netspace.sk%2Ftechnologie%2Fako-funguje-internet-cez-opticku-siet%2F&amp;linkname=Ako%20funguje%20internet%20cez%20optick%C3%BA%20sie%C5%A5%3F" title="Email" rel="nofollow noopener" target="_blank"></a></div></div>			</div>
+			
+			</div>
+			
+			<h1 title="Ako funguje internet cez optickú sieť? | NetSpace">Ako funguje internet cez optickú sieť?</h1>
+			
+			
+<p class="wp-block-paragraph">Často počujete slovné spojenia „optický internet“ alebo „optická sieť“ a&nbsp;neviete čo znamenajú? Jedná sa o&nbsp;najmodernejšiu technológiu na prenos dát, ktorá prináša pre domácnosti aj spoločnostiam množstvo výhod.</p>
+
+
+
+<span id="more-341"></span>
+
+
+
+<div style="height:60px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<h2 class="wp-block-heading">Optické káble a&nbsp;optické vlákna</h2>
+
+
+
+<p class="wp-block-paragraph">Základom optického internetu sú optické káble. V&nbsp;nich sa nachádzajú optické vlákna vyrobené z&nbsp;kremičitého skla (SiO<sub>2</sub>). Úlohou optických vlákien je šírenie signálu rýchlosťou svetla. Ich kapacita je takmer neobmedzená a poskytujú najrýchlejší spôsob prenosu dát.</p>
+
+
+
+<div style="height:60px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<h2 class="wp-block-heading">Optická sieť</h2>
+
+
+
+<p class="wp-block-paragraph">Optická sieť je sieť prepojených optických káblov, ktoré bývajú najčastejšie zakopané v zemi. Vďaka použitiu optických vlákien je takáto sieť veľmi stabilná a&nbsp;umožňuje prenos dát veľmi vysokou rýchlosťou.</p>
+
+
+
+<div style="height:60px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<h2 class="wp-block-heading">Výhody optického internetu</h2>
+
+
+
+<p class="wp-block-paragraph">Optický internet je technologicky najvyspelejším spôsobom pripojenie do siete. Medzi najväčšie výhody optického internetu patria:</p>
+
+
+
+<ul class="wp-block-list"><li>optické vlákna dokážu dáta prenášať rýchlosťou svetla</li><li>kapacita prenosu dát je takmer neobmedzená – optický internet funguje rovnako rýchlo aj v&nbsp;prípade prenosu obrovského množstva dát</li><li>optická sieť je pasívna – sieť funguje bez elektrickej energie</li></ul>
+
+
+
+<div style="height:60px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<h2 class="wp-block-heading">Máte záujem o&nbsp;optický internet? Kontaktujte nás.</h2>
+
+
+
+<div class="wp-block-contact-form-7-contact-form-selector"><div role="form" class="wpcf7" id="wpcf7-f359-o1" lang="sk-SK" dir="ltr">
+<div class="screen-reader-response"><p role="status" aria-live="polite" aria-atomic="true"></p> <ul></ul></div>
+<form action="/netspace-navrh/technologie/ako-funguje-internet-cez-opticku-siet/#wpcf7-f359-o1" method="post" class="wpcf7-form init wpcf7-acceptance-as-validation" novalidate="novalidate" data-status="init">
+<div style="display: none;">
+<input type="hidden" name="_wpcf7" value="359" />
+<input type="hidden" name="_wpcf7_version" value="5.4.1" />
+<input type="hidden" name="_wpcf7_locale" value="sk_SK" />
+<input type="hidden" name="_wpcf7_unit_tag" value="wpcf7-f359-o1" />
+<input type="hidden" name="_wpcf7_container_post" value="0" />
+<input type="hidden" name="_wpcf7_posted_data_hash" value="" />
+</div>
+<div class="row">
+<div class="col-md-6">
+    <span class="wpcf7-form-control-wrap your-name"><input type="text" name="your-name" value="" size="40" class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required form-control" aria-required="true" aria-invalid="false" placeholder="Vaše meno (povinné)" /></span>
+  </div>
+<div class="col-md-6">
+    <span class="wpcf7-form-control-wrap your-email"><input type="email" name="your-email" value="" size="40" class="wpcf7-form-control wpcf7-text wpcf7-email wpcf7-validates-as-required wpcf7-validates-as-email form-control" aria-required="true" aria-invalid="false" placeholder="E-mail (povinné)" /></span>
+  </div>
+</div>
+<div class="row">
+<div class="col-md-6">
+    <span class="wpcf7-form-control-wrap your-tel"><input type="tel" name="your-tel" value="" size="40" class="wpcf7-form-control wpcf7-text wpcf7-tel wpcf7-validates-as-tel form-control" aria-invalid="false" placeholder="Telefónne číslo" /></span>
+  </div>
+<div class="col-md-6">
+    <span class="wpcf7-form-control-wrap company"><input type="text" name="company" value="" size="40" class="wpcf7-form-control wpcf7-text form-control" aria-invalid="false" placeholder="Názov spoločnosti" /></span>
+  </div>
+</div>
+<div class="row">
+<div class="col-md-12">
+    <span class="wpcf7-form-control-wrap your-message"><textarea name="your-message" cols="40" rows="10" class="wpcf7-form-control wpcf7-textarea form-control" aria-invalid="false" placeholder="Správa"></textarea></span>
+  </div>
+</div>
+<div class="row">
+<div class="col-lg-12">
+<p class="suhlas-text">Vaše osobné údaje budú spracované len za účelom spracovania Vašej požiadavky (v zmysle čl. 6 bod 1/b GDPR) a spätného informovania o jej vybavení. Osobné údaje budú zlikvidované do 30 dní po konečnom spracovaní Vašej požiadavky.</p>
+<p><span class="wpcf7-form-control-wrap acceptance-suhlas"><span class="wpcf7-form-control wpcf7-acceptance"><span class="wpcf7-list-item"><label><input type="checkbox" name="acceptance-suhlas" value="1" aria-invalid="false" class="akcept" /><span class="wpcf7-list-item-label"><span class="akcept-text">Bol som informovaný o spracovaní mojich osobných údajov</span></span></label></span></span></span>
+</div>
+</div>
+<div class="row">
+<div class="col-sm-12">
+    <input type="submit" value="Odoslať správu" class="wpcf7-form-control wpcf7-submit btn-block btn btn-primary btn-lg" />
+  </div>
+</div>
+<input type='hidden' class='wpcf7-pum' value='{"closepopup":false,"closedelay":0,"openpopup":false,"openpopup_id":0}' /><div class="wpcf7-response-output" aria-hidden="true"></div></form></div></div>
+		</div>
+		
+		<div class="col-lg-4">
+		<div class="sidebar-item">
+		
+			<h4 class="blog-feed p-lr30" title="Kategórie | NetSpace Blog">Kategórie</h4>
+				<ul class="sticky-menu-side">
+				<li><a href="/netspace-navrh/navody-a-tipy/" alt="Zobraziť všetky blogy - Návody a tipy">Návody a tipy (3)</a>
+					</li> <li><a href="/netspace-navrh/nezaradene/" alt="Zobraziť všetky blogy - Nezaradené">Nezaradené (3)</a>
+					</li> <li><a href="/netspace-navrh/novinky/" alt="Zobraziť všetky blogy - Novinky">Novinky (3)</a>
+					</li> <li><a href="/netspace-navrh/technologie/" alt="Zobraziť všetky blogy - Technológie">Technológie (2)</a>
+					</li> 			</ul>
+			
+				
+			<h4 class="blog-feed p-lr30" title="Neprehliadnite | NetSpace Blog">Neprehliadnite</h4>	
+			<div class="sticky-element">
+
+					<ul class="sticky-menu-side ">
+						
+						
+																		<li class=""><a href="/netspace-navrh/internet-pre-firmy/" alt="Internet pre firmy">Internet pre firmy</a></li>	
+																		<li class=""><a href="https://nuo.sk/internet" alt="NUO internet pre domácnosti">NUO internet pre domácnosti</a></li>	
+										
+
+					</ul>
+					
+										
+										
+										<div class="side-contact">
+					<h4 class="blog-feed" title="Radi vám poradíme | NetSpace">Radi vám poradíme</h4>
+										
+												<h6>Centrála v Detve</h6>
+						<ul class="side-contact-list">
+														<li><a href="https://goo.gl/maps/FkGNKgpQdqSRxjFg7" target="_blank">Obrancov mieru 3173/13, 962 12 Detva</a></li>
+														<li> <a href="mailto:recepcia@netspace.sk">recepcia@netspace.sk</a></li>
+							<li><a href="tel:045/290 15 15" class="side-contact-tel">045/290 15 15</a></li>
+						</ul>
+												
+										
+					</div>
+																				
+            </div>
+			
+						
+			
+							<div class="blog-side">
+				<h4 class="blog-feed" title="Najnovšie články">Najnovšie články</h4>
+									<div class="blog-side-feed">
+					<a href="/netspace-navrh/nezaradene/zaznam-z-prieskumu-trhu-interny-informacny-system-riadenia-podniku/" class="ns-blog-more" title="Záznam z prieskumu trhu - Interný informačný systém riadenia podniku | NetSpace - Blog">
+						<div class="feed-img" style="background:url(/netspace-navrh/wp-content/uploads/vyzva-400x225.jpg)" ></div>
+						<div class="feed-desc">
+						<h5 title="Záznam z prieskumu trhu - Interný informačný systém riadenia podniku | NetSpace - Blog">Záznam z prieskumu trhu - Interný informačný systém riadenia podniku</h5>
+						<a href="/netspace-navrh/nezaradene/zaznam-z-prieskumu-trhu-interny-informacny-system-riadenia-podniku/" class="read-more">Čítať viac</a>
+						</div>
+					</a>
+					</div>
+									<div class="blog-side-feed">
+					<a href="/netspace-navrh/nezaradene/vyzva-na-predkladanie-ponuk-interny-informacny-system-riadenia-podniku-2/" class="ns-blog-more" title="Výzva na predkladanie ponúk - Interný informačný systém riadenia podniku | NetSpace - Blog">
+						<div class="feed-img" style="background:url(/netspace-navrh/wp-content/uploads/vyzva-400x225.jpg)" ></div>
+						<div class="feed-desc">
+						<h5 title="Výzva na predkladanie ponúk - Interný informačný systém riadenia podniku | NetSpace - Blog">Výzva na predkladanie ponúk - Interný informačný systém riadenia podniku</h5>
+						<a href="/netspace-navrh/nezaradene/vyzva-na-predkladanie-ponuk-interny-informacny-system-riadenia-podniku-2/" class="read-more">Čítať viac</a>
+						</div>
+					</a>
+					</div>
+									<div class="blog-side-feed">
+					<a href="/netspace-navrh/nezaradene/vyzva-na-predkladanie-ponuk-interny-informacny-system-riadenia-podniku/" class="ns-blog-more" title="Výzva na predkladanie ponúk - Interný informačný systém riadenia podniku | NetSpace - Blog">
+						<div class="feed-img" style="background:url(/netspace-navrh/wp-content/uploads/vyzva-400x225.jpg)" ></div>
+						<div class="feed-desc">
+						<h5 title="Výzva na predkladanie ponúk - Interný informačný systém riadenia podniku | NetSpace - Blog">Výzva na predkladanie ponúk - Interný informačný systém riadenia podniku</h5>
+						<a href="/netspace-navrh/nezaradene/vyzva-na-predkladanie-ponuk-interny-informacny-system-riadenia-podniku/" class="read-more">Čítať viac</a>
+						</div>
+					</a>
+					</div>
+									<div class="blog-side-feed">
+					<a href="/netspace-navrh/novinky/vyzva-na-predkladanie-ponuk-2/" class="ns-blog-more" title="Výzva na predkladanie ponúk | NetSpace - Blog">
+						<div class="feed-img" style="background:url(/netspace-navrh/wp-content/uploads/vyzva-400x225.jpg)" ></div>
+						<div class="feed-desc">
+						<h5 title="Výzva na predkladanie ponúk | NetSpace - Blog">Výzva na predkladanie ponúk</h5>
+						<a href="/netspace-navrh/novinky/vyzva-na-predkladanie-ponuk-2/" class="read-more">Čítať viac</a>
+						</div>
+					</a>
+					</div>
+								</div>
+				
+								
+				
+				
+				<div class="side-nuo-cta">
+								<a href="https://nuo.sk/balicky">
+								<h4 class="blog-feed" title="NUO pre domácnosti">NUO pre domácnosti</h4>
+								</a>
+								
+				
+								<ul> 
+										<li>vysokorýchlostný internet až do 300 Mb/s</li>
+										<li>digitálna televízia s vyše 200 kanálmi</li>
+										<li>lacné telefonovanie do celého sveta</li>
+									</ul>
+				
+					<div class="img-side-nuo">
+						
+												<div class="side-nuo-price">
+							<span>už od</span>
+							16 €							<span>mesačne</span>
+						</div>
+												
+																		<a href="https://nuo.sk/balicky">
+												<picture><source data-lazy-srcset="/netspace-navrh/wp-content/webp-express/webp-images/uploads/nuo-baliky-sluzieb.png.webp" type="image/webp"><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%200%200'%3E%3C/svg%3E" alt="NUO" class="webpexpress-processed" data-lazy-src="/netspace-navrh/wp-content/uploads/nuo-baliky-sluzieb.png"><noscript><img src="/netspace-navrh/wp-content/uploads/nuo-baliky-sluzieb.png" alt="NUO" class="webpexpress-processed"></noscript></picture>
+												</a>
+																		
+					</div>
+					
+								<a class="side-nuo-button" href="https://nuo.sk/balicky"
+				title="Zistite viac o ponuke">Zistite viac o ponuke</a>
+								
+				</div>
+								
+							
+			
+			
+			
+			
+			
+						
+			
+		</div>
+		</div>
+	</div>
+</div>
+</section>	
+		
+		
+<div class="c-bg-content"></div>		
+
+<footer >
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-3 col-md-6">
+                
+                <div class="footer-widget">
+										<a href="/netspace-navrh/">
+                    <picture><source data-lazy-srcset="/netspace-navrh/wp-content/webp-express/webp-images/uploads/Netspace_logo_2023_rgb_biele.png.webp" type="image/webp"><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%200%200'%3E%3C/svg%3E" alt="Netspace_logo_2023_rgb_biele" class="logo webpexpress-processed" data-lazy-src="/netspace-navrh/wp-content/uploads/Netspace_logo_2023_rgb_biele.png"><noscript><img src="/netspace-navrh/wp-content/uploads/Netspace_logo_2023_rgb_biele.png" alt="Netspace_logo_2023_rgb_biele" class="logo webpexpress-processed"></noscript></picture>
+					</a>
+										                    <p>Spoločnosť NetSpace s.r.o. je zapísaná v Obchodnom registri Okresného súdu Banská Bystrica, Oddiel: Sro, Vložka číslo: 7255/S.</p>
+										                    <p>
+					IČO: 36049778 					<br> DIČ: 2020072560 					<br> IČ DPH:  SK2020072560 					</p>
+										
+					<ul class="social-links">
+					
+												<li><a href="https://www.facebook.com/share/1MF8oJqo6m/?mibextid=wwXIfr" target="_blank" class="fb"></a>
+																		<li><a href="https://www.instagram.com/netspace.sk" target="_blank" class="in"></a>
+																	</ul>
+                </div>
+                
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <div class="footer-widget">
+					                    <h4 title="Kde nás nájdete? | NetSpace">Kde nás nájdete?</h4>
+					                    
+					
+										
+												
+                    <p><strong>Centrála v Detve</strong><br> 
+                    Obrancov mieru 3173/13<br> 
+                    962 12 Detva					<br>
+					<a href="https://goo.gl/maps/FkGNKgpQdqSRxjFg7" target="_blank"><u>Zobraziť na mape</u></a>
+										</p>
+                    <p>
+                    Pondelok - Piatok: 8:30 - 16:30                    <a href="mailto:recepcia@netspace.sk">recepcia@netspace.sk</a></p>
+                    
+                    <p>
+                    <a href="tel:045/290 15 15"><strong>045/290 15 15</strong></a>
+                    </p>
+					
+															
+										
+                     
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+               
+                <div class="footer-widget">
+					                    <h4 title="Všeobecné informácie | NetSpace">Všeobecné informácie</h4>
+										
+					<ul id="menu-footer-menu" class="footer-menu"><li id="menu-item-1546" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1546"><a href="https://www.nuo.sk/netspace/obchodne-podmienky">Obchodné podmienky</a></li>
+<li id="menu-item-1016" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1016"><a href="/netspace-navrh/vzdialena-pomoc/">Vzdialená pomoc</a></li>
+<li id="menu-item-1017" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1017"><a href="/netspace-navrh/nahlasenie-poruchy/">Nahlásenie poruchy</a></li>
+<li id="menu-item-1301" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1301"><a href="https://webmail.netspace.sk">Webmail</a></li>
+<li id="menu-item-1018" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1018"><a href="http://moje.netspace.sk/auto_login">Zákaznícky portál</a></li>
+<li id="menu-item-1019" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1019"><a href="/netspace-navrh/prevadzky/">Prevádzky</a></li>
+<li id="menu-item-982" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-982"><a href="/netspace-navrh/kontakt/">Kontakt</a></li>
+</ul>                    
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+
+                <div class="footer-widget">
+					                    <h4 title="Partneri | NetSpace">Partneri</h4>
+										                    <p>Spolupracujeme s poskytovateľmi telekomunikačných služieb z celého Slovenska.</p>
+										                    <div class="partners">
+																<a href="https://energotel.sk" alt="Energotel - telekomunikačné služby" target="_blank"><picture><source data-lazy-srcset="/netspace-navrh/wp-content/webp-express/webp-images/uploads/energotel-150x35.png.webp" type="image/webp"><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%200%200'%3E%3C/svg%3E" alt="Energotel - telekomunikačné služby" class="webpexpress-processed" data-lazy-src="/netspace-navrh/wp-content/uploads/energotel-150x35.png"><noscript><img src="/netspace-navrh/wp-content/uploads/energotel-150x35.png" alt="Energotel - telekomunikačné služby" class="webpexpress-processed"></noscript></picture></a>	
+
+											<a href="https://www.artos.sk" alt="Artos - regionálne telekomunikácie" target="_blank"><picture><source data-lazy-srcset="/netspace-navrh/wp-content/webp-express/webp-images/uploads/artos-62x40.png.webp" type="image/webp"><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%200%200'%3E%3C/svg%3E" alt="Artos - regionálne telekomunikácie" class="webpexpress-processed" data-lazy-src="/netspace-navrh/wp-content/uploads/artos-62x40.png"><noscript><img src="/netspace-navrh/wp-content/uploads/artos-62x40.png" alt="Artos - regionálne telekomunikácie" class="webpexpress-processed"></noscript></picture></a>	
+
+										                    </div>
+					                </div>
+
+            </div>
+			
+			            <div class="col-lg-12">
+                <ul class="keywords">
+					
+												<li><a href="/netspace-navrh/wp-content/uploads/Informacia-o-spracuvani-osobnych-udajov-kamerovy-system.pdf" alt="Informácia o spracúvaní osobných údajov - kamerový systém">Informácia o spracúvaní osobných údajov - kamerový systém</a></li>								<li><a href="/netspace-navrh/internet-pre-firmy/" alt="Internet pre firmy">Business internet</a></li>								<li><a href="/netspace-navrh/internet-pre-firmy/" alt="Internet pre firmy">Internet pre firmy</a></li>								<li><a href="/netspace-navrh/kamerove-systemy-pre-firmy/" alt="Kamerové systémy pre firmy">Kamerový systém pre firmy</a></li>								<li><a href="/netspace-navrh/kamerove-systemy-pre-obce/" alt="Kamerové systémy pre obce">Kamerový systém pre obce</a></li>								<li><a href="/netspace-navrh/servis-notebookov-a-pocitacov/" alt="Servis notebookov a počítačov">Oprava notebookov</a></li>								<li><a href="/netspace-navrh/servis-notebookov-a-pocitacov/" alt="Servis notebookov a počítačov">Oprava PC</a></li>								<li><a href="/netspace-navrh/pevna-linka-pre-firmy/" alt="Pevná linka pre firmy">Pevná linka pre firmy</a></li>								<li><a href="/netspace-navrh/server-housing/" alt="Server Housing">Server housing</a></li>								<li><a href="/netspace-navrh/servis-notebookov-a-pocitacov/" alt="Servis notebookov a počítačov">Servis notebookov</a></li>								<li><a href="/netspace-navrh/servis-notebookov-a-pocitacov/" alt="Servis notebookov a počítačov">Servis PC</a></li>								<li><a href="/netspace-navrh/servis-notebookov-a-pocitacov/" alt="Servis notebookov a počítačov">Servis počítačov</a></li>								<li><a href="/netspace-navrh/vystavba-a-sprava-firemnych-sieti/" alt="Výstavba a správa firemných sietí">Správa siete</a></li>								<li><a href="/netspace-navrh/pevna-linka-pre-firmy/" alt="Pevná linka pre firmy">Telefonovanie cez internet</a></li>								<li><a href="/netspace-navrh/verejny-internet-pre-mesta-a-obce/" alt="Verejný internet pre obce">Verejná WiFi sieť</a></li>								<li><a href="/netspace-navrh/verejny-internet-pre-mesta-a-obce/" alt="Verejný internet pre obce">Verejný internet</a></li>								<li><a href="/netspace-navrh/pevna-linka-pre-firmy/" alt="Pevná linka pre firmy">VoIP telefonovanie</a></li>								<li><a href="/netspace-navrh/internet-pre-firmy/" alt="Internet pre firmy">Vysokorýchlostný internet </a></li>								<li><a href="/netspace-navrh/vystavba-a-sprava-firemnych-sieti/" alt="Výstavba a správa firemných sietí">Výstavba firemnej siete</a></li>								<li><a href="/netspace-navrh/webhosting/" alt="Webhosting">Webhosting</a></li>								<li><a href="/netspace-navrh/zabezpecovacie-systemy-pre-firmy/" alt="Zabezpečovacie systémy pre firmy">Zabezpečovací systém</a></li>								
+                </ul>
+            </div>
+						            <div class="col-lg-12">
+                <p class="copyright">© NetSpace s.r.o. 2022, Všetky práva vyhradené | Rýchly internet, digitálna televízia a lacné telefonovanie na <a href="https://nuo.sk">nuo.sk</a> </p>
+				<p class="copyright"><a href="https://uniqino.sk/sluzby/tvorba-web-stranok/" target="_blank">Web stránku</a> vytvorila <a href="https://uniqino.sk/" target="_blank">marketingová agentúra Uniqino</a>  </p>
+            </div>
+			    </div>
+</footer>
+
+<div id="cf7-modal" class="cf7-modal is-hidden" aria-hidden="true" role="dialog" aria-modal="true">
+  <div class="cf7-modal__overlay" data-close-modal></div>
+  <div class="cf7-modal__content" role="document">
+    <button class="cf7-modal__close" aria-label="Zavrieť" data-close-modal>&times;</button>
+    <div role="form" class="wpcf7" id="wpcf7-f1775-o2" lang="sk-SK" dir="ltr">
+<div class="screen-reader-response"><p role="status" aria-live="polite" aria-atomic="true"></p> <ul></ul></div>
+<form action="/netspace-navrh/technologie/ako-funguje-internet-cez-opticku-siet/#wpcf7-f1775-o2" method="post" class="wpcf7-form init wpcf7-acceptance-as-validation" novalidate="novalidate" data-status="init">
+<div style="display: none;">
+<input type="hidden" name="_wpcf7" value="1775" />
+<input type="hidden" name="_wpcf7_version" value="5.4.1" />
+<input type="hidden" name="_wpcf7_locale" value="sk_SK" />
+<input type="hidden" name="_wpcf7_unit_tag" value="wpcf7-f1775-o2" />
+<input type="hidden" name="_wpcf7_container_post" value="0" />
+<input type="hidden" name="_wpcf7_posted_data_hash" value="" />
+</div>
+<h2>Kontaktný formulár</h2>
+<p>Vyplňte údaje a budeme Vás kontaktovať.</p>
+<p><span class="wpcf7-form-control-wrap your-name"><input type="text" name="your-name" value="" size="40" class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required" aria-required="true" aria-invalid="false" placeholder="Vaše meno (povinné)" /></span><br />
+<span class="wpcf7-form-control-wrap your-email"><input type="email" name="your-email" value="" size="40" class="wpcf7-form-control wpcf7-text wpcf7-email wpcf7-validates-as-required wpcf7-validates-as-email" aria-required="true" aria-invalid="false" placeholder="Váš email (povinné)" /></span><br />
+<span class="wpcf7-form-control-wrap your-tel"><input type="tel" name="your-tel" value="" size="40" class="wpcf7-form-control wpcf7-text wpcf7-tel wpcf7-validates-as-required wpcf7-validates-as-tel form-control" aria-required="true" aria-invalid="false" placeholder="Telefónne číslo (povinné)" /></span></p>
+<input type="hidden" name="subject" value="" class="wpcf7-form-control wpcf7-hidden" id="cf7-subject" />
+<p><span class="wpcf7-form-control-wrap your-message"><textarea name="your-message" cols="10" rows="3" class="wpcf7-form-control wpcf7-textarea" aria-invalid="false" placeholder="Vaša správa"></textarea></span></p>
+<p class="suhlas-text">Vaše osobné údaje budú spracované len za účelom spracovania Vašej požiadavky (v zmysle čl. 6 bod 1/b GDPR) a spätného informovania o jej vybavení. Osobné údaje budú zlikvidované do 30 dní po konečnom spracovaní Vašej požiadavky.</p>
+<p><span class="wpcf7-form-control-wrap acceptance-suhlas"><span class="wpcf7-form-control wpcf7-acceptance"><span class="wpcf7-list-item"><label><input type="checkbox" name="acceptance-suhlas" value="1" aria-invalid="false" class="akcept" /><span class="wpcf7-list-item-label"><span class="akcept-text">Bol som informovaný o spracovaní mojich osobných údajov</span></span></label></span></span></span><br />
+<input type="submit" value="Odoslať žiadosť" class="wpcf7-form-control wpcf7-submit" /></p>
+<input type='hidden' class='wpcf7-pum' value='{"closepopup":false,"closedelay":0,"openpopup":false,"openpopup_id":0}' /><div class="wpcf7-response-output" aria-hidden="true"></div></form></div>  
+  </div>
+</div>
+
+<div id="ns_cta_phone_bottom" class="nsphone-hide"><a href="tel:045 / 290 15 15"><i class="fa fa-phone"></i>Zavolať 045 / 290 15 15</a></div>
+<script>"use strict";var wprRemoveCPCSS=function wprRemoveCPCSS(){var elem;document.querySelector('link[data-rocket-async="style"][rel="preload"]')?setTimeout(wprRemoveCPCSS,200):(elem=document.getElementById("rocket-critical-css"))&&"remove"in elem&&elem.remove()};window.addEventListener?window.addEventListener("load",wprRemoveCPCSS):window.attachEvent&&window.attachEvent("onload",wprRemoveCPCSS);</script><noscript><link data-minify="1" rel='stylesheet' id='wpa-css-css' href='/netspace-navrh/wp-content/cache/min/1/wp-content/plugins/honeypot/includes/css/wpa-bbd08c9f484b21952871f9b74bd7e5f4.css' media='all' /><link rel='stylesheet' id='cmplz-general-css' href='/netspace-navrh/wp-content/plugins/complianz-gdpr/assets/css/cookieblocker.min.css?ver=6.1.2-b-modified-1702392489' media='all' /><link rel='stylesheet' id='bootstrap-css' href='/netspace-navrh/wp-content/themes/netspace/css/bootstrap.min.css?ver=1-b-modified-1702392494' media='all' /><link rel='stylesheet' id='bootstrap-grid-css' href='/netspace-navrh/wp-content/themes/netspace/css/bootstrap-grid.min.css?ver=1-b-modified-1702392494' media='all' /><link data-minify="1" rel='stylesheet' id='style-netspace-css' href='/netspace-navrh/wp-content/cache/min/1/wp-content/themes/netspace/style-5676b15ca5bbb9daa5d07f63924ff29c.css' media='all' /><link data-minify="1" rel='stylesheet' id='style-netspace-responsive-css' href='/netspace-navrh/wp-content/cache/min/1/wp-content/themes/netspace/responsive-7fbec33713a922aeb73d45474d35a214.css' media='all' /><link data-minify="1" rel='stylesheet' id='slb_core-css' href='/netspace-navrh/wp-content/cache/min/1/wp-content/plugins/simple-lightbox/client/css/app-6a8e53c872371d6af73eb26516a625b1.css' media='all' /><link rel='stylesheet' id='addtoany-css' href='/netspace-navrh/wp-content/plugins/add-to-any/addtoany.min.css?ver=1.15-b-modified-1702392482' media='all' /><link data-minify="1" href="/netspace-navrh/wp-content/cache/min/1/aos@2.3.1/dist/aos-6d26c9bb69fbda80cb944e8962bbc9ae.css" rel="stylesheet"><link data-minify="1" href="/netspace-navrh/wp-content/cache/min/1/ajax/libs/owl-carousel/1.3.3/owl.carousel.min-2570c8372ff93caaa16c0dc264b7b0dd.css" rel="stylesheet"><link data-minify="1" rel='stylesheet' id='contact-form-7-css' href='/netspace-navrh/wp-content/cache/min/1/wp-content/plugins/contact-form-7/includes/css/styles-51e4e9551f24293f239ed49b5956d722.css' media='all' /><link data-minify="1" href="/netspace-navrh/wp-content/cache/min/1/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min-a14d94e684bc19d8c1781ddede1ea9f0.css" rel="stylesheet"></noscript><script src="https://ottoai.sk/widget.js" data-otto-key="pk_963e2ee094fc13a3" defer></script>
+</body>
+<script>
+(function(){
+  function openModal(modal){
+    if(!modal) return;
+    modal.classList.remove('is-hidden');
+    document.documentElement.classList.add('modal-open');
+    modal.setAttribute('aria-hidden','false');
+  }
+  function closeModal(modal){
+    if(!modal) return;
+    modal.classList.add('is-hidden');
+    document.documentElement.classList.remove('modal-open');
+    modal.setAttribute('aria-hidden','true');
+  }
+
+  // Otvorenie z odkazu a doplnenie subjectu
+  document.addEventListener('click', function(e){
+    const trigger = e.target.closest('.js-cf7-open');
+    if(!trigger) return;
+
+    e.preventDefault();
+
+    const targetSel = trigger.dataset.target || '#cf7-modal';
+    const modal = document.querySelector(targetSel);
+    const subject = trigger.dataset.subject
+      || trigger.getAttribute('title')
+      || trigger.textContent.trim();
+
+    openModal(modal);
+
+    // nájdi hidden input "subject" v rámci tohto popupu a doplň hodnotu
+    const input = modal.querySelector('input[name="subject"]');
+    if(input){
+      input.value = subject || '';
+      // pre istotu vyvolaj event (CF7/listenery)
+      input.dispatchEvent(new Event('input', {bubbles:true}));
+      input.dispatchEvent(new Event('change', {bubbles:true}));
+    }
+  });
+
+  // Zatváranie (overlay, krížik, ESC)
+  document.addEventListener('click', function(e){
+    if(e.target.matches('[data-close-modal]')){
+      const modal = e.target.closest('.cf7-modal');
+      closeModal(modal);
+    }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      const modal = document.querySelector('.cf7-modal:not(.is-hidden)');
+      if(modal) closeModal(modal);
+    }
+  });
+
+document.addEventListener('wpcf7mailsent', function(event){
+  const modal = document.querySelector('.cf7-modal:not(.is-hidden)');
+  if(!modal) return;
+
+  // zameraj a posuň k správe
+  const msg = modal.querySelector('.wpcf7-response-output');
+  if(msg){
+    msg.setAttribute('tabindex','-1');
+    msg.focus();
+    msg.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+
+  // auto-close až po 4 sekundách (uprav podľa potreby)
+  setTimeout(function(){
+    // ak používateľ medzitým nezačal znova vypĺňať (focus v inpute), tak zavri
+    if(!modal.querySelector('.wpcf7 form :focus')) {
+      closeModal(modal);
+    }
+  }, 3000);
+}, false);
+  
+  
+  
+  
+})
+
+
+();
+</script>
+ <script data-minify="1" src="/netspace-navrh/wp-content/cache/min/1/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min-37cf320b4cfa40027a9b06eb9fdd2ffa.js"></script>
+    <link data-minify="1" href="/netspace-navrh/wp-content/cache/min/1/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min-a14d94e684bc19d8c1781ddede1ea9f0.css" data-rocket-async="style" as="style" onload="this.onload=null;this.rel='stylesheet'" rel="preload">
+<script data-minify="1" src="/netspace-navrh/wp-content/cache/min/1/wp-content/themes/netspace/js/scripts-d98ca61e9a65b52f2e1c759b671cf415.js"></script>
+<script src="/netspace-navrh/wp-content/themes/netspace/js/bootstrap.min.js"></script>
+
+<script>
+    AOS.init();
+  </script>
+  <script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/netspace-navrh/*"},{"not":{"href_matches":["/netspace-navrh/wp-*.php","/netspace-navrh/wp-admin/*","/netspace-navrh/wp-content/uploads/*","/netspace-navrh/wp-content/*","/netspace-navrh/wp-content/plugins/*","/netspace-navrh/wp-content/themes/netspace/*","/netspace-navrh/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+
+        
+        
+
+
+<!-- Consent Management powered by Complianz | GDPR/CCPA Cookie Consent https://wordpress.org/plugins/complianz-gdpr -->
+<div id="cmplz-cookiebanner-container"><div class="cmplz-cookiebanner cmplz-hidden banner-1 optin cmplz-bottom-left cmplz-categories-type-view-preferences" aria-modal="true" data-nosnippet="true" role="dialog" aria-live="polite" aria-labelledby="cmplz-header-1-optin" aria-describedby="cmplz-message-1-optin">
+	<div class="cmplz-header">
+		<div class="cmplz-logo"></div>
+		<div class="cmplz-title" id="cmplz-header-1-optin">Súhlas s používaním súborov cookies</div>
+		<a class="cmplz-close" tabindex="0" role="button">
+			<svg aria-hidden="true" focusable="false" data-prefix="fas" data-icon="times" class="svg-inline--fa fa-times fa-w-11" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 352 512"><path fill="currentColor" d="M242.72 256l100.07-100.07c12.28-12.28 12.28-32.19 0-44.48l-22.24-22.24c-12.28-12.28-32.19-12.28-44.48 0L176 189.28 75.93 89.21c-12.28-12.28-32.19-12.28-44.48 0L9.21 111.45c-12.28 12.28-12.28 32.19 0 44.48L109.28 256 9.21 356.07c-12.28 12.28-12.28 32.19 0 44.48l22.24 22.24c12.28 12.28 32.2 12.28 44.48 0L176 322.72l100.07 100.07c12.28 12.28 32.2 12.28 44.48 0l22.24-22.24c12.28-12.28 12.28-32.19 0-44.48L242.72 256z"></path></svg>
+		</a>
+	</div>
+
+		<div class="cmplz-divider cmplz-divider-header"></div>
+		<div class="cmplz-body">
+			<div class="cmplz-message" id="cmplz-message-1-optin">Na poskytovanie tých najlepších skúseností používame technológie, ako sú súbory cookies na ukladanie a/alebo prístup k informáciám o zariadení. Súhlas s týmito technológiami nám umožní spracovávať údaje, ako je správanie pri prehliadaní alebo jedinečné ID na tejto stránke. Nesúhlas alebo odvolanie súhlasu môže nepriaznivo ovplyvniť určité vlastnosti a funkcie.</div>
+			<!-- categories start -->
+			<div class="cmplz-categories">
+				<details class="cmplz-category cmplz-functional" >
+					<summary>
+						<span class="cmplz-category-header">
+							<span class="cmplz-category-title">Funkčné</span>
+							<span class='cmplz-always-active'>
+								<span class="cmplz-banner-checkbox">
+									<input type="checkbox"
+										   aria-checked="true"
+										   id="cmplz-functional-optin"
+										   data-category="cmplz_functional"
+										   class="cmplz-consent-checkbox cmplz-functional"
+										   size="40"
+										   value="1"/>
+									<label class="cmplz-label" for="cmplz-functional-optin" tabindex="0"><span>Funkčné</span></label>
+								</span>
+								Vždy aktívne							</span>
+							<span class="cmplz-icon cmplz-open"></span>
+						</span>
+					</summary>
+					<div class="cmplz-description">
+						<span class="cmplz-description-functional">Funkčné cookies pomáhajú, aby bola webová stránka použiteľná tak, že umožní základné funkcie ako navigácia stránky. Bez týchto cookies nemôže webová stránka správne fungovať.</span>
+					</div>
+				</details>
+
+				<details class="cmplz-category cmplz-preferences" >
+					<summary>
+						<span class="cmplz-category-header">
+							<span class="cmplz-category-title">Predvoľby</span>
+							<span class="cmplz-banner-checkbox">
+								<input type="checkbox"
+									   id="cmplz-preferences-optin"
+									   data-category="cmplz_preferences"
+									   class="cmplz-consent-checkbox cmplz-preferences"
+									   size="40"
+									   value="1"/>
+								<label class="cmplz-label" for="cmplz-preferences-optin" tabindex="0"><span>Predvoľby</span></label>
+							</span>
+							<span class="cmplz-icon cmplz-open"></span>
+						</span>
+					</summary>
+					<div class="cmplz-description">
+						<span class="cmplz-description-preferences">Technické uloženie alebo prístup je potrebný na legitímny účel ukladania preferencií, ktoré si účastník alebo používateľ nepožaduje.</span>
+					</div>
+				</details>
+
+				<details class="cmplz-category cmplz-statistics" >
+					<summary>
+						<span class="cmplz-category-header">
+							<span class="cmplz-category-title">Štatistické</span>
+							<span class="cmplz-banner-checkbox">
+								<input type="checkbox"
+									   id="cmplz-statistics-optin"
+									   data-category="cmplz_statistics"
+									   class="cmplz-consent-checkbox cmplz-statistics"
+									   size="40"
+									   value="1"/>
+								<label class="cmplz-label" for="cmplz-statistics-optin" tabindex="0"><span>Štatistické</span></label>
+							</span>
+							<span class="cmplz-icon cmplz-open"></span>
+						</span>
+					</summary>
+					<div class="cmplz-description">
+						<span class="cmplz-description-statistics">Technické úložisko alebo prístup, ktorý sa používa výlučne na štatistické účely.</span>
+						<span class="cmplz-description-statistics-anonymous">Technické úložisko alebo prístup, ktorý sa používa výlučne na štatistické účely.</span>
+					</div>
+				</details>
+				<details class="cmplz-category cmplz-marketing" >
+					<summary>
+						<span class="cmplz-category-header">
+							<span class="cmplz-category-title">Marketingové</span>
+								<span class="cmplz-banner-checkbox">
+									<input type="checkbox"
+										   id="cmplz-marketing-optin"
+										   data-category="cmplz_marketing"
+										   class="cmplz-consent-checkbox cmplz-marketing"
+										   size="40"
+										   value="1"/>
+									<label class="cmplz-label" for="cmplz-marketing-optin" tabindex="0"><span>Marketingové</span></label>
+								</span>
+							<span class="cmplz-icon cmplz-open"></span>
+						</span>
+					</summary>
+					<div class="cmplz-description">
+						<span class="cmplz-description-marketing">Marketingové cookies sa používajú ako nástroj na sledovanie správania návštevníkov na webových stránkach. Zámerom týchto cookies je zobraziť reklamu, ktorá môže byť relevantná a zaujímavá pre konkrétneho používateľa, a tým hodnotnejšia pre vydavateľov a inzerentov tretích strán. Úlohou marketingových cookies je zvýšiť atraktívnosť reklamy pre návštevníkov webstránok.</span>
+					</div>
+				</details>
+			</div><!-- categories end -->
+					</div>
+
+		<div class="cmplz-links cmplz-information">
+			<a class="cmplz-link cmplz-manage-options cookie-statement" href="#" data-relative_url="#cmplz-manage-consent-container">Spravovať možnosti</a>
+			<a class="cmplz-link cmplz-manage-third-parties cookie-statement" href="#" data-relative_url="#cmplz-cookies-overview">Manage services</a>
+			<a class="cmplz-link cmplz-manage-vendors tcf cookie-statement" href="#" data-relative_url="#cmplz-tcf-wrapper">Spravovať predajcov</a>
+			<a class="cmplz-link cmplz-external cmplz-read-more-purposes tcf" target="_blank" rel="noopener noreferrer nofollow" href="https://cookiedatabase.org/tcf/purposes/">Prečítajte si viac o týchto účeloch</a>
+					</div>
+
+	<div class="cmplz-divider cmplz-footer"></div>
+
+	<div class="cmplz-buttons">
+		<button class="cmplz-btn cmplz-accept">Prijať všetky</button>
+		<button class="cmplz-btn cmplz-deny">Odmietnúť všetky</button>
+		<button class="cmplz-btn cmplz-view-preferences">Zobraziť nastavenie</button>
+		<button class="cmplz-btn cmplz-save-preferences">Uložiť nastavenie</button>
+		<a class="cmplz-btn cmplz-manage-options tcf cookie-statement" href="#" data-relative_url="#cmplz-manage-consent-container">Zobraziť nastavenie</a>
+			</div>
+
+	<div class="cmplz-links cmplz-documents">
+		<a class="cmplz-link cookie-statement" href="#" data-relative_url="">{title}</a>
+		<a class="cmplz-link privacy-statement" href="#" data-relative_url="">{title}</a>
+		<a class="cmplz-link impressum" href="#" data-relative_url="">{title}</a>
+			</div>
+
+</div>
+
+
+</div>
+					<div id="cmplz-manage-consent" data-nosnippet="true"><button class="cmplz-btn cmplz-hidden cmplz-manage-consent manage-consent-1">Cookie</button>
+
+</div><script   id="wp-polyfill-js" src="/netspace-navrh/wp-includes/js/dist/vendor/wp-polyfill.min.js?ver=3.15.0"></script>
+<script id="contact-form-7-js-extra">
+var wpcf7 = {"api":{"root":"/netspace-navrh/wp-json/","namespace":"contact-form-7/v1"},"cached":"1"};
+//# sourceURL=contact-form-7-js-extra
+</script>
+<script data-minify="1"   id="contact-form-7-js" src="/netspace-navrh/wp-content/cache/min/1/wp-content/plugins/contact-form-7/includes/js/index-000604e21d71f30a45cee500c063f344.js"></script>
+<script data-minify="1"   id="wpascript-js" src="/netspace-navrh/wp-content/cache/min/1/wp-content/plugins/honeypot/includes/js/wpa-3f6fe1ea2d2b288f776c0bb114616b4e.js"></script>
+<script id="rocket-browser-checker-js-after">
+"use strict";var _createClass=function(){function defineProperties(target,props){for(var i=0;i<props.length;i++){var descriptor=props[i];descriptor.enumerable=descriptor.enumerable||!1,descriptor.configurable=!0,"value"in descriptor&&(descriptor.writable=!0),Object.defineProperty(target,descriptor.key,descriptor)}}return function(Constructor,protoProps,staticProps){return protoProps&&defineProperties(Constructor.prototype,protoProps),staticProps&&defineProperties(Constructor,staticProps),Constructor}}();function _classCallCheck(instance,Constructor){if(!(instance instanceof Constructor))throw new TypeError("Cannot call a class as a function")}var RocketBrowserCompatibilityChecker=function(){function RocketBrowserCompatibilityChecker(options){_classCallCheck(this,RocketBrowserCompatibilityChecker),this.passiveSupported=!1,this._checkPassiveOption(this),this.options=!!this.passiveSupported&&options}return _createClass(RocketBrowserCompatibilityChecker,[{key:"_checkPassiveOption",value:function(self){try{var options={get passive(){return!(self.passiveSupported=!0)}};window.addEventListener("test",null,options),window.removeEventListener("test",null,options)}catch(err){self.passiveSupported=!1}}},{key:"initRequestIdleCallback",value:function(){!1 in window&&(window.requestIdleCallback=function(cb){var start=Date.now();return setTimeout(function(){cb({didTimeout:!1,timeRemaining:function(){return Math.max(0,50-(Date.now()-start))}})},1)}),!1 in window&&(window.cancelIdleCallback=function(id){return clearTimeout(id)})}},{key:"isDataSaverModeOn",value:function(){return"connection"in navigator&&!0===navigator.connection.saveData}},{key:"supportsLinkPrefetch",value:function(){var elem=document.createElement("link");return elem.relList&&elem.relList.supports&&elem.relList.supports("prefetch")&&window.IntersectionObserver&&"isIntersecting"in IntersectionObserverEntry.prototype}},{key:"isSlowConnection",value:function(){return"connection"in navigator&&"effectiveType"in navigator.connection&&("2g"===navigator.connection.effectiveType||"slow-2g"===navigator.connection.effectiveType)}}]),RocketBrowserCompatibilityChecker}();
+//# sourceURL=rocket-browser-checker-js-after
+</script>
+<script id="rocket-preload-links-js-extra">
+var RocketPreloadLinksConfig = {"excludeUris":"/netspace-navrh/(.+/)?feed/?.+/?|/(?:.+/)?embed/|/(index\\.php/)?wp\\-json(/.*|$)|/v51up/|/wp-admin/|/logout/|/v51up/","usesTrailingSlash":"1","imageExt":"jpg|jpeg|gif|png|tiff|bmp|webp|avif","fileExt":"jpg|jpeg|gif|png|tiff|bmp|webp|avif|php|pdf|html|htm","siteUrl":"/netspace-navrh/","onHoverDelay":"100","rateThrottle":"3"};
+//# sourceURL=rocket-preload-links-js-extra
+</script>
+<script id="rocket-preload-links-js-after">
+(function() {
+"use strict";var r="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(e){return typeof e}:function(e){return e&&"function"==typeof Symbol&&e.constructor===Symbol&&e!==Symbol.prototype?"symbol":typeof e},e=function(){function i(e,t){for(var n=0;n<t.length;n++){var i=t[n];i.enumerable=i.enumerable||!1,i.configurable=!0,"value"in i&&(i.writable=!0),Object.defineProperty(e,i.key,i)}}return function(e,t,n){return t&&i(e.prototype,t),n&&i(e,n),e}}();function i(e,t){if(!(e instanceof t))throw new TypeError("Cannot call a class as a function")}var t=function(){function n(e,t){i(this,n),this.browser=e,this.config=t,this.options=this.browser.options,this.prefetched=new Set,this.eventTime=null,this.threshold=1111,this.numOnHover=0}return e(n,[{key:"init",value:function(){!this.browser.supportsLinkPrefetch()||this.browser.isDataSaverModeOn()||this.browser.isSlowConnection()||(this.regex={excludeUris:RegExp(this.config.excludeUris,"i"),images:RegExp(".("+this.config.imageExt+")$","i"),fileExt:RegExp(".("+this.config.fileExt+")$","i")},this._initListeners(this))}},{key:"_initListeners",value:function(e){-1<this.config.onHoverDelay&&document.addEventListener("mouseover",e.listener.bind(e),e.listenerOptions),document.addEventListener("mousedown",e.listener.bind(e),e.listenerOptions),document.addEventListener("touchstart",e.listener.bind(e),e.listenerOptions)}},{key:"listener",value:function(e){var t=e.target.closest("a"),n=this._prepareUrl(t);if(null!==n)switch(e.type){case"mousedown":case"touchstart":this._addPrefetchLink(n);break;case"mouseover":this._earlyPrefetch(t,n,"mouseout")}}},{key:"_earlyPrefetch",value:function(t,e,n){var i=this,r=setTimeout(function(){if(r=null,0===i.numOnHover)setTimeout(function(){return i.numOnHover=0},1e3);else if(i.numOnHover>i.config.rateThrottle)return;i.numOnHover++,i._addPrefetchLink(e)},this.config.onHoverDelay);t.addEventListener(n,function e(){t.removeEventListener(n,e,{passive:!0}),null!==r&&(clearTimeout(r),r=null)},{passive:!0})}},{key:"_addPrefetchLink",value:function(i){return this.prefetched.add(i.href),new Promise(function(e,t){var n=document.createElement("link");n.rel="prefetch",n.href=i.href,n.onload=e,n.onerror=t,document.head.appendChild(n)}).catch(function(){})}},{key:"_prepareUrl",value:function(e){if(null===e||"object"!==(void 0===e?"undefined":r(e))||!1 in e||-1===["http:","https:"].indexOf(e.protocol))return null;var t=e.href.substring(0,this.config.siteUrl.length),n=this._getPathname(e.href,t),i={original:e.href,protocol:e.protocol,origin:t,pathname:n,href:t+n};return this._isLinkOk(i)?i:null}},{key:"_getPathname",value:function(e,t){var n=t?e.substring(this.config.siteUrl.length):e;return n.startsWith("/")||(n="/"+n),this._shouldAddTrailingSlash(n)?n+"/":n}},{key:"_shouldAddTrailingSlash",value:function(e){return this.config.usesTrailingSlash&&!e.endsWith("/")&&!this.regex.fileExt.test(e)}},{key:"_isLinkOk",value:function(e){return null!==e&&"object"===(void 0===e?"undefined":r(e))&&(!this.prefetched.has(e.href)&&e.origin===this.config.siteUrl&&-1===e.href.indexOf("?")&&-1===e.href.indexOf("#")&&!this.regex.excludeUris.test(e.href)&&!this.regex.images.test(e.href))}}],[{key:"run",value:function(){"undefined"!=typeof RocketPreloadLinksConfig&&new n(new RocketBrowserCompatibilityChecker({capture:!0,passive:!0}),RocketPreloadLinksConfig).init()}}]),n}();t.run();
+}());
+
+//# sourceURL=rocket-preload-links-js-after
+</script>
+<script id="cmplz-cookiebanner-js-extra">
+var complianz = {"prefix":"cmplz_","user_banner_id":"1","set_cookies":[],"block_ajax_content":"0","banner_version":"15","version":"6.1.2","store_consent":"","do_not_track":"","consenttype":"optin","region":"eu","geoip":"","dismiss_timeout":"","disable_cookiebanner":"","soft_cookiewall":"","dismiss_on_scroll":"","cookie_expiry":"365","url":"/netspace-navrh/wp-json/complianz/v1/","locale":"lang=sk&locale=sk_SK","set_cookies_on_root":"0","cookie_domain":"","current_policy_id":"15","cookie_path":"/netspace-navrh/","tcf_active":"","placeholdertext":"Kliknut\u00edm prijmete marketingov\u00e9 s\u00fabory cookie a povol\u00edte tento obsah","css_file":"/netspace-navrh/wp-content/uploads/complianz/css/banner-{banner_id}-{type}.css?v=15","page_links":{"eu":{"cookie-statement":{"title":"Z\u00e1sady pou\u017e\u00edvania s\u00faborov cookies","url":"/netspace-navrh/cookie-policy-eu/"},"privacy-statement":{"title":"Obchodn\u00e9 podmienky","url":"/netspace-navrh/?page_id=732"}}},"tm_categories":"","forceEnableStats":"","preview":"","clean_cookies":""};
+//# sourceURL=cmplz-cookiebanner-js-extra
+</script>
+<script   defer id="cmplz-cookiebanner-js" src="/netspace-navrh/wp-content/plugins/complianz-gdpr/cookiebanner/js/complianz.min.js?ver=6.1.2-b-modified-1702392489"></script>
+<script id="cf7-extras-js-extra">
+var cf7_extras = {"events":{"track-ga":[359],"redirect-success":[]},"forms":{"359":{"title":"Kontaktn\u00fd formul\u00e1r - \u010dl\u00e1nky","redirect_url":""},"1775":{"title":"Cenova ponuka na vy\u017eiadanie","redirect_url":""}}};
+//# sourceURL=cf7-extras-js-extra
+</script>
+<script data-minify="1"   id="cf7-extras-js" src="/netspace-navrh/wp-content/cache/min/1/wp-content/plugins/contact-form-7-extras/assets/js/controls-3501723a5115117edfc37701173dbadf.js"></script>
+				<script data-no-minify="1" type="text/plain" data-service="google-analytics" async data-category="statistics" src="/netspace-navrh/wp-content/cache/busting/1/gtm-5b9ce472ce82ed611a40c47fb0ad2a5c.js"></script><!-- Statistics script Complianz GDPR/CCPA -->
+					<script type="text/plain" data-category="statistics">window['gtag_enable_tcf_support'] = false;
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'UA-198302165-1', {
+	cookie_flags:'secure;samesite=none',
+	'anonymize_ip': true
+});
+</script><script type="text/javascript" id="slb_context">/* <![CDATA[ */if ( !!window.jQuery ) {(function($){$(document).ready(function(){if ( !!window.SLB ) { {$.extend(SLB, {"context":["public","user_guest"]});} }})})(jQuery);}/* ]]> */</script>
+<script>window.lazyLoadOptions={elements_selector:"img[data-lazy-src],.rocket-lazyload",data_src:"lazy-src",data_srcset:"lazy-srcset",data_sizes:"lazy-sizes",class_loading:"lazyloading",class_loaded:"lazyloaded",threshold:300,callback_loaded:function(element){if(element.tagName==="IFRAME"&&element.dataset.rocketLazyload=="fitvidscompatible"){if(element.classList.contains("lazyloaded")){if(typeof window.jQuery!="undefined"){if(jQuery.fn.fitVids){jQuery(element).parent().fitVids()}}}}}};window.addEventListener('LazyLoad::Initialized',function(e){var lazyLoadInstance=e.detail.instance;if(window.MutationObserver){var observer=new MutationObserver(function(mutations){var image_count=0;var iframe_count=0;var rocketlazy_count=0;mutations.forEach(function(mutation){for(i=0;i<mutation.addedNodes.length;i++){if(typeof mutation.addedNodes[i].getElementsByTagName!=='function'){continue}
+if(typeof mutation.addedNodes[i].getElementsByClassName!=='function'){continue}
+images=mutation.addedNodes[i].getElementsByTagName('img');is_image=mutation.addedNodes[i].tagName=="IMG";iframes=mutation.addedNodes[i].getElementsByTagName('iframe');is_iframe=mutation.addedNodes[i].tagName=="IFRAME";rocket_lazy=mutation.addedNodes[i].getElementsByClassName('rocket-lazyload');image_count+=images.length;iframe_count+=iframes.length;rocketlazy_count+=rocket_lazy.length;if(is_image){image_count+=1}
+if(is_iframe){iframe_count+=1}}});if(image_count>0||iframe_count>0||rocketlazy_count>0){lazyLoadInstance.update()}});var b=document.getElementsByTagName("body")[0];var config={childList:!0,subtree:!0};observer.observe(b,config)}},!1)</script><script data-no-minify="1" async src="/netspace-navrh/wp-content/plugins/wp-rocket/assets/js/lazyload/16.1/lazyload.min.js"></script></html>
+
+
+<!-- This website is like a Rocket, isn't it? Performance optimized by WP Rocket. Learn more: https://wp-rocket.me - Debug: cached@1795935181 -->

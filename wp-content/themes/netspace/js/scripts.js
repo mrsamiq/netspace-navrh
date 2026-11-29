@@ -1,0 +1,237 @@
+
+
+$(document).ready(function() {
+	
+	$('#netspace-slider').owlCarousel({
+    loop:true,
+    responsiveClass:true,
+	items:1,
+	navText : ["<i class='fa fa-chevron-left slider-left'></i>","<i class='fa fa-chevron-right slider-right'></i>"],
+    nav:true,
+	smartSpeed: 1500,
+    pagination:false,
+	autoplayTimeout: 7000,  
+    autoplay:true
+	
+	});
+
+	$("#servis-slider").owlCarousel({
+
+	loop:true,
+	responsiveClass:true,
+    responsive:{
+        0:{
+            items:1
+        },
+        600:{
+            items:1
+        },
+		1280:{
+            items:2
+        },
+		1366:{
+            items:3
+        },
+		2000:{
+            items:4
+        }
+    },
+	smartSpeed: 1500,
+    pagination:false,
+	autoplayTimeout: 7000,  
+    autoplay:true
+	
+	});
+
+   
+
+    $("#blog-slider").owlCarousel({
+
+    loop:true,
+	responsiveClass:true,
+    responsive:{
+        0:{
+            items:1
+        },
+        600:{
+            items:1
+        },
+        1000:{
+            items:2
+        },
+		
+		1280:{
+            items:3
+        },
+		1640:{
+            items:4
+        },
+		2000:{
+            items:4
+        }
+    },
+	smartSpeed: 1500,
+    pagination:false,
+	autoplayTimeout: 7000,  
+    autoplay:true
+	
+    });
+	
+	
+	
+	
+});
+
+
+var prevScrollpos = window.pageYOffset;
+
+window.onscroll = function() {
+  var currentScrollPos = window.pageYOffset;
+  if (prevScrollpos+350 > currentScrollPos ) {
+	document.getElementById("ns_burger").classList.add("burger-show");
+    document.getElementById("ns_burger").classList.remove("burger-hide");
+	
+	document.getElementById("ns_cta_phone_bottom").classList.add("nsphone-show");
+	document.getElementById("ns_cta_phone_bottom").classList.remove("nsphone-hide");
+
+    var x = document.getElementsByClassName("car-show-content");
+    var i;
+    for (i = 0; i < x.length; i++) {
+    x[i].classList.add("active-car");
+    }
+
+    for (i = 0; i < x.length; i++) {
+    x[i].classList.remove("inactive-car");
+    }
+
+  } else {
+	document.getElementById("ns_burger").classList.add("burger-show");
+	document.getElementById("ns_burger").classList.remove("burger-hide");
+	
+	document.getElementById("ns_cta_phone_bottom").classList.add("nsphone-show");
+	document.getElementById("ns_cta_phone_bottom").classList.remove("nsphone-hide");
+
+    var x = document.getElementsByClassName("car-show-content");
+    var i;
+    for (i = 0; i < x.length; i++) {
+    x[i].classList.add("active-car");
+    }
+
+    for (i = 0; i < x.length; i++) {
+    x[i].classList.remove("inactive-car");
+    }
+
+  }
+  if (window.scrollY <= 100) { 
+	 document.getElementById("ns_burger").classList.add("burger-hide");
+	document.getElementById("ns_burger").classList.remove("burger-show");
+	
+	document.getElementById("ns_cta_phone_bottom").classList.add("nsphone-hide");
+	document.getElementById("ns_cta_phone_bottom").classList.remove("nsphone-show");
+
+    var x = document.getElementsByClassName("car-show-content");
+    var i;
+    for (i = 0; i < x.length; i++) {
+    x[i].classList.add("inactive-car");
+    }
+
+    for (i = 0; i < x.length; i++) {
+    x[i].classList.remove("active-car");
+    }
+
+  }
+  prevScrollpos = prevScrollpos;
+} 
+
+
+$('#ns_burger').on('click', function(){
+    $('.ns-burger-icon').toggleClass('active');
+    $('#ns_burger_menu') .toggleClass('active');
+    $('body').toggleClass('burger-body');
+})
+
+
+$(document).ready(function(){
+$('ul.ontop-menu li.menu-unclickable').click( function(){
+    if ( $(this).hasClass('active') ) {
+        $(this).removeClass('active');
+    } else {
+        $('li.menu-unclickable.active').removeClass('active');
+        $(this).addClass('active');    
+    }
+});
+});
+
+
+$(document).scroll(function () {
+    var y = $(this).scrollTop();
+    if (y > 650 && y < 2500) {
+        $('.c-bg-content').fadeIn();
+		$('.c-bg-content-2').fadeIn();
+    } else {
+        $('.c-bg-content').fadeOut();
+	    $('.c-bg-content-2').fadeIn();
+    }
+
+});
+
+
+$(document).ready(function(){
+  // Add smooth scrolling to all links
+  $("a.body").on('click', function(event) {
+
+    // Make sure this.hash has a value before overriding default behavior
+    if (this.hash !== "") {
+      // Prevent default anchor click behavior
+      event.preventDefault();
+
+      // Store hash
+      var hash = this.hash;
+
+      // Using jQuery's animate() method to add smooth page scroll
+      // The optional number (800) specifies the number of milliseconds it takes to scroll to the specified area
+      $('html, body').animate({
+        scrollTop: $(hash).offset().top
+      }, 800, function(){
+   
+        // Add hash (#) to URL when done scrolling (default click behavior)
+        window.location.hash = hash;
+      });
+    } // End if
+  });
+});
+
+// external js: isotope.pkgd.js
+
+// init Isotope
+var $grid = $('.grid').isotope({
+  itemSelector: '.element-item'
+});
+// filter functions
+var filterFns = {
+  // show if number is greater than 50
+  numberGreaterThan50: function() {
+    var number = $(this).find('.number').text();
+    return parseInt( number, 10 ) > 50;
+  },
+  // show if name ends with -ium
+  ium: function() {
+    var name = $(this).find('.name').text();
+    return name.match( /ium$/ );
+  }
+};
+// bind filter button click
+$('.filters-button-group').on( 'click', 'button', function() {
+  var filterValue = $( this ).attr('data-filter');
+  // use filterFn if matches value
+  filterValue = filterFns[ filterValue ] || filterValue;
+  $grid.isotope({ filter: filterValue });
+});
+// change is-checked class on buttons
+$('.button-group').each( function( i, buttonGroup ) {
+  var $buttonGroup = $( buttonGroup );
+  $buttonGroup.on( 'click', 'button', function() {
+    $buttonGroup.find('.is-checked').removeClass('is-checked');
+    $( this ).addClass('is-checked');
+  });
+});

@@ -1,0 +1,572 @@
+
+/* MOBILE  */
+
+@media (max-width: 600px ) {
+	
+	#wpadminbar {display:none !important;}
+	header {min-height:100vh;}
+	.burger-widget.cta-kontakt {display:none;}
+	.burger-widget.cta-nuo {display:none;}
+	header.page {min-height:30px !important;}
+	p {font-size:0.9rem;}
+	.rank-math-breadcrumb {margin-top:50px;}
+}
+
+/* PADDINGS */ 
+
+@media (max-width: 600px ) {
+	.p-t100 {padding-top:60px;}
+	.p-b100 {padding-bottom:60px;}
+	.ns-top-block,
+	.ns-content {padding-left:10px;padding-right:10px;}
+}
+/* TOP BAR */
+
+@media (max-width: 1024px ) {
+	.ns-top-bar {display:none;}
+}
+
+@media (min-width: 1024px ) and (max-width:1680px) {
+	.ns-top-bar .slogan {display:none;}
+}
+
+/* MENU BAR */
+
+@media (max-width: 600px ) {
+	.ns-cta {display:none;}
+	.ns-search span {border:none;}
+	.ns-menu-bar {top:30px;}
+	.ns-logo {max-width:150px;
+	margin-top:0;}
+	.ns-main-menu {display:none;}
+}
+
+@media (min-width: 600px ) and (max-width:1024px) {
+	.ns-cta {display:block !important;margin-right:100px;}
+	.ns-main-menu {display:none;}
+	.ns-menu-bar {top:30px;}
+}
+
+@media (min-width: 1024px ) and (max-width:1280px) {
+	.ns-cta {display:none;}
+	.main-menu li a, .main-menu li.menu-unclickable a {padding: 0.8em 0.7em 0.7em 0.7em;}
+}
+
+@media (min-width: 1280px ) and (max-width:1640px) {
+	.main-menu li a, .main-menu li.menu-unclickable a {padding: 0.8em 0.7em 0.7em 0.7em;}
+}
+
+/* SLIDER */
+
+@media (max-width: 1368px ) {
+	header {
+		min-height:auto;
+	}
+	.ns-slider-wrap {
+		margin-top:130px;
+		position:relative !important;
+		display:block;
+		min-height:auto  !important;;
+		}
+	#netspace-slider .slides-content.p-lr30 {
+		padding-left: 15px !important;
+        padding-right: 15px !important;
+		}
+	.carouselns  {max-width:100%;}
+	#netspace-slider .slides-content-img img {max-width:100%;}
+	.slides-content-img {margin:60px 0;}
+	#netspace-slider .c-gray {
+		width:75vw;
+		height:75vw;
+		top:10vh;
+		}
+	.slides-content h3 { font-size:2rem !important; }
+	 
+	.fa.slider-left,
+	.fa.slider-right {display:none;}
+	.ns-button.md {font-size:0.8rem !important;}
+	#netspace-slider .c-base {
+		width:90%;
+		height:90%;
+		top:auto;
+		left:3vw;
+		bottom:0;
+		background-repeat:no-repeat;
+		}
+	#netspace-slider .slides-content p {
+		font-size:1em !important;
+	}
+	
+	.slides-links li a {
+		font-size:1em;
+	}
+	.car-content h3 {
+	font-size:1.1em !important;
+	}
+	
+	.slides-content-img {
+		margin-top:0px !important;
+	}
+}
+
+@media (min-width: 1024px ) and (max-width:1336px){
+	.slides-content h3 { font-size:2rem !important; }
+	.slides-links {
+		margin:1em 0;
+	}
+	
+	.car-slides .car-slider-content h3 {
+		font-size:1.6em;
+		padding:0.8em;
+	}
+}
+
+/* HEADER SLIDER - CAR */
+
+@media (max-width: 1024px ) {
+	.header-slider {
+		position:relative;
+		display:block;
+		height:auto !important;	
+	}
+	.ns-burger {
+		top:1em;
+		right:1em;
+	}
+}
+/* CONTENT */
+@media (max-width: 600px ) {
+	.ns-content h2,
+	.ns-content h4	{
+		font-size:1.4rem;
+	}
+	
+	.ns-content h3 {
+		font-size:1.6rem;
+	}
+	.ns-content h1 {
+		font-size:1.8rem;
+	}
+	
+	.ns-content ul {
+		margin: 2em 0;
+		padding:0 1em;
+		font-size:0.9rem;
+	}
+	
+	.ns-content blockquote cite {
+		font-size:0.9rem;
+	}
+
+}
+
+@media (max-width: 600px ) {
+
+/* UVOD BLOK */
+	.ns-top-block h1 {
+		font-size:1.8rem;
+	}
+	
+	.ntb-content.ntb-hero {
+		margin-top:60px;
+		padding:0px 15px !important;
+		margin-bottom:0px;
+	}
+	
+	.ntb-content.ntb-hero img {
+		width:auto;
+		max-height:250px;
+	}
+	
+	.order-1 .ntb-content.ntb-hero {
+		margin-bottom:60px;
+		margin-top:0px;
+	}
+	
+}
+
+/* IKONS */
+
+@media (max-width: 600px ) {
+	.ns-ikon {font-size:1.2rem;}
+	.ns-ikon i {float:left;}
+	.ns-ikon h5{width:auto;float:left;margin-left:0.5em;font-size:0.9rem;}
+}
+
+/* SERVIS BLOK */
+
+@media (max-width: 1024px ) {
+	.ns-servis {
+		left:auto;
+		padding-bottom:0px !important;
+	}
+	.ns-servis-content {
+		padding-top:60px;
+	}
+	.ns-servis-content h2 {
+		font-size:1.6rem;
+	}
+	
+	.ns-servis-base {
+		width:100vw;
+		height: 100vw;
+	}
+}
+
+/* SLIDES */ 
+
+@media (max-width: 600px ) {
+	.slides .slides-content h3 {
+		font-size:1.6rem;
+	}
+	
+	.slides .slides-content p {
+		font-size:0.9rem;
+	}
+	
+	.slides-content .slides-links a {
+		font-size:0.9rem;
+	}
+}
+
+/* TABULKA */
+
+@media (max-width: 600px ) {
+	.ns-tabulka .table td {
+		font-size:0.9rem;
+	}
+	
+	.ns-tabulka .table td {
+		padding:0 15px;
+	}
+	
+	.ns-tabulka .table tr td:first-child {padding-top:30px;}
+	.ns-tabulka .table tr td:last-child {padding-bottom:30px;}
+	
+	.ns-tabulka .table tr td:first-child label {
+		position:absolute;
+		top:-10px;
+	}
+}
+
+/* CTA BLOK */
+
+@media (max-width: 1024px ) {	
+	.ns-cta-section .cta-img {
+		display:none;
+	}
+	
+	.ns-cta-con-resp.img {
+		width:100%
+	}
+	
+	.ns-cta-con-resp h3 {
+		font-size:1.6rem !important;
+	}
+	
+	.ns-cta-section .ns-cta-content p {
+		margin-top:30px;
+		font-size:1rem;
+	}
+	
+	.ns-cta-section .ns-cta-phone {
+		margin:30px 0 0 0;
+	}
+}
+
+/* NUO BLOK */
+
+@media (max-width: 768px ) {
+	.ns-nuo-section .nuo-content h2 {
+		font-size:1.6rem;
+	}
+	
+	.ns-nuo-section img {
+		margin-top:60px;
+	}
+	
+	.nuo-tv-program li {
+		width:98%;
+	}
+	
+	.nuo-tv .nuo-tv-program {
+		margin-top:60px;
+	}
+}
+
+/* NOVINKY BLOK*/
+
+@media (max-width: 1024px ) {	
+	#blog-slider {
+    left:auto;
+	}
+	
+	.ns-blog-head.p-lr30 {
+		padding:0 10px;
+	}
+	.ns-blog-categories {float:right;margin-top:10px;}
+	.ns-blog-categories li a {
+		padding:0 10px;
+	}
+	
+	.ns-blog-categories li {
+		padding-right:10px;
+		margin-right:10px;
+	}
+	
+	.ns-blog-categories li:after {
+		content: "|";
+		position:absolute;
+		margin-left:10px;
+	}
+	
+	.ns-blog-categories li:last-child:after {
+		display:none;
+	}
+	
+	.blog-img-desc {
+		margin-top:30px;
+	}
+	
+	.blog-img-desc .blog-img-wrap {
+		height:250px;
+	}
+	
+	.blog-desc .addtoany_shortcode {
+		margin-top:0.5em;
+		float:left;
+	}
+	
+	.blog-desc .addtoany_shortcode a span {
+		height:24px !important;
+		width:24px !important;
+	}
+}
+	
+/* BURGER MENU */
+
+@media (max-width: 1024px ) {
+
+	.burger-widget.cta-kontakt,
+    .burger-widget.cta-nuo	{
+		display:none;
+	}
+	.car-show-content.inactive-car {
+		display:block;
+	}
+	
+	.ns-burger {
+		position:fixed;
+		display:inline-block !important;
+		width:50px;
+		height:50px;
+		top:1.2rem;
+		right:2em;
+		background:rgba(255,255,255,0.7);
+		
+	}
+
+	
+	.ns-servis-base {
+		display:none;
+	}
+	
+	.ns-burger-icon.active {
+    background: url(img/nav-open-ns.svg) center center;
+	}
+	.ns-burger-icon { 
+		margin-top:12px;
+		background: url(img/nav-close-ns.svg) center center;
+	}
+}
+
+/* SIDEBAR */
+
+@media (max-width: 600px ) {
+	.sidebar-item {
+		position:relative;
+		top: auto;
+		left: auto;
+		margin-left:0;
+		width:100%;
+		border-left:none;
+	}
+	
+	.sticky-element {
+	  position: relative;
+	  top: auto;
+	  z-index:9000;	
+	  background:#fff;
+	}
+	
+	.side-contact,
+	.ns_social,
+	.blog-side,
+	.side-nuo-cta	{
+		padding-left:0px;
+		padding-right:0px;
+	}
+	
+	h4.blog-feed {
+		font-size:1.4rem;
+	}
+}
+
+/* footer */
+
+@media (max-width: 1024px ) {
+	footer {
+		margin-top:40px;
+	}
+}
+/* PHONE */
+@media (max-width: 600px ) {
+	.nsphone-hide {display:none;}
+	.nsphone-show {display:block !important;}
+
+}
+
+@media (max-width: 640px ) {
+
+ 
+ 
+ 
+	section.p-t50 {
+		padding-top:30px;
+	}
+
+	.ns-sercar {
+		padding-top:80px;
+		display: inline-block;
+	}
+	.ns-serv {
+		display: inline-block;
+		width:100%;
+		padding:1.5rem;
+		float: left;
+	}
+	.ns-serv picture {
+		position:relative;
+		float:right;
+		width:94%;
+		max-height: auto;
+		top:unset;
+		right:unset;
+	}
+	.ns-serv img {
+		position:relative;
+		float:left;
+		width:90%;
+		height: auto;
+	}
+
+	.ns-serv:hover  picture {
+		right: unset;
+	}
+
+	.ns-serv .btn-ser-con {
+		margin-top:1rem;
+		width:100%;
+	}
+
+	.ns-serv a h4 {
+		font-size: 1.2rem;
+	}
+
+	.ns-serv a h3 {
+		font-size:1.6rem;
+	}
+
+	.btn-ser-con span {
+		font-size:0.95rem;
+		padding:0.6rem 1.1rem;
+	}
+
+}
+
+@media (min-width: 1639px ) and (max-width: 1919px ) {
+	.ns-serv picture {
+		right:-130px;
+	}
+
+	.ns-serv:hover  picture {
+		right: -115px;
+	}
+}
+
+@media (min-width: 1024px ) and (max-width: 1639px ) {
+
+	.ns-serv {
+		display: inline-block;
+		width:50%;
+		padding:2.5rem 1.5rem;
+		float: left;
+		min-height: 400px;
+	}
+	.ns-serv picture {
+		position:relative;
+		float:right;
+		width:80%;
+		max-height: unset;
+		top:unset;
+		right:unset;
+	}
+	.ns-serv img {
+		position:relative;
+		float:left;
+		width:80%;
+		max-height: unset;
+	}
+
+	.ns-serv:hover  picture {
+		right: unset;
+	}
+
+	.ns-serv .btn-ser-con {
+		margin-top:1rem;
+		width:100%;
+	}
+
+}
+
+@media (min-width:  560px ) and (max-width: 1024px ) {
+
+	.sticky-element {
+		position:relative;
+		top:unset;
+	}
+
+
+	.sidebar-item {
+		position: relative;
+		top:unset;
+		left:unset;
+		margin-left:0;
+		border-left:none;
+	}
+}
+
+
+@media (min-width: 639px ) and (max-width: 1023px ) {
+	.ns-sercar {
+		padding-top: 70px;
+	}
+	.ns-serv {
+		width:100%;
+	}
+	
+	.ns-burger {
+		top:2.5rem;
+	
+}
+
+
+@media (min-width: 1180px ) and (max-width: 1460px ) {
+	.ns-logo {
+		max-width: 165px !important;
+	  margin-top: 1.4rem; 
+		}
+}
+
+
+
