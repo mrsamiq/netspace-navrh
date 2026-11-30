@@ -1,0 +1,289 @@
+.ns-top-bar,
+.ns-menu-bar,
+.ns-logo,
+.burger-show,
+.burger-hide,
+.ns-top-block,
+.ntb-hero,
+.ntb-hero img,
+.ns-services,
+.ns-content,
+footer .container,
+.ns-cta-section .ns-cta-content,
+#netspace-slider .slides-content,
+#netspace-slider .slides-content-img img,
+.header-slider .car-slides .car-slider-content,
+.car-show-content.active-car,
+.car-show-content.inactive-car,
+.ontop-menu li.menu-item-has-children.active ul.sub-menu,
+.ns-button:hover,
+.btn-ns-white:hover,
+.burger-widget.cta-nuo .cta-nuo-burger-link:hover,
+.ns-search span:hover,
+.ns-cta:hover .ns-cta-menu,
+.car-slides .col-lg-3:hover,
+.partner a:hover img,
+.nuo-tv-cta:hover,
+.tv-csfd:hover,
+.tv-logo:hover,
+.nuo-tv-program li:hover,
+footer .keywords a:hover,
+.blog-side-feed:hover,
+.side-nuo-button:hover,
+.img-side-nuo img:hover,
+.side-nuo-cta h4:hover,
+.wpcf7 input[type=submit],
+.wpcf7 input[type=submit]:hover,
+.wpcf7 input[type=submit]:active,
+.cmplz-blocked-content-container {
+    animation: none;
+}
+
+.main-menu li.menu-item-has-children:hover ul.sub-menu li {
+    opacity: 1;
+    animation: none;
+}
+
+.ns-serv picture,
+.ns-serv .c1,
+.ns-serv .c2 {
+    transition: none;
+}
+
+.ns-serv:hover picture {
+    right: -60px;
+}
+
+.ns-serv:hover .c1 {
+    top: -200px;
+    right: 5%;
+    width: 550px;
+    height: 550px;
+}
+
+.ns-serv:hover .c2 {
+    bottom: -200px;
+    left: 5%;
+    width: 550px;
+    height: 550px;
+}
+
+.ns-servis {
+    left: auto;
+    overflow: hidden;
+}
+
+html #cmplz-manage-consent {
+    margin-top: .5em;
+}
+
+html #cmplz-manage-consent .cmplz-manage-consent {
+    position: static !important;
+    width: auto !important;
+    min-width: 0 !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 8px 0 !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    color: #fff !important;
+    font-size: 1rem !important;
+    line-height: 1.5 !important;
+    text-decoration: underline;
+    animation: none !important;
+}
+
+@media (min-width:1639px) and (max-width:1919px) {
+    .ns-serv:hover picture {
+        right: -130px;
+    }
+}
+
+@media (max-width:1638px) {
+    .ns-serv:hover picture {
+        right: unset;
+    }
+}
+
+@media (min-width:1025px) and (max-width:1576px) {
+    .ns-sercar {
+        padding-top: 205px;
+    }
+
+    header.page {
+        min-height: 160px !important;
+    }
+}
+
+@media (min-width:1641px) and (max-width:1699px) {
+    .main-menu li a,
+    .main-menu li.menu-unclickable a {
+        padding: .8em .7em .7em .7em;
+    }
+}
+
+@media (min-width:1025px) and (max-width:1280px) {
+    .ns-cta {
+        display: block;
+    }
+}
+
+@media (min-width:1025px) and (max-width:1179px) {
+    .main-menu li a,
+    .main-menu li.menu-unclickable a {
+        padding: .8em .45em .7em;
+        font-size: .875rem;
+    }
+}
+
+@media (max-width:1024px) {
+    .ns-menu-bar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 72px;
+        padding: 0 16px;
+        display: flex;
+        align-items: center;
+        background: #fff;
+        box-shadow: 0 1px 0 rgba(45, 66, 85, .08);
+        z-index: 9000;
+    }
+
+    .ns-menu-bar .ns-cta {
+        float: none;
+        margin: 0 66px 0 auto;
+    }
+
+    #ns_burger.ns-burger {
+        top: 11px;
+        right: 12px;
+        background: transparent;
+    }
+
+    .ns-sercar {
+        padding-top: 72px;
+    }
+
+    .nsphone-show {
+        display: block !important;
+    }
+
+    .ns-cta-section .ns-cta-content .ns-cta-phone {
+        display: block;
+        clear: both;
+        margin: 24px 0 0;
+    }
+}
+
+@media (min-width:601px) and (max-width:1024px) {
+    header.page {
+        min-height: 72px !important;
+    }
+}
+
+@media (min-width:641px) and (max-width:1023px) {
+    .ns-serv {
+        display: inline-block;
+        width: 50%;
+        padding: 2.5rem 1.5rem;
+        float: left;
+        min-height: 400px;
+    }
+
+    .ns-serv picture {
+        position: relative;
+        float: right;
+        width: 80%;
+        max-height: none;
+        top: auto;
+        right: auto;
+    }
+
+    .ns-serv img {
+        position: relative;
+        float: left;
+        width: 80%;
+        height: auto;
+        max-height: none;
+    }
+
+    .ns-serv .btn-ser-con {
+        margin-top: 1rem;
+        width: 100%;
+    }
+
+    .ns-serv a h4 {
+        font-size: 1.2rem;
+    }
+
+    .ns-serv a h3 {
+        font-size: 1.6rem;
+    }
+}
+
+@media (max-width:767px) {
+    .ns-logo a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+    }
+
+    #ns_burger .ns-burger-icon,
+    #ns_burger .ns-burger-icon.active {
+        display: block;
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        background-size: 25px 25px;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+
+    footer .footer-menu li {
+        margin-bottom: 0;
+    }
+
+    footer .footer-menu a,
+    footer .footer-widget p a,
+    .feed-desc a.read-more,
+    .blog-list-desc a,
+    .sticky-menu-side a,
+    .side-contact-list a,
+    .rank-math-breadcrumb a,
+    .ns-prevadzky-info li a,
+    #cmplz-document .cookies-per-purpose .name a {
+        display: inline-block;
+        padding-top: 7px;
+        padding-bottom: 7px;
+    }
+
+    .a2a_kit a {
+        padding: 4px;
+    }
+
+    .cmplz-cookiebanner .cmplz-close {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-width: 32px;
+        min-height: 32px;
+    }
+
+    #cmplz-document .cmplz-service-description,
+    #cmplz-document .cmplz-sharing-data,
+    #cmplz-document .cookies-per-purpose {
+        box-sizing: border-box;
+        max-width: 100%;
+        overflow-wrap: anywhere;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #ns_burger_menu.active {
+        animation: none;
+    }
+}

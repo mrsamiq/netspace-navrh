@@ -11,7 +11,7 @@ $(document).ready(function() {
 	smartSpeed: 1500,
     pagination:false,
 	autoplayTimeout: 7000,  
-    autoplay:true
+    autoplay:false
 	
 	});
 
@@ -26,6 +26,9 @@ $(document).ready(function() {
         600:{
             items:1
         },
+        1000:{
+            items:2
+        },
 		1280:{
             items:2
         },
@@ -39,7 +42,7 @@ $(document).ready(function() {
 	smartSpeed: 1500,
     pagination:false,
 	autoplayTimeout: 7000,  
-    autoplay:true
+    autoplay:false
 	
 	});
 
@@ -73,7 +76,7 @@ $(document).ready(function() {
 	smartSpeed: 1500,
     pagination:false,
 	autoplayTimeout: 7000,  
-    autoplay:true
+    autoplay:false
 	
     });
 	
@@ -166,11 +169,11 @@ $('ul.ontop-menu li.menu-unclickable').click( function(){
 $(document).scroll(function () {
     var y = $(this).scrollTop();
     if (y > 650 && y < 2500) {
-        $('.c-bg-content').fadeIn();
-		$('.c-bg-content-2').fadeIn();
+        $('.c-bg-content').show();
+		$('.c-bg-content-2').show();
     } else {
-        $('.c-bg-content').fadeOut();
-	    $('.c-bg-content-2').fadeIn();
+        $('.c-bg-content').hide();
+	    $('.c-bg-content-2').show();
     }
 
 });
