@@ -287,3 +287,8 @@ html #cmplz-manage-consent .cmplz-manage-consent {
         animation: none;
     }
 }
+
+body .tb-menu li:last-child:not(:first-child) a {
+    font-weight: 400;
+    opacity: .75;
+}
