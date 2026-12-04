@@ -1133,6 +1133,16 @@ body section.ns-content:last-of-type {
     }
 }
 
+@media (min-width:1280px) {
+    body header.page {
+        min-height: 0 !important;
+    }
+
+    body section.ns-content:first-of-type:not(:has(+ section.ns-top-block)):not(.p-t50) {
+        padding-top: 64px;
+    }
+}
+
 body footer {
     margin-top: 0;
     padding: 64px 0 40px;
