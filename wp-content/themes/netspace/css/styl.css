@@ -1561,6 +1561,10 @@ body .uv-dvojica-obrazok img {
     height: auto;
 }
 
+body #firmy .uv-dvojica-obrazok img {
+    mix-blend-mode: multiply;
+}
+
 body .uv-od-cena {
     display: flex;
     flex-wrap: wrap;
@@ -1581,7 +1585,7 @@ body .uv-od-cena-suma {
     font-weight: 900;
     line-height: 1;
     letter-spacing: -.02em;
-    color: var(--ns-tmavomodra);
+    color: var(--ns-zelena);
 }
 
 body #internet .uv-od-cena-suma {
@@ -1720,7 +1724,7 @@ body .uv-vyhody li:has(.uv-vyhoda-odkaz):hover {
 }
 
 body .uv-vyhody .uv-vyhoda-odkaz:hover {
-    color: var(--ns-tmavomodra);
+    color: #5A8A00;
 }
 
 body .uv-vyhoda-ikona {
@@ -1730,7 +1734,7 @@ body .uv-vyhoda-ikona {
     width: 53px;
     height: 53px;
     border-radius: 50%;
-    background: var(--ns-tmavomodra);
+    background: var(--ns-zelena);
     box-shadow: 0 0 0 3px #F6F6F6;
     color: #fff;
 }
@@ -1775,7 +1779,7 @@ body .uv-kontakt-linka {
 }
 
 body .uv-kontakt-linka + .uv-kontakt-linka {
-    background: linear-gradient(170deg, #1B3380, #213C92 45%, #4661B7);
+    background: linear-gradient(170deg, #24384A, #2D4255 45%, #46596B);
 }
 
 body .uv-sekcia .uv-kontakt-linka h3 {
@@ -1802,8 +1806,14 @@ body .uv-kontakt-telefon:hover {
     text-decoration: underline;
 }
 
+body .uv-kontakt-sms {
+    margin-right: 10px;
+    font-size: .5em;
+    vertical-align: .2em;
+}
+
 body .uv-kontakt-linka p {
-    margin: 8px 0 0;
+    margin: 8px 0 18px;
     font-size: 15px;
     line-height: 22px;
     color: #fff;
@@ -1819,15 +1829,11 @@ body .uv-kontakt-linka .uv-tlacidlo {
 }
 
 body .uv-kontakt-linka + .uv-kontakt-linka .uv-tlacidlo {
-    color: var(--ns-tmavomodra);
+    color: var(--ns-base);
 }
 
 body .uv-kontakt-linka .uv-tlacidlo:hover {
     background: #F6F6FB;
-}
-
-body .uv-kontakt-linka p + .uv-tlacidlo {
-    margin-top: 18px;
 }
 
 body .uv-kontakt-pobocka {
