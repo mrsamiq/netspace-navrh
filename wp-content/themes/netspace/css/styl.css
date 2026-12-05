@@ -148,7 +148,7 @@ body .ns-cta-menu a i {
     margin-right: 8px;
     font-size: 15px;
     line-height: 1;
-    color: var(--ns-ruzova);
+    color: inherit;
 }
 
 body .ns-cta:hover .ns-cta-menu {
