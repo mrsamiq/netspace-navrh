@@ -1329,6 +1329,7 @@ body .ns-sercar .ns-serv .ns-serv-nuo {
         padding: 28px 32px 24px;
     }
 
+    body .main-menu li.ns-mega ul.sub-menu,
     body .main-menu li.ns-mega:hover > ul.sub-menu {
         display: grid;
         grid-template-columns: 2fr 1fr;
@@ -1388,4 +1389,81 @@ body .ontop-menu .ns-mega-nadpis {
     letter-spacing: .04em;
     text-transform: uppercase;
     color: #8C97A2;
+}
+
+body .main-menu > li > a,
+body .tb-menu li a,
+body .ns-cta-menu a {
+    transition: color .2s ease, border-color .2s ease;
+}
+
+@media (min-width:1280px) {
+    body .main-menu > li.menu-item-has-children > a::after {
+        transition: transform .2s ease, margin-top .2s ease;
+    }
+
+    body .main-menu li.menu-item-has-children ul.sub-menu {
+        display: block;
+        visibility: hidden;
+        opacity: 0;
+        transform: translateY(8px);
+        pointer-events: none;
+        transition: opacity .2s ease, transform .2s ease, visibility 0s linear .2s;
+    }
+
+    body .main-menu li.menu-item-has-children:hover > ul.sub-menu {
+        display: block;
+        visibility: visible;
+        opacity: 1;
+        transform: none;
+        pointer-events: auto;
+        transition: opacity .2s ease, transform .2s ease;
+    }
+
+    body .main-menu li.menu-item-has-children ul.sub-menu li {
+        display: block;
+        opacity: 1;
+        animation: none;
+    }
+
+    body .main-menu li.menu-item-has-children ul.sub-menu li a {
+        transition: background-color .15s ease;
+    }
+}
+
+body .ontop-menu li.menu-item-has-children.active ul.sub-menu {
+    animation: ns-podmenu .25s ease;
+}
+
+@keyframes ns-podmenu {
+    from {
+        opacity: 0;
+        transform: translateY(-6px);
+    }
+
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    body .main-menu > li > a,
+    body .main-menu > li.menu-item-has-children > a::after,
+    body .main-menu li.menu-item-has-children ul.sub-menu,
+    body .main-menu li.menu-item-has-children:hover > ul.sub-menu,
+    body .main-menu li.menu-item-has-children ul.sub-menu li a,
+    body .tb-menu li a,
+    body .ns-cta-menu a {
+        transition: none;
+    }
+
+    body .main-menu li.menu-item-has-children ul.sub-menu,
+    body .main-menu li.menu-item-has-children:hover > ul.sub-menu {
+        transform: none;
+    }
+
+    body .ontop-menu li.menu-item-has-children.active ul.sub-menu {
+        animation: none;
+    }
 }
