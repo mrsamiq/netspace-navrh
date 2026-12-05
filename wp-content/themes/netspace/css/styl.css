@@ -1429,6 +1429,10 @@ body .ns-cta-menu a {
     body .main-menu li.menu-item-has-children ul.sub-menu li a {
         transition: background-color .15s ease;
     }
+
+    body .main-menu li.menu-item-has-children.ns-mega > ul.sub-menu {
+        display: grid;
+    }
 }
 
 body .ontop-menu li.menu-item-has-children.active ul.sub-menu {
