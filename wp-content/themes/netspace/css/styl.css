@@ -495,29 +495,30 @@ body .ns-sercar .ns-serv:hover {
     transform: translateY(-3px);
 }
 
-body .ns-sercar .ns-serv .ns-serv-ikona {
+body .ns-sercar .ns-serv picture {
     position: absolute;
-    right: -76px;
-    bottom: -112px;
+    top: auto;
+    right: -24px;
+    bottom: -16px;
+    float: none;
+    width: 52%;
+    max-height: none;
     z-index: 0;
-    width: 430px;
-    height: 430px;
 }
 
-body .ns-sercar .ns-serv[style*="c3009e"] .ns-serv-ikona {
-    fill: #A60086;
+body .ns-sercar .ns-serv picture img {
+    position: static;
+    float: none;
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 290px;
+    object-fit: contain;
+    object-position: right bottom;
 }
 
-body .ns-sercar .ns-serv[style*="00a9e0"] .ns-serv-ikona {
-    fill: #0090BE;
-}
-
-body .ns-sercar .ns-serv[style*="7ab800"] .ns-serv-ikona {
-    fill: #689C00;
-}
-
-body .ns-sercar .ns-serv[style*="2d4255"] .ns-serv-ikona {
-    fill: #18307A;
+body .ns-sercar .ns-serv:hover picture {
+    right: -24px;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -1228,12 +1229,9 @@ body footer .footer-widget {
     }
 }
 
-@media (max-width:1100px) {
-    body .ns-sercar .ns-serv .ns-serv-ikona {
-        right: -58px;
-        bottom: -80px;
-        width: 320px;
-        height: 320px;
+@media (min-width:900px) and (max-width:1023px) {
+    body .ns-sercar .ns-serv picture {
+        width: 50%;
     }
 }
 
@@ -1244,11 +1242,26 @@ body footer .footer-widget {
         padding: 28px 24px;
     }
 
-    body .ns-sercar .ns-serv .ns-serv-ikona {
-        right: -44px;
-        bottom: -54px;
-        width: 240px;
-        height: 240px;
+    body .ns-sercar .ns-serv picture {
+        position: relative;
+        right: auto;
+        bottom: auto;
+        width: calc(70% + 21px);
+        max-width: 340px;
+        margin: -20px auto 12px 0;
+    }
+
+    body .ns-sercar .ns-serv .ns-serv-nuo + picture {
+        max-width: calc(100% - 84px);
+    }
+
+    body .ns-sercar .ns-serv:hover picture {
+        right: auto;
+    }
+
+    body .ns-sercar .ns-serv picture img {
+        max-height: 184px;
+        object-position: left bottom;
     }
 
     body .ns-sercar .ns-serv .btn-ser-con {
@@ -1257,10 +1270,6 @@ body footer .footer-widget {
 
     body .ns-sercar .ns-serv a h3 {
         font-size: 26px;
-    }
-
-    body .ns-sercar .ns-serv .ns-serv-nuo ~ a.btn-serv h3 {
-        max-width: calc(100% - 84px);
     }
 }
 
