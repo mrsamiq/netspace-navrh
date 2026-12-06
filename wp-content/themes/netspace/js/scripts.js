@@ -151,6 +151,7 @@ $('#ns_burger').on('click', function(){
     $('.ns-burger-icon').toggleClass('active');
     $('#ns_burger_menu') .toggleClass('active');
     $('body').toggleClass('burger-body');
+    $('.ns-burger-icon').attr('aria-expanded', $('#ns_burger_menu').hasClass('active'));
 })
 
 
