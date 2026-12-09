@@ -2329,6 +2329,10 @@ body .uv-sekcia-odkaz:hover {
     }
 }
 
+body #ns_cta_phone_bottom {
+    display: none !important;
+}
+
 body .cmplz-cookiebanner {
     --cmplz_banner_width: 360px;
     --cmplz_text_color: var(--ns-base);
