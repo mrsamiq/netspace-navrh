@@ -2158,6 +2158,7 @@ body .uv-kontakt-udaje .uv-ikona {
     height: 24px;
     margin: -1px 10px 0 0;
     padding: 5px;
+    overflow: visible;
     border-radius: 50%;
     background: var(--ns-ruzova);
     color: #fff;
