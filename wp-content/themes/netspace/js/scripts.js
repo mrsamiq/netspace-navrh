@@ -54,23 +54,12 @@ $(document).ready(function() {
 	responsiveClass:true,
     responsive:{
         0:{
-            items:1
+            items:1,
+            margin:12
         },
-        600:{
-            items:1
-        },
-        1000:{
-            items:2
-        },
-		
-		1280:{
-            items:3
-        },
-		1640:{
-            items:4
-        },
-		2000:{
-            items:4
+        901:{
+            items:3,
+            margin:24
         }
     },
 	smartSpeed: 1500,
