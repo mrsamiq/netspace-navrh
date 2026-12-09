@@ -1156,21 +1156,134 @@ body .sidebar-item ul.sticky-menu-side li.cta a.je-aktivny {
     }
 }
 
-body .wpcf7 input[type=text],
-body .wpcf7 input[type=email],
-body .wpcf7 input[type=tel],
-body .wpcf7 textarea {
-    padding: 14px 18px;
-    border: 1.5px solid var(--ns-ramik);
-    border-radius: 14px;
-    background: #fff;
-    box-shadow: none;
+body .wpcf7 .row {
+    margin-right: -8px;
+    margin-left: -8px;
+}
+
+body .wpcf7 .col-md-6,
+body .wpcf7 .col-md-12,
+body .wpcf7 .col-lg-12,
+body .wpcf7 .col-sm-12 {
+    padding: 8px;
+}
+
+body .wpcf7 .wpcf7-form-control-wrap input[type=text],
+body .wpcf7 .wpcf7-form-control-wrap input[type=email],
+body .wpcf7 .wpcf7-form-control-wrap input[type=tel],
+body .wpcf7 .wpcf7-form-control-wrap textarea,
+body .wpcf7 select.wpcf7-select {
+    width: 100%;
+    height: 52px !important;
+    margin: 0;
+    padding: 0 16px !important;
+    border: 1.5px solid #E8E8E8 !important;
+    border-radius: 12px !important;
+    background: #fff !important;
+    box-shadow: none !important;
     font-family: 'Flexo', system-ui, sans-serif;
     font-size: 16px;
+    line-height: 24px;
     color: var(--ns-base);
+    transition: border-color .2s ease;
+}
+
+body .wpcf7 select.wpcf7-select {
+    padding: 0 16px !important;
+}
+
+body .wpcf7 .wpcf7-form-control-wrap textarea {
+    height: 180px !important;
+    min-height: 120px;
+    padding: 14px 16px !important;
+    resize: vertical;
+}
+
+body .cf7-modal .wpcf7 .wpcf7-form-control-wrap textarea {
+    height: 120px !important;
+}
+
+body .wpcf7 .wpcf7-form-control-wrap {
+    display: block;
+}
+
+body .cf7-modal .wpcf7 .wpcf7-form-control-wrap + br {
+    display: none;
+}
+
+body .cf7-modal .wpcf7 .wpcf7-form-control-wrap {
+    margin-bottom: 12px;
+}
+
+body .wpcf7 .wpcf7-form-control-wrap input[type=text]:hover,
+body .wpcf7 .wpcf7-form-control-wrap input[type=email]:hover,
+body .wpcf7 .wpcf7-form-control-wrap input[type=tel]:hover,
+body .wpcf7 .wpcf7-form-control-wrap textarea:hover,
+body .wpcf7 select.wpcf7-select:hover {
+    border-color: #D5D9DF !important;
+}
+
+body .wpcf7 .wpcf7-form-control-wrap input[type=text]:focus,
+body .wpcf7 .wpcf7-form-control-wrap input[type=email]:focus,
+body .wpcf7 .wpcf7-form-control-wrap input[type=tel]:focus,
+body .wpcf7 .wpcf7-form-control-wrap textarea:focus,
+body .wpcf7 select.wpcf7-select:focus {
+    border-color: var(--ns-ruzova) !important;
+    outline: 2px solid var(--ns-base);
+    outline-offset: 2px;
+    box-shadow: none;
+}
+
+body .wpcf7 .wpcf7-form-control-wrap ::placeholder {
+    color: #8C97A2;
+    opacity: 1;
+}
+
+body .wpcf7 .wpcf7-form-control-wrap .wpcf7-not-valid {
+    border-color: var(--ns-ruzova) !important;
+}
+
+body .wpcf7 .wpcf7-not-valid-tip {
+    margin-top: 6px;
+    font-size: 12px;
+    line-height: 16px;
+    color: var(--ns-ruzova);
+}
+
+body .wpcf7 .suhlas-text {
+    margin: 8px 0 12px;
+    font-size: 14px;
+    line-height: 21px;
+    color: #5E6670;
+}
+
+body .wpcf7 .wpcf7-list-item {
+    margin: 0;
+}
+
+body .wpcf7 .wpcf7-acceptance label {
+    display: inline-flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 0;
+    font-size: 15px;
+    line-height: 22px;
+    color: var(--ns-base);
+    cursor: pointer;
+}
+
+body .wpcf7 input.akcept {
+    flex: none;
+    width: 18px;
+    height: 18px;
+    margin: 2px 0 0;
+    accent-color: var(--ns-ruzova);
+    cursor: pointer;
 }
 
 body .wpcf7 input[type=submit] {
+    width: auto;
+    margin-top: 8px;
     padding: 16px 30px 14px;
     border: 0;
     border-radius: 100px;
@@ -1179,6 +1292,91 @@ body .wpcf7 input[type=submit] {
     font-size: 17px;
     font-weight: 900;
     color: #fff;
+    transition: background-color .2s ease;
+}
+
+body .wpcf7 input[type=submit]:hover,
+body .wpcf7 input[type=submit]:active,
+body .wpcf7 input[type=submit]:focus {
+    background: var(--ns-ruzova-tmava) !important;
+}
+
+body .wpcf7 input[type=submit]:focus-visible {
+    outline: 2px solid var(--ns-base) !important;
+    outline-offset: 2px;
+}
+
+body .cf7-modal .cf7-modal__content {
+    max-width: 560px;
+    padding: 32px;
+    border-radius: 24px;
+    box-shadow: 0 24px 60px -20px rgba(45, 66, 85, .35);
+}
+
+body .cf7-modal .cf7-modal__close {
+    position: sticky;
+    top: 0;
+    right: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    margin: -8px -8px 0 12px;
+    border-radius: 50%;
+    background: var(--ns-siva);
+    font-size: 26px;
+    line-height: 1;
+    color: var(--ns-base);
+}
+
+body .cf7-modal .cf7-modal__close:hover {
+    background: #EDEDF3;
+}
+
+body .cf7-modal .wpcf7 h2 {
+    margin: 0 0 6px;
+    font-size: 24px;
+    font-weight: 900;
+    line-height: 30px;
+    color: var(--ns-base);
+}
+
+body .cf7-modal .wpcf7 h2 + p {
+    margin: 0 0 20px;
+    font-size: 15px;
+    line-height: 22px;
+    color: #5E6670;
+}
+
+body .cf7-modal .wpcf7 p {
+    margin: 0;
+}
+
+body .cf7-modal .wpcf7 p.suhlas-text {
+    margin: 4px 0 12px;
+}
+
+body .cf7-modal .wpcf7 .wpcf7-acceptance + br {
+    display: none;
+}
+
+body .ns-tabulka table.ns-table td span.btn {
+    padding: 0;
+    border: 0;
+    font-size: inherit;
+    font-weight: 700;
+    line-height: inherit;
+    white-space: nowrap;
+    color: var(--ns-ruzova);
+}
+
+body .wpcf7 form .wpcf7-response-output {
+    margin: 16px 0 0;
+    padding: 12px 16px;
+    border-radius: 12px;
+    font-size: 15px;
+    line-height: 22px;
 }
 
 body section.ns-servis {
@@ -3093,5 +3291,22 @@ body i.fa-calendar {
 
     body .ns-tabulka table.ns-table td.ns-cena b {
         white-space: nowrap;
+    }
+}
+
+@media (max-width:600px) {
+    body .cf7-modal .cf7-modal__content {
+        padding: 24px 20px;
+        border-radius: 20px;
+    }
+
+    body .cf7-modal .cf7-modal__close {
+        top: 0 !important;
+        right: 0 !important;
+    }
+
+    body .cf7-modal .wpcf7 h2 {
+        font-size: 21px;
+        line-height: 27px;
     }
 }
