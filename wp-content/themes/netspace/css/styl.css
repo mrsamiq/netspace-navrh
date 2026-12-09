@@ -895,6 +895,36 @@ body .ntb-hero img {
     max-height: 300px;
 }
 
+@media (min-width:992px) {
+    body section.ns-top-block .col-lg-6.d-flex {
+        position: relative;
+    }
+
+    body section.ns-top-block .col-lg-6.d-flex .ntb-hero {
+        position: absolute;
+        top: 0;
+        right: 15px;
+        bottom: 0;
+        left: 15px;
+        width: auto;
+        margin: 0;
+        padding: 0;
+    }
+
+    body section.ns-top-block .ntb-hero picture {
+        display: block;
+        width: 100%;
+        height: 100%;
+    }
+
+    body section.ns-top-block .ntb-hero img {
+        width: 100%;
+        height: 100%;
+        max-height: none;
+        object-fit: contain;
+    }
+}
+
 @media (max-width:991px) {
     body .ntb-content.ntb-hero img {
         max-height: 220px;
