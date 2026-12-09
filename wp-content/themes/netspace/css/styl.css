@@ -886,6 +886,10 @@ body header.page ~ section.ns-top-block {
     background: var(--ns-siva);
 }
 
+body .ntb-hero {
+    background: none;
+}
+
 body header.page ~ section.ns-top-block .ntb-hero img {
     mix-blend-mode: multiply;
 }
