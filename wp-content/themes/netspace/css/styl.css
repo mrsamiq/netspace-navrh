@@ -890,6 +890,32 @@ body .ntb-hero {
     background: none;
 }
 
+body .ntb-hero img {
+    width: auto;
+    max-height: 300px;
+}
+
+@media (max-width:991px) {
+    body .ntb-content.ntb-hero img {
+        max-height: 220px;
+    }
+}
+
+@media (max-width:600px) {
+    body .ntb-content.ntb-hero {
+        margin-top: 32px;
+    }
+
+    body .ntb-content.ntb-hero img {
+        max-height: 200px;
+    }
+}
+
+body .c-bg-content,
+body .c-bg-content-2 {
+    display: none !important;
+}
+
 body header.page ~ section.ns-top-block .ntb-hero img {
     mix-blend-mode: multiply;
 }
