@@ -22,6 +22,13 @@ $(function () {
                 aktivny = i;
             }
         });
+        if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) {
+            casti.forEach(function (cast, i) {
+                if (cast && cast.getBoundingClientRect().top < window.innerHeight) {
+                    aktivny = i;
+                }
+            });
+        }
         Array.prototype.forEach.call(odkazy, function (odkaz, i) {
             odkaz.classList.toggle('je-aktivny', i === aktivny);
         });
