@@ -6,3 +6,26 @@ for(i=0;i<x.length;i++){x[i].classList.remove("active-car")}}
 prevScrollpos=prevScrollpos}
 $('#ns_burger').on('click',function(){$('.ns-burger-icon').toggleClass('active');$('#ns_burger_menu').toggleClass('active');$('body').toggleClass('burger-body');$('.ns-burger-icon').attr('aria-expanded',$('#ns_burger_menu').hasClass('active'))})
 $(document).ready(function(){$('ul.ontop-menu li.menu-unclickable').click(function(){if($(this).hasClass('active')){$(this).removeClass('active')}else{$('li.menu-unclickable.active').removeClass('active');$(this).addClass('active')}})});$(document).scroll(function(){var y=$(this).scrollTop();if(y>650&&y<2500){$('.c-bg-content').show();$('.c-bg-content-2').show()}else{$('.c-bg-content').hide();$('.c-bg-content-2').show()}});$(document).ready(function(){$("a.body").on('click',function(event){if(this.hash!==""){event.preventDefault();var hash=this.hash;$('html, body').animate({scrollTop:$(hash).offset().top},800,function(){window.location.hash=hash})}})});var $grid=$('.grid').isotope({itemSelector:'.element-item'});var filterFns={numberGreaterThan50:function(){var number=$(this).find('.number').text();return parseInt(number,10)>50},ium:function(){var name=$(this).find('.name').text();return name.match(/ium$/)}};$('.filters-button-group').on('click','button',function(){var filterValue=$(this).attr('data-filter');filterValue=filterFns[filterValue]||filterValue;$grid.isotope({filter:filterValue})});$('.button-group').each(function(i,buttonGroup){var $buttonGroup=$(buttonGroup);$buttonGroup.on('click','button',function(){$buttonGroup.find('.is-checked').removeClass('is-checked');$(this).addClass('is-checked')})})
+
+$(function () {
+    var odkazy = document.querySelectorAll('.sticky-menu-side a[href^="#"]');
+    if (!odkazy.length) {
+        return;
+    }
+    var casti = Array.prototype.map.call(odkazy, function (odkaz) {
+        return document.getElementById(odkaz.getAttribute('href').slice(1));
+    });
+    function oznac() {
+        var aktivny = 0;
+        casti.forEach(function (cast, i) {
+            if (cast && cast.getBoundingClientRect().top < 160) {
+                aktivny = i;
+            }
+        });
+        Array.prototype.forEach.call(odkazy, function (odkaz, i) {
+            odkaz.classList.toggle('je-aktivny', i === aktivny);
+        });
+    }
+    window.addEventListener('scroll', oznac, { passive: true });
+    oznac();
+});

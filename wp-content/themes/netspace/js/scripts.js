@@ -228,3 +228,26 @@ $('.button-group').each( function( i, buttonGroup ) {
     $( this ).addClass('is-checked');
   });
 });
+
+$(function () {
+    var odkazy = document.querySelectorAll('.sticky-menu-side a[href^="#"]');
+    if (!odkazy.length) {
+        return;
+    }
+    var casti = Array.prototype.map.call(odkazy, function (odkaz) {
+        return document.getElementById(odkaz.getAttribute('href').slice(1));
+    });
+    function oznac() {
+        var aktivny = 0;
+        casti.forEach(function (cast, i) {
+            if (cast && cast.getBoundingClientRect().top < 160) {
+                aktivny = i;
+            }
+        });
+        Array.prototype.forEach.call(odkazy, function (odkaz, i) {
+            odkaz.classList.toggle('je-aktivny', i === aktivny);
+        });
+    }
+    window.addEventListener('scroll', oznac, { passive: true });
+    oznac();
+});
