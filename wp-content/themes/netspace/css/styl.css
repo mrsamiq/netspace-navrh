@@ -996,85 +996,89 @@ body .sidebar-item {
     height: 100%;
 }
 
-body .side-nuo-cta .side-nuo-button {
-    padding: 14px 24px 12px;
-    border-radius: 100px;
-    background: var(--ns-ruzova);
-    font-weight: 900;
-    color: #fff;
+body .ns-tabulka .row {
+    margin: 0;
 }
 
-body .ns-tabulka table.ns-table,
-body .ns-tabulka table.ns-table tbody {
-    display: block;
+body .ns-tabulka .col-md-12 {
+    flex: none;
+    width: 100%;
+    max-width: 100%;
+    margin: 24px 0;
+    padding: 0;
+    overflow-x: auto;
+    border: 1px solid #E8E8E8;
+    border-radius: 20px;
+}
+
+body .ns-tabulka table.ns-table {
+    display: table;
+    width: 100%;
     margin: 0;
-    background: none;
+    border: 0;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 0 !important;
+    background: #fff;
+    box-shadow: none;
+    font-size: 15.5px !important;
 }
 
 body .ns-tabulka table.ns-table thead {
-    display: none;
+    display: table-header-group;
 }
 
-body .ns-tabulka table.ns-table tr {
-    display: flex;
-    justify-content: space-between;
-    gap: 24px;
-    margin: 0 0 12px;
-    padding: 22px 24px;
-    border: 1px solid #EDEDF3;
-    border-radius: 20px;
-    background: #fff !important;
-    box-shadow: var(--ns-tien);
+body .ns-tabulka table.ns-table tr,
+body .ns-tabulka table.ns-table.table-striped tbody tr:nth-of-type(odd),
+body .ns-tabulka table.ns-table.table-striped tbody tr:nth-of-type(even) {
+    display: table-row;
+    background: none;
 }
 
-body .ns-tabulka table.ns-table td,
-body .ns-tabulka .table.ns-table tr td:first-child,
-body .ns-tabulka .table.ns-table tr td:last-child {
-    display: block;
+body .ns-tabulka table.ns-table td {
+    display: table-cell;
     float: none;
     width: auto;
-    padding: 0;
+    padding: 15px 22px;
     border: 0;
-    background: none !important;
-    font-size: 16px;
-    line-height: 24px;
-    color: var(--ns-tlmena);
-}
-
-body .ns-tabulka table.ns-table td b {
+    background: none;
+    text-align: left;
+    vertical-align: top;
+    font-size: 15.5px;
+    line-height: 1.5;
     color: var(--ns-base);
 }
 
-body .ns-tabulka table.ns-table td:first-child b {
-    font-size: 18px;
-    line-height: 24px;
-}
-
-body .ns-tabulka table.ns-table td:last-child {
-    flex: none;
-    text-align: right;
-}
-
-body .ns-tabulka table.ns-table td:last-child b {
-    display: block;
-    font-size: 26px;
+body .ns-tabulka table.ns-table thead td {
+    background: var(--ns-base);
+    font-size: 14.5px;
     font-weight: 900;
-    line-height: 32px;
-    color: var(--ns-ruzova);
+    line-height: 1.3;
+    color: #fff;
+    vertical-align: bottom;
+}
+
+body .ns-tabulka table.ns-table tbody tr:nth-child(even) td {
+    background: var(--ns-siva);
 }
 
 body .ns-tabulka table.ns-table td label {
-    position: static;
-    float: none;
-    margin: 0 0 4px;
-    padding: 0;
-    background: none;
-    font-size: 13px;
-    font-weight: 700;
-    line-height: 18px;
-    text-transform: uppercase;
-    letter-spacing: .04em;
-    color: var(--ns-ruzova);
+    display: none;
+}
+
+body .ns-tabulka table.ns-table td b {
+    font-weight: 900;
+    color: var(--ns-base);
+}
+
+body .ns-tabulka table.ns-table td.ns-cena {
+    text-align: right;
+    white-space: nowrap;
+    font-weight: 900;
+}
+
+body .ns-tabulka table.ns-table tbody td.ns-cena:has(b, span) {
+    font-weight: 400;
 }
 
 body .sidebar-item {
@@ -1150,44 +1154,6 @@ body .sidebar-item ul.sticky-menu-side li.cta a.je-aktivny {
     body .sidebar-item .sticky-menu-side li a {
         transition: none;
     }
-}
-
-body .sidebar-item .side-contact {
-    margin-top: 20px;
-    padding: 32px;
-    border-radius: 28px;
-    background: linear-gradient(180deg, #394A5A 0%, #2A3B45 100%);
-    color: #CBDBEA;
-}
-
-body .sidebar-item .side-contact h4 {
-    margin: 0 0 8px;
-    font-size: 24px;
-    font-weight: 900;
-    line-height: 30px;
-    color: #fff;
-}
-
-body .sidebar-item .side-contact h4::after {
-    display: none;
-}
-
-body .sidebar-item .side-contact h6 {
-    margin: 0 0 16px;
-    font-size: 15px;
-    color: #CBDBEA;
-}
-
-body .sidebar-item .side-contact-list a {
-    color: #fff;
-    font-weight: 700;
-}
-
-body .sidebar-item .side-contact-list a.side-contact-tel {
-    color: #fff !important;
-    font-size: 26px;
-    font-weight: 900;
-    line-height: 34px;
 }
 
 body .wpcf7 input[type=text],
@@ -1930,16 +1896,6 @@ html body footer #cmplz-manage-consent .cmplz-manage-consent {
 
     body header.page ~ section.ns-top-block {
         padding: 32px 0 40px;
-    }
-
-    body .ns-tabulka table.ns-table tr {
-        flex-direction: column;
-        gap: 12px;
-        padding: 20px;
-    }
-
-    body .ns-tabulka table.ns-table td:last-child {
-        text-align: left;
     }
 
     body .ns-cta-section .ns-cta-content {
@@ -2997,36 +2953,6 @@ body .cmplz-cookiebanner .cmplz-links.cmplz-documents .cmplz-link:hover {
         margin-left: 0;
     }
 
-    body .sidebar-item .side-contact {
-        padding: 22px 20px;
-        border-radius: 20px;
-    }
-
-    body .sidebar-item .side-contact h4 {
-        font-size: 18px;
-        line-height: 24px;
-    }
-
-    body .sidebar-item .side-contact .side-contact-list a,
-    body .sidebar-item .side-contact li {
-        font-size: 14px;
-        line-height: 20px;
-    }
-
-    body .sidebar-item .side-contact .side-contact-tel {
-        font-size: 20px !important;
-        line-height: 26px;
-    }
-
-    body .sidebar-item .side-nuo-cta h4 {
-        font-size: 17px;
-        line-height: 23px;
-    }
-
-    body .sidebar-item .side-nuo-cta li {
-        font-size: 14px;
-        line-height: 20px;
-    }
 }
 
 body .ns-content .col-lg-8 h2,
@@ -3079,11 +3005,6 @@ body section.ns-top-block + section.ns-content {
         margin-top: -24px;
         padding-top: 24px;
         background: #fff;
-    }
-
-    body .sidebar-item .side-nuo-cta {
-        position: relative;
-        z-index: 0;
     }
 }
 
@@ -3152,4 +3073,25 @@ body i.fa-shopping-basket {
 
 body i.fa-calendar {
     --ns-ikona: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 2v4'/%3E%3Cpath d='M16 2v4'/%3E%3Crect width='18' height='18' x='3' y='4' rx='2'/%3E%3Cpath d='M3 10h18'/%3E%3C/svg%3E");
+}
+
+@media (max-width:600px) {
+    body .ns-tabulka table.ns-table td,
+    body .ns-tabulka table.ns-table tr td:first-child,
+    body .ns-tabulka table.ns-table tr td:last-child {
+        padding: 12px 14px;
+        font-size: 14.5px;
+    }
+
+    body .ns-tabulka table.ns-table.ns-table-siroka {
+        min-width: 560px;
+    }
+
+    body .ns-tabulka table.ns-table tbody td.ns-cena {
+        white-space: normal;
+    }
+
+    body .ns-tabulka table.ns-table td.ns-cena b {
+        white-space: nowrap;
+    }
 }
