@@ -170,7 +170,14 @@
         });
 
         Array.prototype.forEach.call(oblasti, function (oblast) {
-            oblast.addEventListener('click', function () { priblizit(oblast); });
+            oblast.addEventListener('click', function (e) {
+                if (!mapa.classList.contains('je-priblizena')) {
+                    priblizit(oblast);
+                } else if (vybrana && vybrana.getAttribute('data-oblast') !== oblast.getAttribute('data-oblast')) {
+                    e.preventDefault();
+                    vyber(oblast);
+                }
+            });
             oblast.addEventListener('keydown', function (e) {
                 if (e.key === 'Enter' || e.key === ' ') {
                     e.preventDefault();

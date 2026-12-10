@@ -3768,14 +3768,14 @@ body #pokrytie .mapa-oblast {
 }
 
 body #pokrytie .mapa-ziara {
-    fill: var(--ns-ruzova);
-    fill-opacity: 0.22;
-    transition: opacity 0.3s;
+    display: none;
 }
 
-body #pokrytie .mapa-oblast:hover .mapa-ziara,
-body #pokrytie .mapa-oblast:focus-visible .mapa-ziara {
-    fill-opacity: 0.4;
+body #pokrytie .mapa:not(.je-priblizena) .mapa-oblast:hover .mapa-nase-podklad,
+body #pokrytie .mapa:not(.je-priblizena) .mapa-oblast:hover .mapa-obec path,
+body #pokrytie .mapa:not(.je-priblizena) .mapa-oblast:focus-visible .mapa-nase-podklad,
+body #pokrytie .mapa:not(.je-priblizena) .mapa-oblast:focus-visible .mapa-obec path {
+    fill: var(--ns-ruzova-tmava);
 }
 
 body #pokrytie .mapa-oblast:focus-visible .mapa-stitok rect {
@@ -3795,17 +3795,15 @@ body #pokrytie .mapa-susedia path {
 body #pokrytie .mapa-nase-hranice {
     fill: none;
     stroke: #fff;
-    stroke-width: 1.5;
+    stroke-width: 1;
     stroke-linejoin: round;
     stroke-linecap: round;
     vector-effect: non-scaling-stroke;
-    opacity: 0;
-    transition: opacity 0.3s;
     pointer-events: none;
 }
 
-body #pokrytie .mapa.je-priblizena .mapa-oblast.je-vybrana .mapa-nase-hranice {
-    opacity: 1;
+body #pokrytie .mapa.je-priblizena .mapa-nase-hranice {
+    stroke-width: 1.5;
 }
 
 body #pokrytie .mapa-nase-podklad {
@@ -3973,14 +3971,6 @@ body #pokrytie .mapa:not(.je-priblizena) .mapa-obec {
 
 body .ns-logo img {
     height: auto;
-}
-
-body #pokrytie .mapa-nase {
-    transition: opacity .3s;
-}
-
-body #pokrytie .mapa.je-priblizena .mapa-oblast:not(.je-vybrana) .mapa-nase {
-    opacity: .3;
 }
 
 body .ns-content .ns-prevadzky > .row {
