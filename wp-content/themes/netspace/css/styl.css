@@ -1187,6 +1187,78 @@ body .sidebar-item ul.sticky-menu-side li.cta a.je-aktivny {
     }
 }
 
+body .ns-obsah-mobil {
+    display: none;
+}
+
+@media (max-width:991px) {
+    body .ns-obsah-mobil {
+        display: block;
+        margin: 0 0 32px;
+        padding: 20px 20px 12px;
+        border: 1px solid #EDEDF3;
+        border-radius: 20px;
+        background: #fff;
+    }
+
+    body .ns-content .ns-obsah-mobil .ns-obsah-mobil-nadpis {
+        margin: 0 0 12px;
+        padding: 0;
+        font-size: 12px;
+        font-weight: 900;
+        line-height: 18px;
+        letter-spacing: .14em;
+        text-transform: uppercase;
+        color: #4F5A64;
+    }
+
+    body .ns-content .ns-obsah-mobil ul {
+        margin: 0 0 8px;
+        padding: 0;
+        list-style: none;
+        border-left: 2px solid #E8E8E8;
+    }
+
+    body .ns-content .ns-obsah-mobil li {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
+
+    body .ns-content .ns-obsah-mobil li::marker {
+        content: none;
+    }
+
+    body .ns-content .ns-obsah-mobil li::before,
+    body .ns-content .ns-obsah-mobil li a::before,
+    body .ns-content .ns-obsah-mobil li a::after {
+        content: none;
+        display: none;
+    }
+
+    body .ns-content .ns-obsah-mobil li a {
+        display: block;
+        margin-left: -2px;
+        padding: 8px 0 8px 16px;
+        border-left: 2px solid transparent;
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 1.4;
+        color: #5E6670;
+        text-decoration: none;
+    }
+
+    body .ns-content .ns-obsah-mobil li a:hover {
+        border-left-color: var(--ns-ruzova);
+        color: var(--ns-base);
+    }
+
+    body .sidebar-item .sticky-element > .sticky-menu-nadpis:first-child,
+    body .sidebar-item .sticky-element > .sticky-menu-nadpis:first-child + .sticky-menu-side {
+        display: none;
+    }
+}
+
 body .wpcf7 .row {
     margin-right: -8px;
     margin-left: -8px;
