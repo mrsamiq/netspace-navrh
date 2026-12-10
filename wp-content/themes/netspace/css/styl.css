@@ -3817,7 +3817,7 @@ body #pokrytie .mapa:not(.je-priblizena) .mapa-obec {
         gap: 4px;
         margin-bottom: 24px;
         padding: 4px;
-        border-radius: 100px;
+        border-radius: 26px;
         background: #fff;
         box-shadow: 0 4px 18px rgba(45, 66, 85, 0.08);
     }
@@ -3825,4 +3825,12 @@ body #pokrytie .mapa:not(.je-priblizena) .mapa-obec {
 
 body .ns-logo img {
     height: auto;
+}
+
+body #pokrytie .mapa-nase {
+    transition: opacity .3s;
+}
+
+body #pokrytie .mapa.je-priblizena .mapa-oblast:not(.je-vybrana) .mapa-nase {
+    opacity: .3;
 }
