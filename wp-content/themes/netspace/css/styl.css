@@ -3822,3 +3822,7 @@ body #pokrytie .mapa:not(.je-priblizena) .mapa-obec {
         box-shadow: 0 4px 18px rgba(45, 66, 85, 0.08);
     }
 }
+
+body .ns-logo img {
+    height: auto;
+}
