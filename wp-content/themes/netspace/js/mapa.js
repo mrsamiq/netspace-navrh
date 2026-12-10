@@ -111,9 +111,12 @@
                 var styl = window.getComputedStyle(text);
                 var velkost = parseFloat(text.getAttribute('font-size'));
                 platno.font = styl.fontWeight + ' 100px ' + styl.fontFamily;
-                var sirka = platno.measureText(text.textContent).width * velkost / 100;
+                var riadky = text.querySelectorAll('tspan');
+                var obsah = riadky.length ? Array.prototype.map.call(riadky, function (riadok) { return riadok.textContent; }) : [text.textContent];
+                var sirka = Math.max.apply(null, obsah.map(function (riadok) { return platno.measureText(riadok).width; })) * velkost / 100;
                 var box = { x: parseFloat(text.getAttribute('x')) - sirka / 2, width: sirka };
                 var stred = parseFloat(text.getAttribute('y')) - velkost * 0.35;
+                var navyse = (obsah.length - 1) * velkost * 1.1;
                 var stitok = text.previousElementSibling;
                 if (!stitok || stitok.getAttribute('class') !== 'mapa-meno-pozadie') {
                     stitok = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
@@ -121,9 +124,9 @@
                     text.parentNode.insertBefore(stitok, text);
                 }
                 stitok.setAttribute('x', box.x - velkost * 0.6);
-                stitok.setAttribute('y', stred - velkost * 0.75);
+                stitok.setAttribute('y', stred - velkost * 0.75 - navyse / 2);
                 stitok.setAttribute('width', box.width + velkost * 1.2);
-                stitok.setAttribute('height', velkost * 1.5);
+                stitok.setAttribute('height', velkost * 1.5 + navyse);
                 stitok.setAttribute('rx', velkost * 0.75);
             });
         };
