@@ -3466,3 +3466,359 @@ body .ns-content .wp-block-video video {
     border-radius: 20px;
     background: #000;
 }
+
+body #pokrytie .legenda {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 24px;
+    margin: 16px 0 0;
+    padding: 0;
+    list-style: none;
+    font-size: 15px;
+    line-height: 22px;
+    color: var(--ns-tlmena);
+}
+
+body #pokrytie .legenda li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+body #pokrytie .legenda-obec {
+    width: 16px;
+    height: 16px;
+    border-radius: 4px;
+    background: var(--ns-ruzova);
+}
+
+body #pokrytie .legenda-kancelaria {
+    width: 12px;
+    height: 12px;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    background: var(--ns-base);
+    box-shadow: 0 0 0 1px var(--ns-base);
+}
+
+body #pokrytie .pokrytie-mapa {
+    position: relative;
+}
+
+body #pokrytie .mapa-zdroj {
+    margin: 8px 0 0;
+    font-size: 12px;
+    line-height: 16px;
+    text-align: right;
+    color: var(--ns-tlmena);
+}
+
+body #pokrytie .mapa-zdroj a {
+    color: inherit;
+}
+
+body #pokrytie .mapa-spat {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 16px;
+    border: 1.5px solid #E8E8E8;
+    border-radius: 100px;
+    background: #fff;
+    font: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--ns-base);
+    cursor: pointer;
+}
+
+body #pokrytie .mapa-spat .ikona {
+    width: 18px;
+    height: 18px;
+    transform: rotate(180deg);
+}
+
+body #pokrytie .mapa-spat:hover {
+    border-color: var(--ns-base);
+}
+
+body #pokrytie .mapa-spat[hidden] {
+    display: none;
+}
+
+body #pokrytie .pokrytie-prepinac {
+    display: none;
+}
+
+body #pokrytie .pokrytie-prepinac button {
+    padding: 11px 8px 9px;
+    border: 0;
+    border-radius: 100px;
+    background: none;
+    font: inherit;
+    font-family: 'Flexo', system-ui, sans-serif;
+    font-size: 15px;
+    line-height: 22px;
+    font-weight: 700;
+    color: var(--ns-base);
+    cursor: pointer;
+}
+
+body #pokrytie .pokrytie-prepinac button[aria-pressed="true"] {
+    background: var(--ns-ruzova);
+    color: #fff;
+}
+
+body #pokrytie .pokrytie-obce {
+    margin-top: 24px;
+}
+
+body #pokrytie .pokrytie-obce[hidden] {
+    display: none;
+}
+
+body #pokrytie .pokrytie-obce h3 {
+    margin: 0 0 12px;
+}
+
+body #pokrytie .obce {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+body #pokrytie .obce a {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 100px;
+    background: #fff;
+    color: var(--ns-ruzova-tmava);
+    font-size: 15px;
+    line-height: 22px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+body #pokrytie .obce a:hover,
+body #pokrytie .obce a.je-zvyraznena {
+    background: var(--ns-ruzova);
+    color: #fff;
+}
+
+body #pokrytie .mapa {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+body #pokrytie .mapa text {
+    font-family: 'Flexo', system-ui, sans-serif;
+}
+
+body #pokrytie .mapa-krajina {
+    fill: #fff;
+}
+
+body #pokrytie .mapa-kraje {
+    fill: none;
+    stroke: #D3DBE4;
+    stroke-width: 1.5;
+    stroke-linejoin: round;
+    stroke-linecap: round;
+    vector-effect: non-scaling-stroke;
+    transition: opacity 0.4s;
+}
+
+body #pokrytie .mapa.je-priblizena .mapa-kraje {
+    opacity: 0;
+}
+
+body #pokrytie .mapa-hranica {
+    fill: none;
+    stroke: #D3DBE4;
+    stroke-width: 2;
+    stroke-linejoin: round;
+    vector-effect: non-scaling-stroke;
+    pointer-events: none;
+}
+
+body #pokrytie .mapa-oblast {
+    cursor: pointer;
+    outline: none;
+}
+
+body #pokrytie .mapa-ziara {
+    fill: var(--ns-ruzova);
+    fill-opacity: 0.22;
+    transition: opacity 0.3s;
+}
+
+body #pokrytie .mapa-oblast:hover .mapa-ziara,
+body #pokrytie .mapa-oblast:focus-visible .mapa-ziara {
+    fill-opacity: 0.4;
+}
+
+body #pokrytie .mapa-oblast:focus-visible .mapa-stitok rect {
+    stroke: var(--ns-modra);
+    stroke-width: 3;
+}
+
+body #pokrytie .mapa-susedia path {
+    fill: none;
+    stroke: #D3DBE4;
+    stroke-width: 1;
+    stroke-linejoin: round;
+    stroke-linecap: round;
+    vector-effect: non-scaling-stroke;
+}
+
+body #pokrytie .mapa-nase-hranice {
+    fill: none;
+    stroke: #fff;
+    stroke-width: 1.5;
+    stroke-linejoin: round;
+    stroke-linecap: round;
+    vector-effect: non-scaling-stroke;
+    opacity: 0;
+    transition: opacity 0.3s;
+    pointer-events: none;
+}
+
+body #pokrytie .mapa.je-priblizena .mapa-oblast.je-vybrana .mapa-nase-hranice {
+    opacity: 1;
+}
+
+body #pokrytie .mapa-nase-podklad {
+    fill: var(--ns-ruzova);
+    transition: fill 0.3s;
+}
+
+body #pokrytie .mapa-obec path {
+    fill: var(--ns-ruzova);
+    fill-rule: evenodd;
+    transition: fill 0.15s;
+}
+
+body #pokrytie .mapa a,
+body #pokrytie .mapa [tabindex] {
+    outline: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+body #pokrytie .mapa.je-priblizena .mapa-obec:hover path,
+body #pokrytie .mapa .mapa-obec.je-zvyraznena path,
+body #pokrytie .mapa .mapa-obec:focus-visible path {
+    fill: var(--ns-ruzova-tmava);
+}
+
+body #pokrytie .mapa-meno {
+    fill: var(--ns-base);
+    font-weight: 700;
+    text-anchor: middle;
+    pointer-events: none;
+}
+
+body #pokrytie .mapa-meno-sused {
+    fill: var(--ns-tlmena);
+    font-weight: 600;
+}
+
+body #pokrytie .mapa-meno-pozadie {
+    fill: var(--ns-base);
+    pointer-events: none;
+}
+
+body #pokrytie .mapa-meno-pozadie + .mapa-meno {
+    fill: #fff;
+}
+
+body #pokrytie .mapa-kancelaria-bod {
+    fill: var(--ns-base);
+    stroke: #fff;
+    stroke-width: 2;
+    vector-effect: non-scaling-stroke;
+    pointer-events: none;
+}
+
+body #pokrytie .mapa-susedia,
+body #pokrytie .mapa-mena,
+body #pokrytie .mapa-kancelaria-bod {
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+body #pokrytie .mapa-stitok {
+    transition: opacity 0.3s;
+}
+
+body #pokrytie .mapa.je-priblizena .mapa-oblast {
+    cursor: default;
+}
+
+body #pokrytie .mapa-oblast-mena {
+    pointer-events: none;
+}
+
+body #pokrytie .mapa-mena-mobil {
+    display: none;
+}
+
+body #pokrytie .mapa.je-priblizena {
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 7%, #000 93%, transparent), linear-gradient(to bottom, transparent, #000 9%, #000 91%, transparent);
+    -webkit-mask-composite: source-in;
+    mask-image: linear-gradient(to right, transparent, #000 7%, #000 93%, transparent), linear-gradient(to bottom, transparent, #000 9%, #000 91%, transparent);
+    mask-composite: intersect;
+}
+
+body #pokrytie .mapa.je-priblizena .mapa-stitok,
+body #pokrytie .mapa.je-priblizena .mapa-ziara {
+    opacity: 0;
+    pointer-events: none;
+}
+
+body #pokrytie .mapa.je-priblizena .mapa-oblast.je-vybrana .mapa-susedia,
+body #pokrytie .mapa.je-priblizena .mapa-oblast.je-vybrana .mapa-mena,
+body #pokrytie .mapa.je-priblizena .mapa-oblast.je-vybrana .mapa-kancelaria-bod {
+    opacity: 1;
+}
+
+body #pokrytie .mapa:not(.je-priblizena) .mapa-obec {
+    pointer-events: none;
+}
+
+@media (max-width:600px) {
+    body #pokrytie .mapa-mena {
+        display: none;
+    }
+
+    body #pokrytie .mapa-mena-mobil {
+        display: inline;
+    }
+
+    body #pokrytie .mapa-spat,
+    body #pokrytie .mapa-spat[hidden] {
+        display: none;
+    }
+
+    body #pokrytie .pokrytie-obce {
+        display: none;
+    }
+
+    body #pokrytie .pokrytie-prepinac {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        gap: 4px;
+        margin-bottom: 24px;
+        padding: 4px;
+        border-radius: 100px;
+        background: #fff;
+        box-shadow: 0 4px 18px rgba(45, 66, 85, 0.08);
+    }
+}
