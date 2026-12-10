@@ -3,6 +3,7 @@
     var mapa = pokrytie ? pokrytie.querySelector('.mapa') : null;
     if (mapa) {
         var spat = pokrytie.querySelector('.mapa-spat');
+        var okno = pokrytie.querySelector('.mapa-okno');
         var prepinac = pokrytie.querySelectorAll('.pokrytie-prepinac button');
         var oblasti = pokrytie.querySelectorAll('.mapa-oblast');
         var zoznamy = pokrytie.querySelectorAll('.pokrytie-obce');
@@ -17,11 +18,61 @@
             return oblast.getAttribute(mobil.matches ? 'data-vyrez-mobil' : 'data-vyrez').split(' ').map(Number);
         };
 
+        var dokonci = function (ciel) {
+            mapa.style.transform = '';
+            mapa.classList.remove('je-v-pohybe');
+            aktualna = ciel.slice();
+            mapa.setAttribute('viewBox', aktualna.join(' '));
+        };
+
+        var spolocny = function (a, b) {
+            var x0 = Math.min(a[0], b[0]), y0 = Math.min(a[1], b[1]);
+            var x1 = Math.max(a[0] + a[2], b[0] + b[2]), y1 = Math.max(a[1] + a[3], b[1] + b[3]);
+            var w = x1 - x0, h = y1 - y0, pomer = a[2] / a[3];
+            if (w / h < pomer) {
+                x0 -= (h * pomer - w) / 2;
+                w = h * pomer;
+            } else {
+                y0 -= (w / pomer - h) / 2;
+                h = w / pomer;
+            }
+            return [x0, y0, w, h];
+        };
+
+        var presun = function (zaciatok, ciel) {
+            var celok = spolocny(zaciatok, ciel);
+            mapa.classList.add('je-v-pohybe');
+            mapa.setAttribute('viewBox', celok.join(' '));
+            var mierka = mapa.getBoundingClientRect().width / celok[2];
+            var cas = null;
+            var krok = function (teraz) {
+                if (cas === null) { cas = teraz; }
+                var t = Math.min((teraz - cas) / 700, 1);
+                var e = t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+                var v = zaciatok.map(function (hodnota, i) { return hodnota + (ciel[i] - hodnota) * e; });
+                var s = celok[2] / v[2];
+                mapa.style.transform = 'translate(' + ((celok[0] - v[0]) * mierka * s) + 'px, ' + ((celok[1] - v[1]) * mierka * s) + 'px) scale(' + s + ')';
+                aktualna = v;
+                if (t < 1) {
+                    animacia = requestAnimationFrame(krok);
+                } else {
+                    dokonci(ciel);
+                }
+            };
+            animacia = requestAnimationFrame(krok);
+        };
+
         var posun = function (ciel) {
+            cancelAnimationFrame(animacia);
+            dokonci(aktualna);
             var zaciatok = aktualna.slice();
             var cas = null;
+            var rovnakyTvar = Math.abs(zaciatok[2] / zaciatok[3] - ciel[2] / ciel[3]) < 0.01;
+            if (mobil.matches && rovnakyTvar && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                presun(zaciatok, ciel);
+                return;
+            }
             var pokojne = mobil.matches || window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-            cancelAnimationFrame(animacia);
             var krok = function (teraz) {
                 if (cas === null) { cas = teraz; }
                 var t = pokojne ? 1 : Math.min((teraz - cas) / 700, 1);
@@ -37,6 +88,7 @@
             if (mapa.classList.contains('je-priblizena')) { return; }
             var kluc = oblast.getAttribute('data-oblast');
             mapa.classList.add('je-priblizena');
+            okno.classList.add('je-priblizena');
             stitkyObci();
             Array.prototype.forEach.call(oblasti, function (ina) {
                 ina.classList.toggle('je-vybrana', ina.getAttribute('data-oblast') === kluc);
@@ -63,6 +115,7 @@
 
         var oddialit = function () {
             mapa.classList.remove('je-priblizena');
+            okno.classList.remove('je-priblizena');
             vybrana = null;
             Array.prototype.forEach.call(oblasti, function (oblast) { oblast.classList.remove('je-vybrana'); });
             posun(celaMapa);

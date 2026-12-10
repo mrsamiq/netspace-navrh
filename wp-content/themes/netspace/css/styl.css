@@ -3645,10 +3645,30 @@ body #pokrytie .obce a.je-zvyraznena {
     color: #fff;
 }
 
+body #pokrytie .mapa-okno {
+    overflow: hidden;
+}
+
 body #pokrytie .mapa {
     display: block;
     width: 100%;
     height: auto;
+    transform-origin: 0 0;
+}
+
+body #pokrytie .mapa.je-v-pohybe {
+    will-change: transform;
+}
+
+body #pokrytie .mapa.je-v-pohybe .mapa-oblast.je-vybrana .mapa-susedia,
+body #pokrytie .mapa.je-v-pohybe .mapa-oblast.je-vybrana .mapa-mena {
+    display: none;
+}
+
+@keyframes ns-mapa-objavit {
+    from {
+        opacity: 0;
+    }
 }
 
 body #pokrytie .mapa text {
@@ -3803,7 +3823,7 @@ body #pokrytie .mapa-mena-mobil {
     display: none;
 }
 
-body #pokrytie .mapa.je-priblizena {
+body #pokrytie .mapa-okno.je-priblizena {
     -webkit-mask-image: linear-gradient(to right, transparent, #000 7%, #000 93%, transparent), linear-gradient(to bottom, transparent, #000 9%, #000 91%, transparent);
     -webkit-mask-composite: source-in;
     mask-image: linear-gradient(to right, transparent, #000 7%, #000 93%, transparent), linear-gradient(to bottom, transparent, #000 9%, #000 91%, transparent);
@@ -3833,6 +3853,22 @@ body #pokrytie .mapa:not(.je-priblizena) .mapa-obec {
 
     body #pokrytie .mapa-mena-mobil {
         display: inline;
+    }
+
+    body #pokrytie .mapa.je-priblizena .mapa-oblast.je-vybrana .mapa-mena-mobil {
+        animation: ns-mapa-objavit .3s ease-out;
+    }
+
+    body #pokrytie .pokrytie-mapa {
+        margin: 0 -16px;
+    }
+
+    body #pokrytie .mapa {
+        aspect-ratio: 0.85;
+    }
+
+    body #pokrytie .mapa-zdroj {
+        margin-top: 12px;
     }
 
     body #pokrytie .mapa-spat,
