@@ -933,11 +933,7 @@ body .ntb-hero img {
 
 @media (max-width:600px) {
     body .ntb-content.ntb-hero {
-        margin-top: 32px;
-    }
-
-    body .ntb-content.ntb-hero img {
-        max-height: 200px;
+        display: none;
     }
 }
 
