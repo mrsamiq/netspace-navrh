@@ -2677,18 +2677,19 @@ body .uv-kontakt-linka {
     align-items: flex-start;
     padding: 32px;
     border-radius: 28px;
-    background: linear-gradient(170deg, #C3009E 45%, #D94CBF);
+    background: var(--ns-ruzova);
     color: #fff;
+    container-type: inline-size;
 }
 
 body .uv-kontakt-linka + .uv-kontakt-linka {
-    background: linear-gradient(170deg, #24384A, #2D4255 45%, #46596B);
+    background: var(--ns-base);
 }
 
 body .uv-sekcia .uv-kontakt-linka h3 {
     margin: 0 0 6px;
-    font-size: 19px;
-    line-height: 24px;
+    font-size: 22px;
+    line-height: 28px;
     color: #fff;
 }
 
@@ -2738,8 +2739,17 @@ body .uv-kontakt-telefon:hover {
 
 body .uv-kontakt-sms {
     margin-right: 10px;
-    font-size: .5em;
-    vertical-align: .2em;
+    font-size: .7em;
+}
+
+@supports (font-size: 1cqi) {
+    body .uv-kontakt-linka .uv-kontakt-telefon {
+        font-size: 15cqi;
+    }
+
+    body .uv-kontakt-linka + .uv-kontakt-linka .uv-kontakt-telefon {
+        font-size: calc(12.55cqi - 1.27px);
+    }
 }
 
 body .uv-kontakt-linka p {
@@ -2784,8 +2794,8 @@ body .uv-kontakt-udaje {
 
 body .uv-sekcia .uv-kontakt-udaje h3 {
     margin: 0 0 14px;
-    font-size: 19px;
-    line-height: 24px;
+    font-size: 22px;
+    line-height: 28px;
 }
 
 body .uv-kontakt-udaje p {
