@@ -2606,7 +2606,8 @@ body .uv-kontakt-linka {
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
-    padding: 32px 36px;
+    align-items: flex-start;
+    padding: 32px;
     border-radius: 28px;
     background: linear-gradient(170deg, #C3009E 45%, #D94CBF);
     color: #fff;
@@ -2617,17 +2618,49 @@ body .uv-kontakt-linka + .uv-kontakt-linka {
 }
 
 body .uv-sekcia .uv-kontakt-linka h3 {
-    margin: 0 0 8px;
-    font-size: 21px;
-    line-height: 26px;
+    margin: 0 0 6px;
+    font-size: 19px;
+    line-height: 24px;
     color: #fff;
+}
+
+body .uv-kontakty .uv-kontakt-znak {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: none;
+    width: 52px;
+    height: 52px;
+    margin-bottom: 20px;
+    border-radius: 50%;
+    background: #fff;
+    color: var(--ns-ruzova);
+}
+
+body .uv-kontakt-linka + .uv-kontakt-linka .uv-kontakt-znak {
+    color: var(--ns-base);
+}
+
+body .uv-kontakt-pobocka .uv-kontakt-znak {
+    background: var(--ns-ruzova);
+    color: #fff;
+}
+
+body .uv-kontakty .uv-kontakt-znak .uv-ikona {
+    width: 24px;
+    height: 24px;
+    margin: 0;
+    padding: 0;
+    border-radius: 0;
+    background: none;
+    color: inherit;
 }
 
 body .uv-kontakt-telefon {
     display: block;
     margin: -4px 0;
     padding: 4px 0;
-    font-size: clamp(30px, 2.8vw, 40px);
+    font-size: clamp(26px, 2.6vw, 32px);
     font-weight: 900;
     line-height: 1.1;
     color: #fff;
@@ -2647,9 +2680,9 @@ body .uv-kontakt-sms {
 }
 
 body .uv-kontakt-linka p {
-    margin: 8px 0 18px;
+    margin: 10px 0 20px;
     font-size: 15px;
-    line-height: 22px;
+    line-height: 23px;
     color: #fff;
 }
 
@@ -2688,8 +2721,8 @@ body .uv-kontakt-udaje {
 
 body .uv-sekcia .uv-kontakt-udaje h3 {
     margin: 0 0 14px;
-    font-size: 21px;
-    line-height: 26px;
+    font-size: 19px;
+    line-height: 24px;
 }
 
 body .uv-kontakt-udaje p {
@@ -2891,16 +2924,16 @@ body .uv-sekcia-odkaz:hover {
     }
 
     body .uv-kontakt-telefon {
-        font-size: clamp(22px, 7.4vw, 30px);
+        font-size: clamp(22px, 7.2vw, 28px);
     }
 
     body .uv-kontakt-linka {
-        padding: 28px 24px;
+        padding: 24px;
         border-radius: 22px;
     }
 
     body .uv-kontakt-pobocka {
-        padding: 22px 24px;
+        padding: 24px;
         border-radius: 22px;
     }
 }
