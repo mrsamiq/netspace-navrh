@@ -18,11 +18,36 @@
             return oblast.getAttribute(mobil.matches ? 'data-vyrez-mobil' : 'data-vyrez').split(' ').map(Number);
         };
 
+        var beh = null;
+        var behZaciatok = null;
+        var behCiel = null;
+        var TRVANIE = 600;
+        var sirkaOkna = 0;
+
+        var plynulo = function (t) {
+            return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+        };
+
+        var medzi = function (a, b, e) {
+            return a.map(function (hodnota, i) { return hodnota + (b[i] - hodnota) * e; });
+        };
+
         var dokonci = function (ciel) {
-            mapa.style.transform = '';
-            mapa.classList.remove('je-v-pohybe');
             aktualna = ciel.slice();
             mapa.setAttribute('viewBox', aktualna.join(' '));
+            if (beh) {
+                beh.onfinish = null;
+                beh.cancel();
+                beh = null;
+            }
+        };
+
+        var zastav = function () {
+            cancelAnimationFrame(animacia);
+            if (beh) {
+                var t = Math.min((beh.currentTime || 0) / TRVANIE, 1);
+                dokonci(medzi(behZaciatok, behCiel, plynulo(t)));
+            }
         };
 
         var spolocny = function (a, b) {
@@ -41,55 +66,47 @@
 
         var presun = function (zaciatok, ciel) {
             var celok = spolocny(zaciatok, ciel);
-            mapa.classList.add('je-v-pohybe');
-            mapa.setAttribute('viewBox', celok.join(' '));
-            var mierka = mapa.getBoundingClientRect().width / celok[2];
-            var cas = null;
-            var krok = function (teraz) {
-                if (cas === null) { cas = teraz; }
-                var t = Math.min((teraz - cas) / 700, 1);
-                var e = t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
-                var v = zaciatok.map(function (hodnota, i) { return hodnota + (ciel[i] - hodnota) * e; });
+            var mierka = (sirkaOkna || okno.clientWidth) / celok[2];
+            var snimky = [];
+            for (var i = 0; i <= 12; i++) {
+                var v = medzi(zaciatok, ciel, plynulo(i / 12));
                 var s = celok[2] / v[2];
-                mapa.style.transform = 'translate(' + ((celok[0] - v[0]) * mierka * s) + 'px, ' + ((celok[1] - v[1]) * mierka * s) + 'px) scale(' + s + ')';
-                aktualna = v;
-                if (t < 1) {
-                    animacia = requestAnimationFrame(krok);
-                } else {
-                    dokonci(ciel);
-                }
-            };
-            animacia = requestAnimationFrame(krok);
+                snimky.push({
+                    offset: i / 12,
+                    transform: 'translate(' + ((celok[0] - v[0]) * mierka * s) + 'px, ' + ((celok[1] - v[1]) * mierka * s) + 'px) scale(' + s + ')'
+                });
+            }
+            mapa.setAttribute('viewBox', celok.join(' '));
+            behZaciatok = zaciatok;
+            behCiel = ciel;
+            beh = mapa.animate(snimky, { duration: TRVANIE, fill: 'forwards' });
+            beh.onfinish = function () { dokonci(ciel); };
         };
 
         var posun = function (ciel) {
-            cancelAnimationFrame(animacia);
-            dokonci(aktualna);
+            zastav();
             var zaciatok = aktualna.slice();
             var cas = null;
             var rovnakyTvar = Math.abs(zaciatok[2] / zaciatok[3] - ciel[2] / ciel[3]) < 0.01;
-            if (mobil.matches && rovnakyTvar && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            var pokojne = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            if (mobil.matches && rovnakyTvar && !pokojne && mapa.animate) {
                 presun(zaciatok, ciel);
                 return;
             }
-            var pokojne = mobil.matches || window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            pokojne = pokojne || mobil.matches;
             var krok = function (teraz) {
                 if (cas === null) { cas = teraz; }
                 var t = pokojne ? 1 : Math.min((teraz - cas) / 700, 1);
-                var e = t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
-                aktualna = zaciatok.map(function (hodnota, i) { return hodnota + (ciel[i] - hodnota) * e; });
+                aktualna = medzi(zaciatok, ciel, plynulo(t));
                 mapa.setAttribute('viewBox', aktualna.join(' '));
                 if (t < 1) { animacia = requestAnimationFrame(krok); }
             };
             animacia = requestAnimationFrame(krok);
         };
 
-        var priblizit = function (oblast) {
-            if (mapa.classList.contains('je-priblizena')) { return; }
+        var vyber = function (oblast) {
             var kluc = oblast.getAttribute('data-oblast');
-            mapa.classList.add('je-priblizena');
-            okno.classList.add('je-priblizena');
-            stitkyObci();
+            sirkaOkna = okno.clientWidth;
             Array.prototype.forEach.call(oblasti, function (ina) {
                 ina.classList.toggle('je-vybrana', ina.getAttribute('data-oblast') === kluc);
             });
@@ -104,13 +121,23 @@
             });
         };
 
+        var priblizit = function (oblast) {
+            if (mapa.classList.contains('je-priblizena')) { return; }
+            mapa.classList.add('je-priblizena');
+            okno.classList.add('je-priblizena');
+            vyber(oblast);
+        };
+
         var oblastPodla = function (kluc) {
             return mapa.querySelector('.mapa-oblast[data-oblast="' + kluc + '"]');
         };
 
         var prepnut = function (oblast) {
-            mapa.classList.remove('je-priblizena');
-            priblizit(oblast);
+            if (mapa.classList.contains('je-priblizena')) {
+                vyber(oblast);
+            } else {
+                priblizit(oblast);
+            }
         };
 
         var oddialit = function () {

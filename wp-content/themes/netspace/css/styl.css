@@ -3702,20 +3702,6 @@ body #pokrytie .mapa {
     transform-origin: 0 0;
 }
 
-body #pokrytie .mapa.je-v-pohybe {
-    will-change: transform;
-}
-
-body #pokrytie .mapa.je-v-pohybe .mapa-oblast.je-vybrana .mapa-susedia,
-body #pokrytie .mapa.je-v-pohybe .mapa-oblast.je-vybrana .mapa-mena {
-    display: none;
-}
-
-@keyframes ns-mapa-objavit {
-    from {
-        opacity: 0;
-    }
-}
 
 body #pokrytie .mapa text {
     font-family: 'Flexo', system-ui, sans-serif;
@@ -3901,8 +3887,27 @@ body #pokrytie .mapa:not(.je-priblizena) .mapa-obec {
         display: inline;
     }
 
-    body #pokrytie .mapa.je-priblizena .mapa-oblast.je-vybrana .mapa-mena-mobil {
-        animation: ns-mapa-objavit .3s ease-out;
+    body #pokrytie .mapa {
+        will-change: transform;
+    }
+
+    body #pokrytie .mapa .mapa-oblast:not(.je-vybrana) .mapa-susedia,
+    body #pokrytie .mapa .mapa-oblast:not(.je-vybrana) .mapa-mena-mobil,
+    body #pokrytie .mapa .mapa-oblast:not(.je-vybrana) .mapa-kancelaria-bod {
+        display: none;
+    }
+
+    body #pokrytie .mapa .mapa-kraje,
+    body #pokrytie .mapa .mapa-ziara,
+    body #pokrytie .mapa .mapa-nase,
+    body #pokrytie .mapa .mapa-nase-hranice,
+    body #pokrytie .mapa .mapa-nase-podklad,
+    body #pokrytie .mapa .mapa-obec path,
+    body #pokrytie .mapa .mapa-susedia,
+    body #pokrytie .mapa .mapa-mena,
+    body #pokrytie .mapa .mapa-kancelaria-bod,
+    body #pokrytie .mapa .mapa-stitok {
+        transition: none;
     }
 
     body #pokrytie .pokrytie-mapa {
