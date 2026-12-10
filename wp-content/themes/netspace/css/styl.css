@@ -2721,11 +2721,6 @@ body .uv-kontakt-pobocka .uv-kontakt-znak {
 body .uv-kontakty .uv-kontakt-znak .uv-ikona {
     width: 24px;
     height: 24px;
-    margin: 0;
-    padding: 0;
-    border-radius: 0;
-    background: none;
-    color: inherit;
 }
 
 body .uv-kontakt-telefon {
@@ -2836,23 +2831,6 @@ body .uv-kontakt-spojenie a {
 
 body .uv-kontakt-spojenie a:hover {
     color: var(--ns-ruzova-tmava);
-}
-
-body .uv-kontakt-udaje .uv-ikona {
-    box-sizing: border-box;
-    width: 24px;
-    height: 24px;
-    margin: -1px 10px 0 0;
-    padding: 5px;
-    overflow: visible;
-    border-radius: 50%;
-    background: var(--ns-ruzova);
-    color: #fff;
-    vertical-align: top;
-}
-
-body .uv-kontakt-spojenie .uv-ikona {
-    margin-top: 1px;
 }
 
 body .uv-kontakt-navigacia {
