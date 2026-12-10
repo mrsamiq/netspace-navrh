@@ -3482,6 +3482,34 @@ body .ns-ikonbox .ns-ikon h5 {
     color: var(--ns-base);
 }
 
+@media (max-width:991px) {
+    body .ns-ikonbox .ns-ikon {
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+        margin-bottom: 14px;
+    }
+
+    body .ns-ikonbox .ns-ikon i.fa-check {
+        flex: none;
+        float: none;
+        width: 24px;
+        height: 24px;
+        margin: 0;
+        font-size: 14px;
+    }
+
+    body .ns-ikonbox .ns-ikon i.fa-check::before {
+        -webkit-mask-size: 14px 14px;
+        mask-size: 14px 14px;
+    }
+
+    body .ns-ikonbox .ns-ikon h5 {
+        margin: 0;
+        padding: 0;
+    }
+}
+
 body .ns-content .flex-content h4,
 body .ns-content .step h4 {
     font-size: 17px;
