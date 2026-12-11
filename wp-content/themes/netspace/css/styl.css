@@ -2020,38 +2020,6 @@ body footer .footer-widget .partners a {
     margin: 0;
 }
 
-body footer .keywords {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    float: none;
-    margin: 8px 0 0;
-    padding: 0;
-}
-
-body footer .keywords li {
-    float: none;
-    margin: 0;
-}
-
-body footer .keywords a {
-    display: inline-block;
-    float: none;
-    margin: 0;
-    padding: 6px 14px 5px;
-    border: 1px solid rgba(203, 219, 234, .3);
-    border-radius: 100px;
-    font-size: 13px;
-    line-height: 18px;
-    color: #CBDBEA;
-}
-
-body footer .keywords a:hover {
-    background: rgba(255, 255, 255, .08);
-    color: #fff;
-    text-decoration: none;
-}
-
 body footer .row > .col-lg-12:has(.copyright) {
     display: flex;
     flex-wrap: wrap;
