@@ -198,7 +198,7 @@ $(document).ready(function(){
 
 // init Isotope
 var $grid = $('.grid').isotope({
-  itemSelector: '.element-item'
+  itemSelector: '.element-item', transitionDuration: 0
 });
 // filter functions
 var filterFns = {

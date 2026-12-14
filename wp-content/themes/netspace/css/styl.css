@@ -144,14 +144,14 @@ body .ns-cta-menu a {
     display: inline-flex;
     align-items: center;
     padding: 10px 20px;
-    border: 1.5px solid var(--ns-base);
+    border: 1.5px solid var(--ns-ruzova);
     border-radius: 100px;
-    background: #fff;
+    background: var(--ns-ruzova);
     font-size: 15px;
     font-weight: 700;
     line-height: 22px;
     text-transform: none;
-    color: var(--ns-base);
+    color: #fff;
 }
 
 body .ns-cta-menu a i {
@@ -166,8 +166,9 @@ body .ns-cta:hover .ns-cta-menu {
 }
 
 body .ns-cta:hover .ns-cta-menu a {
-    border-color: var(--ns-ruzova);
-    color: var(--ns-ruzova-tmava);
+    border-color: var(--ns-ruzova-tmava);
+    background: var(--ns-ruzova-tmava);
+    color: #fff;
 }
 
 body .ns-cta-menu .nuo-c,
@@ -180,7 +181,7 @@ body .ns-cta:hover .nuo-w {
         position: relative;
         top: auto;
         display: grid;
-        grid-template-columns: minmax(140px, 1fr) auto minmax(max-content, 1fr);
+        grid-template-columns: 140px minmax(0, 1fr) max-content;
         align-items: center;
         gap: 24px;
         height: 88px;
@@ -631,17 +632,19 @@ body .ns-cta:hover .nuo-w {
         justify-content: center;
         margin-top: 16px;
         padding: 12px 20px;
-        border: 1.5px solid var(--ns-base);
+        border: 1.5px solid var(--ns-ruzova);
         border-radius: 100px;
+        background: var(--ns-ruzova) !important;
         font-size: 15px;
         line-height: 22px;
-        color: var(--ns-base) !important;
-        transition: color .2s ease, border-color .2s ease;
+        color: #fff !important;
+        transition: background-color .2s ease, border-color .2s ease;
     }
 
     body #ns_burger_menu .ontop-menu > li.mob-nuo > a:hover {
-        border-color: var(--ns-ruzova);
-        color: var(--ns-ruzova-tmava) !important;
+        border-color: var(--ns-ruzova-tmava);
+        background: var(--ns-ruzova-tmava) !important;
+        color: #fff !important;
     }
 
     body #ns_burger_menu .ontop-menu > li.mob-nuo > a i {
@@ -716,19 +719,19 @@ body .ns-sercar .ns-serv {
 }
 
 body .ns-sercar .ns-serv[style*="c3009e"] {
-    background: linear-gradient(170deg, #C3009E 45%, #D94CBF) !important;
+    background: #C3009E !important;
 }
 
 body .ns-sercar .ns-serv[style*="00a9e0"] {
-    background: linear-gradient(170deg, #0099D0, #00A9E0 45%, #51C7ED) !important;
+    background: #00A9E0 !important;
 }
 
 body .ns-sercar .ns-serv[style*="7ab800"] {
-    background: linear-gradient(170deg, #6FA800, #7AB800 45%, #9ED146) !important;
+    background: #7AB800 !important;
 }
 
 body .ns-sercar .ns-serv[style*="2d4255"] {
-    background: linear-gradient(170deg, #1B3380, #213C92 45%, #4661B7) !important;
+    background: #213C92 !important;
 }
 
 body .ns-sercar .ns-serv .c1,
@@ -2263,7 +2266,7 @@ body .ontop-menu .ns-mega-nadpis {
 body .main-menu > li > a,
 body .tb-menu li a,
 body .ns-cta-menu a {
-    transition: color .2s ease, border-color .2s ease;
+    transition: color .2s ease, background-color .2s ease, border-color .2s ease;
 }
 
 @media (min-width:1280px) {
@@ -3249,8 +3252,14 @@ body .ns-content .col-lg-8 .wp-block-heading:is(h2) {
     scroll-margin-top: 24px;
 }
 
-body .ns-content .col-lg-8 > h2:first-child {
+body .ns-content .col-lg-8 > h2:first-child,
+body .ns-content .col-lg-8 > .ns-obsah-mobil + h2:is(h2, .wp-block-heading),
+body .ns-content .col-lg-8 > .ns-obsah-mobil + h3:is(h3, .wp-block-heading) {
     margin-top: 0;
+}
+
+body .ns-content .col-lg-8 h3[id] {
+    scroll-margin-top: 24px;
 }
 
 body .ns-content .col-lg-8 h3 {
@@ -4067,5 +4076,361 @@ body .ns-content .ns-prevadzky .cmplz-blocked-content-container {
     body .ns-content .ns-prevadzky > .row {
         padding: 24px;
         border-radius: 22px;
+    }
+}
+
+body .ns-content .ns-poruchy {
+    display: grid;
+    gap: 24px;
+    margin-top: 32px;
+}
+
+body .ns-content .ns-porucha {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 320px);
+    gap: 24px 40px;
+    align-items: center;
+    padding: 32px;
+    border-radius: 28px;
+}
+
+body .ns-content .ns-porucha-ruzova {
+    background: var(--ns-ruzova);
+}
+
+body .ns-content .ns-porucha-tmava {
+    background: var(--ns-base);
+}
+
+body .ns-content .ns-porucha-biela {
+    border: 1px solid #EDEDF3;
+    background: #fff;
+    box-shadow: var(--ns-tien);
+}
+
+body .ns-content .ns-porucha-znak {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    margin-bottom: 20px;
+    border-radius: 50%;
+    background: #fff;
+    color: var(--ns-ruzova);
+}
+
+body .ns-content .ns-porucha-tmava .ns-porucha-znak {
+    color: var(--ns-base);
+}
+
+body .ns-content .ns-porucha-biela .ns-porucha-znak {
+    background: var(--ns-ruzova);
+    color: #fff;
+}
+
+body .ns-content .ns-porucha-znak .uv-ikona {
+    width: 24px;
+    height: 24px;
+}
+
+body section.ns-content .col-lg-8 .ns-poruchy .ns-porucha h2 {
+    margin: 0 0 10px;
+    padding: 0;
+    font-size: 22px;
+    line-height: 28px;
+}
+
+body .ns-content .ns-porucha p {
+    margin: 0;
+    font-size: 15px;
+    line-height: 23px;
+}
+
+body .ns-content .ns-porucha p + p {
+    margin-top: 10px;
+}
+
+body .ns-content .ns-porucha-ruzova h2,
+body .ns-content .ns-porucha-ruzova p,
+body .ns-content .ns-porucha-tmava h2,
+body .ns-content .ns-porucha-tmava p {
+    color: #fff;
+}
+
+body .ns-content .ns-porucha-kontakt {
+    container-type: inline-size;
+}
+
+body .ns-content a.ns-porucha-cislo {
+    display: block;
+    margin-bottom: 8px;
+    padding: 4px 0;
+    font-size: 32px;
+    font-weight: 900;
+    line-height: 1.1;
+    white-space: nowrap;
+    color: #fff;
+    text-decoration: none;
+}
+
+@supports (font-size: 1cqi) {
+    body .ns-content a.ns-porucha-cislo {
+        font-size: min(14cqi, 48px);
+    }
+}
+
+body .ns-content a.ns-porucha-cislo:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+body .ns-content a.ns-porucha-mail {
+    display: block;
+    padding: 5px 0;
+    font-size: 19px;
+    font-weight: 700;
+    line-height: 26px;
+    color: var(--ns-base);
+    text-decoration: none;
+}
+
+body .ns-content a.ns-porucha-mail:hover {
+    color: var(--ns-ruzova-tmava);
+}
+
+body section.ns-content .ns-bez-boku {
+    flex: 0 0 100%;
+    max-width: 100%;
+}
+
+@media (min-width:992px) {
+    body .ns-content .ns-poruchy {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    body .ns-content .ns-porucha-ruzova,
+    body .ns-content .ns-porucha-tmava {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: 1fr auto;
+        align-items: start;
+    }
+
+    body .ns-content .ns-porucha-biela {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width:767px) {
+    body .ns-content .ns-porucha {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+    }
+}
+
+@media (max-width:600px) {
+    body .ns-content .ns-porucha {
+        padding: 24px;
+        border-radius: 22px;
+    }
+}
+
+body section.ns-content.ns-blog-zoznam:first-of-type:not(.pred-hlavickou):not(.p-t50) {
+    margin-top: 0;
+    padding-top: 0;
+}
+
+body .ns-blog-zoznam .blog-heading {
+    position: relative;
+    z-index: 0;
+    margin-bottom: 56px;
+    padding-top: 48px;
+    padding-bottom: 48px;
+    text-align: left !important;
+}
+
+body .ns-blog-zoznam .blog-heading::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 100vw;
+    margin-left: -50vw;
+    background: var(--ns-siva);
+}
+
+body .ns-blog-zoznam .blog-heading h1 {
+    margin: 0;
+    font-size: clamp(36px, 4vw, 56px);
+    line-height: 1.08;
+    letter-spacing: -.025em;
+}
+
+body .ns-blog-zoznam .button-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 24px 0 0;
+}
+
+body .ns-blog-zoznam .button-group .button {
+    flex: none;
+    height: 44px;
+    margin: 0;
+    padding: 0 18px;
+    border: 1.5px solid var(--ns-ramik) !important;
+    border-radius: 100px;
+    background: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1;
+    color: var(--ns-base);
+}
+
+body .ns-blog-zoznam .button-group .button:hover {
+    border-color: var(--ns-base) !important;
+}
+
+body .ns-blog-zoznam .button-group .button.is-checked {
+    border-color: var(--ns-ruzova) !important;
+    background: var(--ns-ruzova);
+    color: #fff;
+}
+
+body .ns-blog-zoznam .grid {
+    display: grid;
+    float: none;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    width: 100%;
+    height: auto !important;
+    padding: 0 15px;
+}
+
+body .ns-blog-zoznam .blog-list {
+    position: relative !important;
+    top: auto !important;
+    left: auto !important;
+    display: flex;
+    flex-direction: column;
+    width: auto;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    border: 1px solid #EDEDF3;
+    border-radius: 24px;
+    background: #fff;
+    box-shadow: var(--ns-tien);
+    transform: none !important;
+}
+
+body .ns-blog-zoznam .blog-list > a {
+    display: block;
+}
+
+body .ns-blog-zoznam .blog-list > a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+}
+
+body .ns-blog-zoznam .blog-list .blog-list-img {
+    float: none;
+    min-height: 0;
+    border-radius: 0;
+    aspect-ratio: 16 / 9;
+    background-color: #F3F4F8 !important;
+}
+
+body .ns-blog-zoznam .blog-list .blog-list-desc {
+    float: none;
+    flex: 1;
+    width: auto;
+    min-height: 0;
+    padding: 20px 24px 24px;
+    font-size: 14px;
+    line-height: 22px;
+    color: #5E6670;
+}
+
+body .ns-blog-zoznam .blog-list .blog-list-date {
+    color: #5E6670;
+}
+
+body .ns-blog-zoznam .blog-list .blog-list-desc a {
+    position: relative;
+    z-index: 1;
+    margin: 0;
+    font-weight: 700;
+    color: var(--ns-ruzova);
+}
+
+body .ns-blog-zoznam .blog-list .blog-list-desc h5 {
+    margin: 10px 0 0;
+    font-size: clamp(17.5px, 16.6px + .24vw, 20px);
+    font-weight: 900;
+    line-height: 1.3;
+    color: var(--ns-base);
+}
+
+@media (max-width:991px) {
+    body .ns-blog-zoznam .grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width:600px) {
+    body .ns-blog-zoznam .blog-heading {
+        margin-bottom: 40px;
+        padding: 32px 5px 40px;
+    }
+
+    body .ns-blog-zoznam .button-group {
+        flex-wrap: nowrap;
+        margin-right: -15px;
+        margin-left: -15px;
+        padding: 0 15px;
+        overflow-x: auto;
+        scrollbar-width: none;
+    }
+
+    body .ns-blog-zoznam .button-group::-webkit-scrollbar {
+        display: none;
+    }
+
+    body .ns-blog-zoznam .grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+body .ns-content ul.ns-fajky {
+    display: grid;
+    grid-auto-flow: dense;
+    gap: 0 48px;
+    margin-top: 4px;
+    overflow: hidden;
+}
+
+body .ns-content ul.ns-fajky > li {
+    margin: -1px 0 0;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    border-top: 1px solid #E2E5EC;
+}
+
+body .ns-content ul.ns-fajky > li::before {
+    top: 15px;
+}
+
+@media (min-width:768px) {
+    body .ns-content ul.ns-fajky {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    body .ns-content ul.ns-fajky > li.ns-fajka-dlha {
+        grid-column: 1 / -1;
     }
 }
