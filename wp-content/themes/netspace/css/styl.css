@@ -3598,13 +3598,6 @@ body #pokrytie .legenda li {
     gap: 8px;
 }
 
-body #pokrytie .legenda-obec {
-    width: 16px;
-    height: 16px;
-    border-radius: 4px;
-    background: var(--ns-ruzova);
-}
-
 body #pokrytie .legenda-kancelaria {
     width: 12px;
     height: 12px;
@@ -3716,7 +3709,7 @@ body #pokrytie .mapa-centrala-mobil {
     display: none;
 }
 
-@media (max-width:600px) {
+@media (max-width:991px) {
     body #pokrytie .mapa-stitky {
         display: none;
     }
@@ -3724,7 +3717,9 @@ body #pokrytie .mapa-centrala-mobil {
     body #pokrytie .mapa-centrala-mobil {
         display: inline;
     }
+}
 
+@media (max-width:600px) {
     body #pokrytie .mapa-hranica,
     body #pokrytie .mapa-kraje {
         stroke-width: 1;
