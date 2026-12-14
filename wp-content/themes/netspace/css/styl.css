@@ -2043,6 +2043,12 @@ body footer p.copyright a {
     color: inherit;
 }
 
+@media (min-width:769px) {
+    body footer p.copyright + p.copyright {
+        order: 1;
+    }
+}
+
 html body footer #cmplz-manage-consent {
     margin: 0;
 }
