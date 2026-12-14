@@ -146,12 +146,12 @@ body .ns-cta-menu a {
     padding: 10px 20px;
     border: 1.5px solid var(--ns-ruzova);
     border-radius: 100px;
-    background: var(--ns-ruzova);
+    background: #fff;
     font-size: 15px;
     font-weight: 700;
     line-height: 22px;
     text-transform: none;
-    color: #fff;
+    color: var(--ns-ruzova);
 }
 
 body .ns-cta-menu a i {
@@ -167,8 +167,8 @@ body .ns-cta:hover .ns-cta-menu {
 
 body .ns-cta:hover .ns-cta-menu a {
     border-color: var(--ns-ruzova-tmava);
-    background: var(--ns-ruzova-tmava);
-    color: #fff;
+    background: #fff;
+    color: var(--ns-ruzova-tmava);
 }
 
 body .ns-cta-menu .nuo-c,
@@ -300,7 +300,7 @@ body .ns-cta:hover .nuo-w {
         top: calc(100% + 22px);
         left: -18px;
         z-index: 1000;
-        min-width: 250px;
+        min-width: 200px;
         max-width: none;
         padding: 8px;
         border: 1px solid var(--ns-ramik);
@@ -634,21 +634,21 @@ body .ns-cta:hover .nuo-w {
         padding: 12px 20px;
         border: 1.5px solid var(--ns-ruzova);
         border-radius: 100px;
-        background: var(--ns-ruzova) !important;
+        background: #fff !important;
         font-size: 15px;
         line-height: 22px;
-        color: #fff !important;
-        transition: background-color .2s ease, border-color .2s ease;
+        color: var(--ns-ruzova) !important;
+        transition: color .2s ease, border-color .2s ease;
     }
 
     body #ns_burger_menu .ontop-menu > li.mob-nuo > a:hover {
         border-color: var(--ns-ruzova-tmava);
-        background: var(--ns-ruzova-tmava) !important;
-        color: #fff !important;
+        color: var(--ns-ruzova-tmava) !important;
     }
 
     body #ns_burger_menu .ontop-menu > li.mob-nuo > a i {
         margin-right: 8px;
+        color: var(--ns-ruzova);
         font-size: 15px;
         line-height: 1;
     }
@@ -754,7 +754,7 @@ body .ns-sercar .ns-serv picture {
     right: -24px;
     bottom: -16px;
     float: none;
-    width: 52%;
+    width: 59%;
     max-height: none;
     z-index: 0;
 }
@@ -765,7 +765,7 @@ body .ns-sercar .ns-serv picture img {
     display: block;
     width: 100%;
     height: auto;
-    max-height: 290px;
+    max-height: 310px;
     object-fit: contain;
     object-position: right bottom;
 }
@@ -2104,7 +2104,7 @@ html body footer #cmplz-manage-consent .cmplz-manage-consent {
 
 @media (min-width:900px) and (max-width:1023px) {
     body .ns-sercar .ns-serv picture {
-        width: 50%;
+        width: 54%;
     }
 }
 
@@ -2119,8 +2119,8 @@ html body footer #cmplz-manage-consent .cmplz-manage-consent {
         position: relative;
         right: auto;
         bottom: auto;
-        width: calc(70% + 21px);
-        max-width: 340px;
+        width: calc(80% + 21px);
+        max-width: 370px;
         margin: -20px auto 12px 0;
     }
 
@@ -2133,7 +2133,7 @@ html body footer #cmplz-manage-consent .cmplz-manage-consent {
     }
 
     body .ns-sercar .ns-serv picture img {
-        max-height: 184px;
+        max-height: 210px;
         object-position: left bottom;
     }
 
@@ -2187,25 +2187,23 @@ body .ns-sercar .ns-serv .ns-serv-nuo {
         display: none;
     }
 
-    body .ns-main-menu,
-    body .main-menu,
     body .main-menu > li.ns-mega {
-        position: static;
+        position: relative;
     }
 
     body .main-menu li.ns-mega ul.sub-menu {
-        top: 100%;
-        left: 24px;
-        right: 24px;
+        left: -22px;
+        right: auto;
+        width: max-content;
         min-width: 0;
-        padding: 28px 32px 24px;
+        padding: 20px 8px 12px;
     }
 
     body .main-menu li.ns-mega ul.sub-menu,
     body .main-menu li.ns-mega:hover > ul.sub-menu {
         display: grid;
-        grid-template-columns: 2fr 1fr;
-        gap: 32px;
+        grid-template-columns: max-content max-content;
+        gap: 12px;
     }
 
     body .main-menu li.ns-mega ul.sub-menu > li.ns-mega-skupina {
@@ -2232,8 +2230,10 @@ body .ns-sercar .ns-serv .ns-serv-nuo {
     }
 
     body .main-menu .ns-mega-skupina:first-child .ns-mega-zoznam {
-        columns: 2;
-        column-gap: 16px;
+        display: grid;
+        grid-auto-flow: column;
+        grid-template-rows: repeat(5, auto);
+        column-gap: 4px;
     }
 
     body .main-menu .ns-mega-zoznam li {
@@ -2597,6 +2597,25 @@ body .uv-vyhody .uv-vyhoda-odkaz::after {
 }
 
 body .uv-vyhody .uv-vyhoda-odkaz:hover {
+    color: #5A8A00;
+}
+
+body .uv-vyhody li.uv-vyhoda-klik {
+    padding-right: 44px;
+}
+
+body .uv-vyhody .uv-vyhoda-sipka {
+    position: absolute;
+    top: 50%;
+    right: 4px;
+    width: 24px;
+    height: 24px;
+    margin-top: -12px;
+    color: var(--ns-zelena);
+    pointer-events: none;
+}
+
+body .uv-vyhody li:hover .uv-vyhoda-sipka {
     color: #5A8A00;
 }
 
@@ -3611,115 +3630,56 @@ body #pokrytie .mapa-zdroj a {
     color: inherit;
 }
 
-body #pokrytie .mapa-spat {
-    position: absolute;
-    top: 0;
-    left: 0;
-    z-index: 1;
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    padding: 10px 16px;
-    border: 1.5px solid #E8E8E8;
-    border-radius: 100px;
-    background: #fff;
-    font: inherit;
-    font-size: 15px;
-    font-weight: 600;
-    color: var(--ns-base);
-    cursor: pointer;
-}
-
-body #pokrytie .mapa-spat .ikona {
-    width: 18px;
-    height: 18px;
-    transform: rotate(180deg);
-}
-
-body #pokrytie .mapa-spat:hover {
-    border-color: var(--ns-base);
-}
-
-body #pokrytie .mapa-spat[hidden] {
-    display: none;
-}
-
-body #pokrytie .pokrytie-prepinac {
-    display: none;
-}
-
-body #pokrytie .pokrytie-prepinac button {
-    padding: 11px 8px 9px;
-    border: 0;
-    border-radius: 100px;
-    background: none;
-    font: inherit;
-    font-family: 'Flexo', system-ui, sans-serif;
-    font-size: 15px;
-    line-height: 22px;
-    font-weight: 700;
-    color: var(--ns-base);
-    cursor: pointer;
-}
-
-body #pokrytie .pokrytie-prepinac button[aria-pressed="true"] {
-    background: var(--ns-ruzova);
-    color: #fff;
-}
-
-body #pokrytie .pokrytie-obce {
-    margin-top: 24px;
-}
-
-body #pokrytie .pokrytie-obce[hidden] {
-    display: none;
-}
-
-body #pokrytie .pokrytie-obce h3 {
-    margin: 0 0 12px;
-}
-
 body #pokrytie .obce {
     display: flex;
     flex-wrap: wrap;
+    justify-content: center;
     gap: 8px;
-    margin: 0;
+    margin: 28px 0 0;
     padding: 0;
     list-style: none;
 }
 
 body #pokrytie .obce a {
-    display: inline-block;
-    padding: 6px 12px;
+    display: block;
+    padding: 9px 16px;
+    border: 1px solid var(--ns-ramik);
     border-radius: 100px;
     background: #fff;
-    color: var(--ns-ruzova-tmava);
     font-size: 15px;
-    line-height: 22px;
-    font-weight: 600;
+    line-height: 20px;
+    color: var(--ns-base);
     text-decoration: none;
+    transition: color .2s ease, border-color .2s ease;
 }
 
-body #pokrytie .obce a:hover,
-body #pokrytie .obce a.je-zvyraznena {
-    background: var(--ns-ruzova);
-    color: #fff;
-}
-
-body #pokrytie .mapa-okno {
-    overflow: hidden;
+body #pokrytie .obce a:hover {
+    border-color: var(--ns-ruzova);
+    color: var(--ns-ruzova-tmava);
 }
 
 body #pokrytie .mapa {
     display: block;
     width: 100%;
     height: auto;
-    transform-origin: 0 0;
 }
 
+body #pokrytie .mapa rect,
+body #pokrytie .mapa circle {
+    fill: var(--ns-base);
+}
+
+body #pokrytie .mapa circle {
+    stroke: #fff;
+    stroke-width: 2;
+    vector-effect: non-scaling-stroke;
+}
 
 body #pokrytie .mapa text {
     font-family: 'Flexo', system-ui, sans-serif;
+    font-weight: 900;
+    text-anchor: middle;
+    fill: #fff;
 }
 
 body #pokrytie .mapa-krajina {
@@ -3733,11 +3693,6 @@ body #pokrytie .mapa-kraje {
     stroke-linejoin: round;
     stroke-linecap: round;
     vector-effect: non-scaling-stroke;
-    transition: opacity 0.4s;
-}
-
-body #pokrytie .mapa.je-priblizena .mapa-kraje {
-    opacity: 0;
 }
 
 body #pokrytie .mapa-hranica {
@@ -3746,213 +3701,42 @@ body #pokrytie .mapa-hranica {
     stroke-width: 2;
     stroke-linejoin: round;
     vector-effect: non-scaling-stroke;
-    pointer-events: none;
 }
 
-body #pokrytie .mapa-oblast {
-    cursor: pointer;
-    outline: none;
-}
-
-body #pokrytie .mapa-ziara {
-    display: none;
-}
-
-body #pokrytie .mapa:not(.je-priblizena) .mapa-oblast:hover .mapa-nase-podklad,
-body #pokrytie .mapa:not(.je-priblizena) .mapa-oblast:hover .mapa-obec path,
-body #pokrytie .mapa:not(.je-priblizena) .mapa-oblast:focus-visible .mapa-nase-podklad,
-body #pokrytie .mapa:not(.je-priblizena) .mapa-oblast:focus-visible .mapa-obec path {
-    fill: var(--ns-ruzova-tmava);
-}
-
-body #pokrytie .mapa-oblast:focus-visible .mapa-stitok rect {
-    stroke: var(--ns-modra);
-    stroke-width: 3;
-}
-
-body #pokrytie .mapa-susedia path {
-    fill: none;
-    stroke: #D3DBE4;
-    stroke-width: 1;
-    stroke-linejoin: round;
-    stroke-linecap: round;
-    vector-effect: non-scaling-stroke;
-}
-
-body #pokrytie .mapa-nase-hranice {
-    fill: none;
-    stroke: #fff;
-    stroke-width: 1;
-    stroke-linejoin: round;
-    stroke-linecap: round;
-    vector-effect: non-scaling-stroke;
-    pointer-events: none;
-}
-
-body #pokrytie .mapa.je-priblizena .mapa-nase-hranice {
-    stroke-width: 1.5;
-}
-
-body #pokrytie .mapa-nase-podklad {
-    fill: var(--ns-ruzova);
-    transition: fill 0.3s;
-}
-
-body #pokrytie .mapa-obec path {
+body #pokrytie .mapa-okres {
     fill: var(--ns-ruzova);
     fill-rule: evenodd;
-    transition: fill 0.15s;
-}
-
-body #pokrytie .mapa a,
-body #pokrytie .mapa [tabindex] {
-    outline: none;
-    -webkit-tap-highlight-color: transparent;
-}
-
-body #pokrytie .mapa.je-priblizena .mapa-obec:hover path,
-body #pokrytie .mapa .mapa-obec.je-zvyraznena path,
-body #pokrytie .mapa .mapa-obec:focus-visible path {
-    fill: var(--ns-ruzova-tmava);
-}
-
-body #pokrytie .mapa-meno {
-    fill: var(--ns-base);
-    font-weight: 700;
-    text-anchor: middle;
-    pointer-events: none;
-}
-
-body #pokrytie .mapa-meno-sused {
-    fill: var(--ns-tlmena);
-    font-weight: 600;
-}
-
-body #pokrytie .mapa-meno-pozadie {
-    fill: var(--ns-base);
-    pointer-events: none;
-}
-
-body #pokrytie .mapa-meno-pozadie + .mapa-meno {
-    fill: #fff;
-}
-
-body #pokrytie .mapa-kancelaria-bod {
-    fill: var(--ns-base);
     stroke: #fff;
-    stroke-width: 2;
+    stroke-width: 1.2;
+    stroke-linejoin: round;
     vector-effect: non-scaling-stroke;
-    pointer-events: none;
 }
 
-body #pokrytie .mapa-susedia,
-body #pokrytie .mapa-mena,
-body #pokrytie .mapa-kancelaria-bod {
-    opacity: 0;
-    transition: opacity 0.3s;
-}
-
-body #pokrytie .mapa-stitok {
-    transition: opacity 0.3s;
-}
-
-body #pokrytie .mapa.je-priblizena .mapa-oblast {
-    cursor: default;
-}
-
-body #pokrytie .mapa-oblast-mena {
-    pointer-events: none;
-}
-
-body #pokrytie .mapa-mena-mobil {
+body #pokrytie .mapa-centrala-mobil {
     display: none;
-}
-
-body #pokrytie .mapa-okno.je-priblizena {
-    -webkit-mask-image: linear-gradient(to right, transparent, #000 7%, #000 93%, transparent), linear-gradient(to bottom, transparent, #000 9%, #000 91%, transparent);
-    -webkit-mask-composite: source-in;
-    mask-image: linear-gradient(to right, transparent, #000 7%, #000 93%, transparent), linear-gradient(to bottom, transparent, #000 9%, #000 91%, transparent);
-    mask-composite: intersect;
-}
-
-body #pokrytie .mapa.je-priblizena .mapa-stitok,
-body #pokrytie .mapa.je-priblizena .mapa-ziara {
-    opacity: 0;
-    pointer-events: none;
-}
-
-body #pokrytie .mapa.je-priblizena .mapa-oblast.je-vybrana .mapa-susedia,
-body #pokrytie .mapa.je-priblizena .mapa-oblast.je-vybrana .mapa-mena,
-body #pokrytie .mapa.je-priblizena .mapa-oblast.je-vybrana .mapa-kancelaria-bod {
-    opacity: 1;
-}
-
-body #pokrytie .mapa:not(.je-priblizena) .mapa-obec {
-    pointer-events: none;
 }
 
 @media (max-width:600px) {
-    body #pokrytie .mapa-mena {
+    body #pokrytie .mapa-stitky {
         display: none;
     }
 
-    body #pokrytie .mapa-mena-mobil {
+    body #pokrytie .mapa-centrala-mobil {
         display: inline;
     }
 
-    body #pokrytie .mapa {
-        will-change: transform;
-    }
-
-    body #pokrytie .mapa .mapa-oblast:not(.je-vybrana) .mapa-susedia,
-    body #pokrytie .mapa .mapa-oblast:not(.je-vybrana) .mapa-mena-mobil,
-    body #pokrytie .mapa .mapa-oblast:not(.je-vybrana) .mapa-kancelaria-bod {
-        display: none;
-    }
-
-    body #pokrytie .mapa .mapa-kraje,
-    body #pokrytie .mapa .mapa-ziara,
-    body #pokrytie .mapa .mapa-nase,
-    body #pokrytie .mapa .mapa-nase-hranice,
-    body #pokrytie .mapa .mapa-nase-podklad,
-    body #pokrytie .mapa .mapa-obec path,
-    body #pokrytie .mapa .mapa-susedia,
-    body #pokrytie .mapa .mapa-mena,
-    body #pokrytie .mapa .mapa-kancelaria-bod,
-    body #pokrytie .mapa .mapa-stitok {
-        transition: none;
-    }
-
-    body #pokrytie .pokrytie-mapa {
-        margin: 0 -16px;
-    }
-
-    body #pokrytie .mapa {
-        aspect-ratio: 0.85;
+    body #pokrytie .mapa-hranica,
+    body #pokrytie .mapa-kraje {
+        stroke-width: 1;
     }
 
     body #pokrytie .mapa-zdroj {
         margin-top: 12px;
     }
 
-    body #pokrytie .mapa-spat,
-    body #pokrytie .mapa-spat[hidden] {
-        display: none;
-    }
-
-    body #pokrytie .pokrytie-obce {
-        display: none;
-    }
-
-    body #pokrytie .pokrytie-prepinac {
-        display: grid;
-        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-        gap: 4px;
-        margin-bottom: 24px;
-        padding: 4px;
-        border-radius: 26px;
-        background: #fff;
-        box-shadow: 0 4px 18px rgba(45, 66, 85, 0.08);
+    body #pokrytie .obce a {
+        padding: 8px 14px;
+        font-size: 14px;
     }
 }
 
