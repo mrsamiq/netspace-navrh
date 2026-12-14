@@ -1,3 +1,17 @@
+$(function () {
+    var tlacidlo = document.getElementById('obce-tlacidlo');
+    if (!tlacidlo) {
+        return;
+    }
+    tlacidlo.addEventListener('click', function () {
+        var vsetky = document.getElementById('obce-zoznam').classList.toggle('obce-vsetky');
+        tlacidlo.setAttribute('aria-expanded', vsetky);
+        tlacidlo.textContent = vsetky ? 'Zobraziť menej' : 'Zobraziť všetky';
+        if (!vsetky && tlacidlo.getBoundingClientRect().top < 120) {
+            tlacidlo.scrollIntoView({ block: 'center' });
+        }
+    });
+});
 
 
 $(document).ready(function() {

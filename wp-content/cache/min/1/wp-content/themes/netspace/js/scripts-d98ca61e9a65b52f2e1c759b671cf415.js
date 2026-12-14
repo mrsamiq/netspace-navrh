@@ -1,3 +1,17 @@
+$(function () {
+    var tlacidlo = document.getElementById('obce-tlacidlo');
+    if (!tlacidlo) {
+        return;
+    }
+    tlacidlo.addEventListener('click', function () {
+        var vsetky = document.getElementById('obce-zoznam').classList.toggle('obce-vsetky');
+        tlacidlo.setAttribute('aria-expanded', vsetky);
+        tlacidlo.textContent = vsetky ? 'Zobraziť menej' : 'Zobraziť všetky';
+        if (!vsetky && tlacidlo.getBoundingClientRect().top < 120) {
+            tlacidlo.scrollIntoView({ block: 'center' });
+        }
+    });
+});
 $(document).ready(function(){$('#netspace-slider').owlCarousel({loop:!0,responsiveClass:!0,items:1,navText:["<i class='fa fa-chevron-left slider-left'></i>","<i class='fa fa-chevron-right slider-right'></i>"],nav:!0,smartSpeed:1500,pagination:!1,autoplayTimeout:7000,autoplay:!1});$("#servis-slider").owlCarousel({loop:!0,responsiveClass:!0,responsive:{0:{items:1},600:{items:1},1000:{items:2},1280:{items:2},1366:{items:3},2000:{items:4}},smartSpeed:1500,pagination:!1,autoplayTimeout:7000,autoplay:!1});$("#blog-slider").owlCarousel({loop:!0,responsiveClass:!0,responsive:{0:{items:1,margin:12},901:{items:3,margin:24}},smartSpeed:1500,pagination:!1,autoplayTimeout:7000,autoplay:!1})});var prevScrollpos=window.pageYOffset;window.onscroll=function(){var currentScrollPos=window.pageYOffset;if(prevScrollpos+350>currentScrollPos){document.getElementById("ns_burger").classList.add("burger-show");document.getElementById("ns_burger").classList.remove("burger-hide");document.getElementById("ns_cta_phone_bottom").classList.add("nsphone-show");document.getElementById("ns_cta_phone_bottom").classList.remove("nsphone-hide");var x=document.getElementsByClassName("car-show-content");var i;for(i=0;i<x.length;i++){x[i].classList.add("active-car")}
 for(i=0;i<x.length;i++){x[i].classList.remove("inactive-car")}}else{document.getElementById("ns_burger").classList.add("burger-show");document.getElementById("ns_burger").classList.remove("burger-hide");document.getElementById("ns_cta_phone_bottom").classList.add("nsphone-show");document.getElementById("ns_cta_phone_bottom").classList.remove("nsphone-hide");var x=document.getElementsByClassName("car-show-content");var i;for(i=0;i<x.length;i++){x[i].classList.add("active-car")}
 for(i=0;i<x.length;i++){x[i].classList.remove("inactive-car")}}

@@ -2531,6 +2531,20 @@ body .uv-tlacidlo-ruzove:hover {
     color: #fff;
 }
 
+body .uv-tlacidlo-obrys {
+    padding: 13px 28px 11px;
+    border: 1.5px solid var(--ns-ruzova);
+    background: #fff;
+    color: var(--ns-ruzova);
+    cursor: pointer;
+}
+
+body .uv-tlacidlo-obrys:hover {
+    border-color: var(--ns-ruzova-tmava);
+    background: #fff;
+    color: var(--ns-ruzova-tmava);
+}
+
 body .uv-tlacidlo-modre {
     background: var(--ns-modra);
     color: #fff;
@@ -3651,6 +3665,15 @@ body #pokrytie .obce a:hover {
     color: var(--ns-ruzova-tmava);
 }
 
+body #pokrytie .obce:not(.obce-vsetky) li:nth-child(n+23) {
+    display: none;
+}
+
+body #pokrytie .obce-dalsie {
+    margin: 24px 0 0;
+    text-align: center;
+}
+
 body #pokrytie .mapa {
     display: block;
     width: 100%;
@@ -3709,8 +3732,18 @@ body #pokrytie .mapa-centrala-mobil {
     display: none;
 }
 
+@media (max-width:1279px) {
+    body #pokrytie .obce:not(.obce-vsetky) li:nth-child(n+18) {
+        display: none;
+    }
+}
+
 @media (max-width:991px) {
     body #pokrytie .mapa-stitky {
+        display: none;
+    }
+
+    body #pokrytie .obce:not(.obce-vsetky) li:nth-child(n+13) {
         display: none;
     }
 
@@ -3727,6 +3760,10 @@ body #pokrytie .mapa-centrala-mobil {
 
     body #pokrytie .mapa-zdroj {
         margin-top: 12px;
+    }
+
+    body #pokrytie .obce:not(.obce-vsetky) li:nth-child(n+11) {
+        display: none;
     }
 
     body #pokrytie .obce a {
