@@ -620,10 +620,6 @@ body .ns-cta:hover .nuo-w {
         content: none;
     }
 
-    body #ns_burger_menu .ontop-menu .ns-mega-nadpis {
-        padding: 10px 0 2px;
-    }
-
     body #ns_burger_menu .ontop-menu > li.mob-nuo {
         border-bottom: 0;
     }
@@ -2110,31 +2106,24 @@ html body footer #cmplz-manage-consent .cmplz-manage-consent {
 
 @media (max-width:899px) {
     body .ns-sercar .ns-serv {
-        flex-direction: column;
-        min-height: 0;
-        padding: 28px 24px;
+        min-height: 196px;
+        padding: 24px;
+        border-radius: 24px;
     }
 
-    body .ns-sercar .ns-serv picture {
-        position: relative;
-        right: auto;
-        bottom: auto;
-        width: calc(80% + 21px);
-        max-width: 370px;
-        margin: -20px auto 12px 0;
-    }
-
-    body .ns-sercar .ns-serv .ns-serv-nuo + picture {
-        max-width: calc(100% - 84px);
-    }
-
+    body .ns-sercar .ns-serv picture,
     body .ns-sercar .ns-serv:hover picture {
-        right: auto;
+        right: -14px;
+        bottom: -10px;
+        width: 54%;
     }
 
     body .ns-sercar .ns-serv picture img {
-        max-height: 210px;
-        object-position: left bottom;
+        max-height: 168px;
+    }
+
+    body .ns-sercar .ns-serv .ns-serv-nuo + picture img {
+        max-height: 146px;
     }
 
     body .ns-sercar .ns-serv .btn-ser-con {
@@ -2142,19 +2131,29 @@ html body footer #cmplz-manage-consent .cmplz-manage-consent {
     }
 
     body .ns-sercar .ns-serv a h3 {
-        font-size: 26px;
+        max-width: 62%;
+        margin-bottom: 20px;
+        font-size: 22px;
+        line-height: 26px;
+    }
+
+    body .ns-sercar .ns-serv .serv-list,
+    body .ns-sercar .ns-serv p {
+        display: none;
+    }
+
+    body .ns-sercar .btn-ser-con span {
+        padding: 10px 18px 8px;
+        font-size: 15px;
+        line-height: 20px;
     }
 }
 
 @media (max-width:640px) {
     body .ns-sercar {
         grid-template-columns: minmax(0, 1fr);
-        gap: 16px;
+        gap: 12px;
         padding: 88px 16px 56px;
-    }
-
-    body .ns-sercar .ns-serv {
-        border-radius: 24px;
     }
 
     body section.ns-top-block,
@@ -2182,6 +2181,14 @@ body .ns-sercar .ns-serv .ns-serv-nuo {
     max-height: none;
 }
 
+@media (max-width:899px) {
+    body .ns-sercar .ns-serv .ns-serv-nuo {
+        top: 22px;
+        right: 22px;
+        width: 56px;
+    }
+}
+
 @media (min-width:1280px) {
     body .main-menu > li.only-mobile {
         display: none;
@@ -2191,76 +2198,23 @@ body .ns-sercar .ns-serv .ns-serv-nuo {
         position: relative;
     }
 
-    body .main-menu li.ns-mega ul.sub-menu {
-        left: -22px;
-        right: auto;
-        width: max-content;
-        min-width: 0;
-        padding: 20px 8px 12px;
-    }
-
     body .main-menu li.ns-mega ul.sub-menu,
     body .main-menu li.ns-mega:hover > ul.sub-menu {
-        display: grid;
-        grid-template-columns: max-content max-content;
-        gap: 12px;
-    }
-
-    body .main-menu li.ns-mega ul.sub-menu > li.ns-mega-skupina {
-        display: block;
-        opacity: 1;
-    }
-
-    body .ns-mega-nadpis {
-        display: block;
-        margin: 0 0 8px 14px;
-        font-size: 13px;
-        font-weight: 700;
-        line-height: 18px;
-        letter-spacing: .04em;
-        text-transform: uppercase;
-        color: #8C97A2;
-    }
-
-    body .main-menu .ns-mega-zoznam {
-        display: block;
-        margin: 0;
-        padding: 0;
-        list-style: none;
-    }
-
-    body .main-menu .ns-mega-skupina:first-child .ns-mega-zoznam {
         display: grid;
         grid-auto-flow: column;
         grid-template-rows: repeat(5, auto);
         column-gap: 4px;
+        left: -22px;
+        right: auto;
+        width: max-content;
+        min-width: 0;
     }
-
-    body .main-menu .ns-mega-zoznam li {
-        break-inside: avoid;
-    }
 }
 
-body .ontop-menu .ns-mega-zoznam {
-    margin: 0 0 8px;
-    padding: 0;
-    list-style: none;
-}
-
-body .ontop-menu .ns-mega-skupina {
-    float: none;
-    display: block;
-}
-
-body .ontop-menu .ns-mega-nadpis {
-    display: block;
-    clear: both;
-    padding: 12px 0 4px 25px;
-    font-size: 12px;
-    font-weight: 700;
-    letter-spacing: .04em;
-    text-transform: uppercase;
-    color: #8C97A2;
+body .main-menu ul.sub-menu li.current-menu-item > a,
+body #ns_burger_menu .ontop-menu li.menu-item-has-children ul.sub-menu li.current-menu-item > a,
+body #ns_burger_menu .ontop-menu > li.current-menu-item > a {
+    color: var(--ns-ruzova);
 }
 
 body .main-menu > li > a,
@@ -2290,6 +2244,13 @@ body .ns-cta-menu a {
         transform: none;
         pointer-events: auto;
         transition: opacity .2s ease, transform .2s ease;
+    }
+
+    body .main-menu li.menu-item-has-children:has(:focus-visible) > ul.sub-menu {
+        visibility: visible;
+        opacity: 1;
+        transform: none;
+        pointer-events: auto;
     }
 
     body .main-menu li.menu-item-has-children ul.sub-menu li {
@@ -3898,15 +3859,14 @@ body .ns-content .ns-prevadzky .cmplz-blocked-content-container {
 body .ns-content .ns-poruchy {
     display: grid;
     gap: 24px;
-    margin-top: 32px;
 }
 
 body .ns-content .ns-porucha {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 320px);
-    gap: 24px 40px;
-    align-items: center;
-    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    container-type: inline-size;
+    padding: 36px;
     border-radius: 28px;
 }
 
@@ -3916,6 +3876,10 @@ body .ns-content .ns-porucha-ruzova {
 
 body .ns-content .ns-porucha-tmava {
     background: var(--ns-base);
+}
+
+body .ns-content .ns-porucha-modra {
+    background: #213C92;
 }
 
 body .ns-content .ns-porucha-biela {
@@ -3940,6 +3904,10 @@ body .ns-content .ns-porucha-tmava .ns-porucha-znak {
     color: var(--ns-base);
 }
 
+body .ns-content .ns-porucha-modra .ns-porucha-znak {
+    color: #213C92;
+}
+
 body .ns-content .ns-porucha-biela .ns-porucha-znak {
     background: var(--ns-ruzova);
     color: #fff;
@@ -3951,7 +3919,7 @@ body .ns-content .ns-porucha-znak .uv-ikona {
 }
 
 body section.ns-content .col-lg-8 .ns-poruchy .ns-porucha h2 {
-    margin: 0 0 10px;
+    margin: 0 0 8px;
     padding: 0;
     font-size: 22px;
     line-height: 28px;
@@ -3959,30 +3927,24 @@ body section.ns-content .col-lg-8 .ns-poruchy .ns-porucha h2 {
 
 body .ns-content .ns-porucha p {
     margin: 0;
-    font-size: 15px;
-    line-height: 23px;
+    font-size: 16px;
+    line-height: 24px;
 }
 
-body .ns-content .ns-porucha p + p {
-    margin-top: 10px;
-}
-
-body .ns-content .ns-porucha-ruzova h2,
-body .ns-content .ns-porucha-ruzova p,
-body .ns-content .ns-porucha-tmava h2,
-body .ns-content .ns-porucha-tmava p {
+body .ns-content .ns-porucha h2,
+body .ns-content .ns-porucha p {
     color: #fff;
 }
 
-body .ns-content .ns-porucha-kontakt {
-    container-type: inline-size;
+body section.ns-content .col-lg-8 .ns-poruchy .ns-porucha-biela h2 {
+    color: var(--ns-base);
 }
 
 body .ns-content a.ns-porucha-cislo {
     display: block;
-    margin-bottom: 8px;
+    margin: auto 0 6px;
     padding: 4px 0;
-    font-size: 32px;
+    font-size: 34px;
     font-weight: 900;
     line-height: 1.1;
     white-space: nowrap;
@@ -3990,9 +3952,18 @@ body .ns-content a.ns-porucha-cislo {
     text-decoration: none;
 }
 
+body .ns-content .ns-porucha-sms {
+    margin-right: 10px;
+    font-size: .7em;
+}
+
 @supports (font-size: 1cqi) {
     body .ns-content a.ns-porucha-cislo {
-        font-size: min(14cqi, 48px);
+        font-size: 15cqi;
+    }
+
+    body .ns-content .ns-porucha-tmava a.ns-porucha-cislo {
+        font-size: calc(12.55cqi - 1.27px);
     }
 }
 
@@ -4001,14 +3972,31 @@ body .ns-content a.ns-porucha-cislo:hover {
     text-decoration: underline;
 }
 
+body .ns-content a.ns-porucha-tlacidlo {
+    margin-top: 24px;
+    background: #fff;
+    color: #213C92;
+}
+
+body .ns-content a.ns-porucha-tlacidlo:hover {
+    background: #E9EDF8;
+    color: #213C92;
+}
+
 body .ns-content a.ns-porucha-mail {
     display: block;
     padding: 5px 0;
     font-size: 19px;
-    font-weight: 700;
-    line-height: 26px;
-    color: var(--ns-base);
+    font-weight: 900;
+    line-height: 1.3;
+    color: var(--ns-ruzova);
     text-decoration: none;
+}
+
+@supports (font-size: 1cqi) {
+    body .ns-content a.ns-porucha-mail {
+        font-size: min(8.6cqi, 32px);
+    }
 }
 
 body .ns-content a.ns-porucha-mail:hover {
@@ -4020,34 +4008,28 @@ body section.ns-content .ns-bez-boku {
     max-width: 100%;
 }
 
-@media (min-width:992px) {
+@media (min-width:768px) {
     body .ns-content .ns-poruchy {
         grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    body .ns-content .ns-porucha-ruzova,
-    body .ns-content .ns-porucha-tmava {
-        grid-template-columns: minmax(0, 1fr);
-        grid-template-rows: 1fr auto;
-        align-items: start;
-    }
-
-    body .ns-content .ns-porucha-biela {
-        grid-column: 1 / -1;
     }
 }
 
 @media (max-width:767px) {
-    body .ns-content .ns-porucha {
-        grid-template-columns: minmax(0, 1fr);
-        gap: 20px;
+    body .ns-content .ns-poruchy {
+        gap: 16px;
     }
-}
 
-@media (max-width:600px) {
     body .ns-content .ns-porucha {
         padding: 24px;
         border-radius: 22px;
+    }
+
+    body .ns-content .ns-porucha-znak {
+        margin-bottom: 14px;
+    }
+
+    body .ns-content a.ns-porucha-tlacidlo {
+        margin-top: 18px;
     }
 }
 

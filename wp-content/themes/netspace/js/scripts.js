@@ -1,4 +1,11 @@
 $(function () {
+    $('#ns_burger_menu').on('click', 'a[href*="#"]', function () {
+        if ($('#ns_burger_menu').hasClass('active')) {
+            $('.ns-burger-icon').trigger('click');
+        }
+    });
+});
+$(function () {
     var tlacidlo = document.getElementById('obce-tlacidlo');
     if (!tlacidlo) {
         return;
