@@ -2678,16 +2678,19 @@ body .uv-vyhody .uv-vyhoda-odkaz:hover {
 body .uv-vyhody .uv-vyhoda-viac {
     grid-column: 2;
     justify-self: start;
-    margin-top: 8px;
-    border-bottom: 1.5px solid var(--ns-zelena);
-    font-size: 15px;
+    margin-top: 12px;
+    padding: 8px 18px 6px;
+    border: 1.5px solid var(--ns-zelena);
+    border-radius: 100px;
+    font-size: 14px;
     font-weight: 700;
     line-height: 20px;
     color: #5A8A00;
 }
 
 body .uv-vyhody li:hover .uv-vyhoda-viac {
-    border-bottom-color: #5A8A00;
+    background: var(--ns-zelena);
+    color: #fff;
 }
 
 body .uv-vyhoda-ikona {
