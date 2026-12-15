@@ -1,0 +1,58 @@
+# NetSpace
+
+> NetSpace je poskytovateľ optického a bezdrôtového internetu a televízie NUO pre domácnosti a firmy v 43 obciach v okolí Detvy, Brezna, Poltára a Banskej Bystrice. Firmám, mestám a obciam stavia a spravuje siete, kamerové a zabezpečovacie systémy. Pôsobí od roku 2000, sídli v Detve.
+
+Prevádzkovateľ: NetSpace s.r.o., IČO 36049778, Obrancov mieru 3173/13, 962 12 Detva.
+
+## Pre domácnosti
+
+- Optický internet až 2000 Mb/s bez obmedzenia dát.
+- Bezdrôtový internet na miestach bez optiky.
+- Televízia NUO cez internet, aj v mobile a tablete (aplikácia NUO TV).
+
+Aktuálne ceny sú na úvodnej stránke https://www.netspace.sk/ a na stránke https://www.netspace.sk/caste-otazky/. Ponuku a objednávku pre konkrétnu adresu rieši portál nuo: https://www.nuo.sk/netspace
+
+## Pre firmy, mestá a obce
+
+- [Internet pre firmy](https://www.netspace.sk/internet-pre-firmy/): Internet pre firmy: optický, garantovaný aj bezdrôtový, internet pre eKasu a záloha cez LTE. Prednostný servis a nonstop linka. Pozrite si cenník.
+- [Pevná linka pre firmy](https://www.netspace.sk/pevna-linka-pre-firmy/): Pevná linka cez internet s bežným telefónnym číslom. Volania v sieti NetSpace zadarmo, sekundová tarifikácia a žiadny paušál. Pozrite si cenník.
+- [Správa firemných sietí a serverov](https://www.netspace.sk/spravca-siete/): Externá správa firemných sietí a serverov v okresoch Detva, Poltár a Brezno. Zálohovanie dát, Wi-Fi, ochrana pred vírusmi aj servisná zmluva.
+- [Výstavba sietí](https://www.netspace.sk/vystavba-a-sprava-firemnych-sieti/): Návrh, projekt, rozpočet a výstavba metalických aj optických sietí. Zafukovanie a zváranie vlákien, meranie a spustenie siete na kľúč.
+- [Firewall ako služba](https://www.netspace.sk/firewall-ako-sluzba/): Next-Generation Firewall pre firmy: dodanie, inštalácia aj nepretržitá správa. Ochrana pred ransomvérom a útokmi, analýza siete je zadarmo.
+- [Kamerové systémy pre firmy](https://www.netspace.sk/kamerove-systemy-pre-firmy/): Kamerový systém pre firmu od 2 do 128 kamier. Návrh, projekt, inštalácia, revízia aj údržba s licenciou technickej služby. Dohodnite si obhliadku.
+- [Kamerové systémy pre mestá a obce](https://www.netspace.sk/kamerove-systemy-pre-obce/): Kamerový systém pre mesto alebo obec: ostrý obraz 24 hodín denne, až 128 kamier a využitie optickej siete. Projekt, výstavba a údržba s licenciou.
+- [Zabezpečovacie systémy pre firmy](https://www.netspace.sk/zabezpecovacie-systemy-pre-firmy/): Zabezpečovacie systémy Jablotron pre firmy: projekt, inštalácia, revízie a servis. Upozornia na vlámanie, dym, únik vody aj plynu.
+- [Verejná Wi-Fi pre mestá a obce](https://www.netspace.sk/verejny-internet-pre-mesta-a-obce/): Verejná Wi-Fi sieť pre obyvateľov a návštevníkov mesta či obce. Výstavba, údržba aj servis. Siete sme odovzdali aj v obciach Tuhár a Látky.
+- [Domény a webhosting](https://www.netspace.sk/webhosting/): Registrácia a správa domén a webhosting so zálohovaním pre zákazníkov NetSpace. Cenník domén .sk, .cz a .eu, priestor pre web aj e-maily.
+- [Server housing](https://www.netspace.sk/server-housing/): Umiestnite vlastný server do klimatizovanej miestnosti so záložným napájaním a optickou linkou. Prístup 24 hodín denne, neobmedzený prenos dát.
+- [Prenájom vysokozdvižnej plošiny](https://www.netspace.sk/prenajom-vysokozdviznej-plosiny/): Vysokozdvižná plošina s pracovnou výškou vyše 12 m a nosnosťou 180 kg. V cene prenájmu je strojník aj pristavenie na miesto. Pozrite si cenník.
+- [Inteligentná domácnosť s Home Assistant](https://www.netspace.sk/inteligentna-domacnost-alebo-firma-s-home-assistant/): Home Assistant pre dom, byt aj halu: kúrenie, žalúzie, fotovoltika, brány, kamery a zabezpečenie v jednej aplikácii. Návrh, montáž a nastavenie.
+- [Privolávacie systémy pre seniorov](https://www.netspace.sk/zariadenia-pre-seniorov/): Privolávacie a bezpečnostné systémy pre seniorov, domovy sociálnych služieb a nemocnice. Pomoc jedným stlačením tlačidla. Navrhneme a nainštalujeme.
+- [Servis počítačov a notebookov](https://www.netspace.sk/servis-notebookov-a-pocitacov/): Servis počítačov a notebookov v Detve: diagnostika, výmena nefunkčných dielov, inštalácia systému a antivírusu. Pozrite si cenník servisu.
+- [Vzdialená pomoc s počítačom](https://www.netspace.sk/vzdialena-pomoc/): Pomôžeme vám s počítačom na diaľku cez TeamViewer, bez návštevy technika. Pre zmluvných zákazníkov, 3 € za každých začatých 15 minút.
+- [Vyjadrenie k existencii telekomunikačných sietí](https://www.netspace.sk/vyjadrenie-k-existencii-telekomunikacnych-zariadeni/): Vyjadrenie k existencii telekomunikačných sietí NetSpace pre stavebné konanie, výkopy a projekty. Ako požiadať, vzor žiadosti a cenník.
+
+## Kontakt
+
+- Zákaznícka linka: 045/290 15 15, recepcia@netspace.sk
+- Hlásenie porúch: 045/290 15 15 každý deň 8:00 – 20:00, SMS 0948 048 777 kedykoľvek, poruchy@netspace.sk
+- Centrála: Obrancov mieru 3173/13, Detva, pondelok až piatok 8:30 – 16:30
+- Zákaznícky portál: https://moje.nuo.sk/
+
+## Ďalšie stránky
+
+- [Úvod](https://www.netspace.sk/)
+- [Časté otázky](https://www.netspace.sk/caste-otazky/)
+- [Nahlásenie poruchy](https://www.netspace.sk/nahlasenie-poruchy/)
+- [Kontakt](https://www.netspace.sk/kontakt/)
+- [O spoločnosti](https://www.netspace.sk/spoznajte-netspace/)
+- [Duálne vzdelávanie](https://www.netspace.sk/dualne-vzdelavanie/)
+
+## Návody a články
+
+- [Ako bezpečne používať verejnú Wi-Fi](https://www.netspace.sk/navody-a-tipy/bezpecne-pouzivanie-verejnej-wifi-ako-na-to/)
+- [Kam umiestniť Wi-Fi router pre lepší signál](https://www.netspace.sk/navody-a-tipy/kam-umiestnit-wifi-router-pre-ziskanie-najlepsieho-signalu/)
+- [Pokazený počítač: čo skúsiť pred servisom](https://www.netspace.sk/navody-a-tipy/pokazeny-pocitac-co-urobit-pred-navstevou-servisu/)
+- [Ako chrániť domácnosť a firmu pred vlámaním](https://www.netspace.sk/technologie/ako-chranit-domacnost-alebo-firemne-priestory/)
+- [Ako funguje optický internet](https://www.netspace.sk/technologie/ako-funguje-internet-cez-opticku-siet/)
+- [7 výhod internetu a televízie NUO](https://www.netspace.sk/novinky/7-vyhod-nuo/)

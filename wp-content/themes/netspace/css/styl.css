@@ -4323,3 +4323,141 @@ body .ns-content ul.ns-fajky > li::before {
         grid-column: 1 / -1;
     }
 }
+
+body .ns-len-citacky {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+body .ns-content .ns-otazky {
+    display: grid;
+    gap: 12px;
+}
+
+body .ns-content .ns-otazka {
+    --ns-znak: var(--ns-ruzova);
+    border: 1px solid var(--ns-ramik);
+    border-radius: 20px;
+    background: #fff;
+}
+
+body .ns-content .ns-otazka:nth-child(3n+2) {
+    --ns-znak: var(--ns-modra);
+}
+
+body .ns-content .ns-otazka:nth-child(3n) {
+    --ns-znak: var(--ns-zelena);
+}
+
+body .ns-content .ns-otazka summary {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 16px 24px;
+    border-radius: 20px;
+    list-style: none;
+    cursor: pointer;
+}
+
+body .ns-content .ns-otazka summary::-webkit-details-marker {
+    display: none;
+}
+
+body .ns-content .ns-otazka summary:focus-visible {
+    outline: 2px solid var(--ns-ruzova);
+    outline-offset: 2px;
+}
+
+body .ns-content .ns-otazka summary::after {
+    content: "";
+    flex: none;
+    width: 20px;
+    height: 20px;
+    margin-left: auto;
+    background: var(--ns-base);
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") center / 20px 20px no-repeat;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") center / 20px 20px no-repeat;
+    transition: transform .2s ease;
+}
+
+body .ns-content .ns-otazka[open] summary::after {
+    transform: rotate(180deg);
+}
+
+body .ns-content .ns-otazka-znak {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--ns-znak);
+    color: #fff;
+}
+
+body .ns-content .ns-otazka-znak .uv-ikona {
+    width: 22px;
+    height: 22px;
+}
+
+body section.ns-content .col-lg-8 .ns-otazka h2 {
+    margin: 0;
+    padding: 0;
+    font-size: 18px;
+    line-height: 24px;
+    color: var(--ns-base);
+}
+
+body .ns-content .ns-otazka p {
+    max-width: 820px;
+    margin: 0;
+    padding: 0 24px 22px 80px;
+    font-size: 16px;
+    line-height: 26px;
+    color: #5E6670;
+}
+
+body .ns-content .ns-otazka p a {
+    color: var(--ns-ruzova);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+body .ns-content .ns-otazka p a[href^="tel:"],
+body .ns-content .ns-otazka p a[href^="sms:"],
+body .ns-content .ns-otazka p a[href^="mailto:"] {
+    white-space: nowrap;
+}
+
+body .ns-content .ns-otazka p a:hover {
+    color: var(--ns-ruzova-tmava);
+}
+
+@media (max-width:600px) {
+    body .ns-content .ns-otazka summary {
+        gap: 12px;
+        padding: 14px 16px;
+    }
+
+    body section.ns-content .col-lg-8 .ns-otazka h2 {
+        font-size: 17px;
+        line-height: 22px;
+    }
+
+    body .ns-content .ns-otazka p {
+        padding: 0 16px 18px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    body .ns-content .ns-otazka summary::after {
+        transition: none;
+    }
+}
