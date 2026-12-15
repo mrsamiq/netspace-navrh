@@ -1,4 +1,54 @@
 (function () {
+    var nuoApi = 'https://2026.nuo.sk/api/provider.php?id=1';
+    var miesta = document.querySelectorAll('[data-nuo]');
+    if (!miesta.length || !window.fetch) return;
+    function suma(hodnota) {
+        return typeof hodnota === 'number' && hodnota >= 1 && hodnota <= 200;
+    }
+    function cena(hodnota) {
+        return hodnota.toFixed(2).replace('.', ',') + '\u00a0€';
+    }
+    function hodnoty(zoznam, kluc) {
+        return zoznam.map(function (s) { return s[kluc]; });
+    }
+    function najmenej(zoznam, kluc) {
+        return Math.min.apply(null, hodnoty(zoznam, kluc));
+    }
+    function najviac(zoznam, kluc) {
+        return Math.max.apply(null, hodnoty(zoznam, kluc));
+    }
+    fetch(nuoApi, { credentials: 'omit' }).then(function (odpoved) {
+        return odpoved.ok ? odpoved.json() : null;
+    }).then(function (data) {
+        if (!data || data.version !== 1 || !data.provider || data.provider.id !== 1) return;
+        var internet = (data.internet || []).filter(function (s) {
+            return s.download > 0 && suma(s.price) && suma(s.price_package) && s.price_package <= s.price;
+        });
+        var optika = internet.filter(function (s) { return s.wireless === false; });
+        var bezdrot = internet.filter(function (s) { return s.wireless === true; });
+        var tv = (data.tv || []).filter(function (s) {
+            return s.channels > 0 && suma(s.price) && suma(s.price_package) && s.price_package <= s.price;
+        }).sort(function (a, b) { return a.price_package - b.price_package; });
+        if (!optika.length || !bezdrot.length || tv.length !== 2) return;
+        var nove = {
+            'internet-od': cena(najmenej(internet, 'price')),
+            'optika-od': cena(najmenej(optika, 'price')),
+            'bezdrot-od': cena(najmenej(bezdrot, 'price')),
+            'optika-max': najviac(optika, 'download') + '\u00a0Mb/s',
+            'bezdrot-max': najviac(bezdrot, 'download') + '\u00a0Mb/s',
+            'spolu-od': cena(najmenej(internet, 'price_package') + tv[0].price_package),
+            'tv-od': cena(tv[0].price_package),
+            'tv-max': String(tv[1].channels),
+            'tv-programy-1': String(tv[0].channels),
+            'tv-programy-2': String(tv[1].channels)
+        };
+        miesta.forEach(function (miesto) {
+            var text = nove[miesto.getAttribute('data-nuo')];
+            if (text && miesto.textContent !== text) miesto.textContent = text;
+        });
+    }).catch(function () {});
+})();
+(function () {
     var hlavicka = document.querySelector('header');
     if (!hlavicka) return;
     function posun() {
