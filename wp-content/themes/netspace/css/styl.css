@@ -4324,6 +4324,112 @@ body .ns-content ul.ns-fajky > li::before {
     }
 }
 
+body .ns-content .ns-kroky {
+    display: grid;
+    gap: 24px;
+    margin: 20px 0 24px;
+}
+
+body .ns-content .ns-krok {
+    display: grid;
+    grid-template-columns: 40px minmax(0, 1fr);
+    gap: 16px;
+}
+
+body .ns-content .ns-krok-cislo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--ns-ruzova);
+    font-size: 18px;
+    font-weight: 900;
+    line-height: 1;
+    color: #fff;
+}
+
+body .ns-content .col-lg-8 .ns-krok-telo .ns-krok-nadpis {
+    margin: 0 0 6px;
+    padding: 8px 0 0;
+    font-size: 17px;
+    font-weight: 900;
+    line-height: 24px;
+    color: var(--ns-base);
+}
+
+body .ns-content .ns-krok-telo > :last-child {
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+body .ns-content .ns-krok-telo p:empty {
+    display: none;
+}
+
+body .ns-content .ns-karty {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    margin: 20px 0 24px;
+}
+
+body .ns-content .ns-karta {
+    --ns-karta: var(--ns-ruzova);
+    padding: 30px;
+    border: 2px solid var(--ns-karta);
+    border-radius: 28px;
+    background: linear-gradient(135deg, #FFFFFF 0%, #FAFBFC 100%);
+    box-shadow: 0 1px 2px rgba(45, 66, 85, .03), 0 4px 12px -8px rgba(45, 66, 85, .08);
+}
+
+body .ns-content .ns-karta-modra {
+    --ns-karta: var(--ns-modra);
+}
+
+body .ns-content .ns-karta-znak {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    margin-bottom: 20px;
+    border-radius: 50%;
+    background: var(--ns-karta);
+    color: #fff;
+}
+
+body .ns-content .ns-karta-znak .uv-ikona {
+    width: 24px;
+    height: 24px;
+}
+
+body .ns-content .col-lg-8 .ns-karta h3 {
+    margin: 0 0 8px;
+    padding: 0;
+    font-size: 20px;
+    line-height: 26px;
+    color: var(--ns-base);
+}
+
+body .ns-content .ns-karta p {
+    margin: 0;
+    padding: 0;
+}
+
+@media (max-width:767px) {
+    body .ns-content .ns-karty {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+    }
+
+    body .ns-content .ns-karta {
+        padding: 22px;
+        border-radius: 22px;
+    }
+}
+
 body .ns-content blockquote cite {
     position: relative;
 }
