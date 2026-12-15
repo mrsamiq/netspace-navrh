@@ -2008,19 +2008,50 @@ body footer .social-links li a:hover {
 }
 
 body footer .footer-widget .partners {
+    --ns-logo: 1;
     display: flex;
-    flex-wrap: wrap;
     align-items: center;
-    gap: 12px 20px;
+    justify-content: space-between;
+    max-width: 342px;
     float: none;
 }
 
 body footer .footer-widget .partners a {
+    flex: none;
     margin: 0;
 }
 
 body footer .footer-widget .partners a img {
+    display: block;
+    width: calc(128px * var(--ns-logo));
     max-width: none;
+    height: auto;
+}
+
+body footer .footer-widget .partners a:nth-child(2) img {
+    width: calc(64px * var(--ns-logo));
+}
+
+body footer .footer-widget .partners a:nth-child(3) img {
+    width: calc(62px * var(--ns-logo));
+}
+
+@media (min-width:1025px) and (max-width:1279px) {
+    body footer .footer-widget .partners {
+        --ns-logo: .8;
+    }
+}
+
+@media (max-width:480px) {
+    body footer .footer-widget .partners {
+        max-width: none;
+    }
+}
+
+@media (max-width:359px) {
+    body footer .footer-widget .partners {
+        --ns-logo: .88;
+    }
 }
 
 body footer .row > .col-lg-12:has(.copyright) {
