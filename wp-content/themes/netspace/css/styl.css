@@ -2674,9 +2674,14 @@ body .uv-vyhody li {
     column-gap: 20px;
     align-content: start;
     margin: 0;
-    padding: 18px 0;
+    padding: 22px 0;
+    border-bottom: 1px solid #E2E5EC;
     font-size: 15px;
     line-height: 22px;
+}
+
+body .uv-vyhody li:nth-last-child(-n+2) {
+    border-bottom: 0;
 }
 
 body .uv-vyhody strong {
@@ -2926,7 +2931,9 @@ body .uv-kontakt-spojenie {
     display: flex;
     flex-direction: column;
     gap: 10px;
-    margin-top: 20px;
+    margin-top: 16px;
+    padding-top: 16px;
+    border-top: 1px solid var(--ns-ramik);
 }
 
 body .uv-kontakt-spojenie a {
@@ -3027,7 +3034,11 @@ body .uv-sekcia-odkaz:hover {
 
     body .uv-vyhody li {
         column-gap: 16px;
-        padding: 14px 0;
+        padding: 18px 0;
+    }
+
+    body .uv-vyhody li:nth-last-child(2) {
+        border-bottom: 1px solid #E2E5EC;
     }
 }
 
@@ -3934,7 +3945,9 @@ body .ns-content .ns-prevadzky-info ul li::before {
 }
 
 body .ns-content .ns-prevadzky-info ul li:nth-child(4) {
-    margin-top: 20px;
+    margin-top: 16px;
+    padding-top: 12px;
+    border-top: 1px solid var(--ns-ramik);
 }
 
 body .ns-content .ns-prevadzky-info ul li a,
