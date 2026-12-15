@@ -2823,6 +2823,17 @@ body .uv-kontakt-linka p {
     color: #5E6670;
 }
 
+body .uv-kontakt-linka p a {
+    font-weight: 700;
+    color: var(--uv-karta);
+    white-space: nowrap;
+}
+
+body .uv-kontakt-linka p a:hover {
+    color: var(--uv-karta);
+    text-decoration: underline;
+}
+
 body .uv-kontakt-linka .uv-tlacidlo {
     align-self: stretch;
     margin-top: auto;
