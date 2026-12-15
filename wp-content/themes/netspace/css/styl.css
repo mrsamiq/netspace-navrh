@@ -2019,6 +2019,10 @@ body footer .footer-widget .partners a {
     margin: 0;
 }
 
+body footer .footer-widget .partners a img {
+    max-width: none;
+}
+
 body footer .row > .col-lg-12:has(.copyright) {
     display: flex;
     flex-wrap: wrap;
