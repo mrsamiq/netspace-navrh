@@ -1,3 +1,12 @@
+(function () {
+    var hlavicka = document.querySelector('header');
+    if (!hlavicka) return;
+    function posun() {
+        hlavicka.classList.toggle('je-posunuta', window.scrollY > 10);
+    }
+    posun();
+    window.addEventListener('scroll', posun, { passive: true });
+})();
 $(function () {
     $('#ns_burger_menu').on('click', 'a[href*="#"]', function () {
         if ($('#ns_burger_menu').hasClass('active')) {
