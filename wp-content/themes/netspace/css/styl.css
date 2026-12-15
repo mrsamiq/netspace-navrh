@@ -4353,29 +4353,16 @@ body .ns-blog-zoznam .blog-list .blog-list-desc h5 {
 }
 
 body .ns-content ul.ns-fajky {
-    display: grid;
-    grid-auto-flow: dense;
-    gap: 12px 40px;
     margin: 16px 0 28px;
 }
 
 body .ns-content ul.ns-fajky > li {
-    margin: 0;
+    margin: 0 0 10px;
     color: var(--ns-base);
 }
 
-@media (min-width:768px) {
-    body .ns-content ul.ns-fajky {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    body .ns-content ul.ns-fajky > li.ns-fajka-dlha {
-        grid-column: 1 / -1;
-    }
-}
-
-body .ns-content .wp-block-column ul.ns-fajky {
-    grid-template-columns: minmax(0, 1fr);
+body .ns-content ul.ns-fajky > li:last-child {
+    margin-bottom: 0;
 }
 
 body .ns-content .ns-kroky {
