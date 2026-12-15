@@ -2208,7 +2208,7 @@ body .ns-sercar .ns-serv .ns-serv-nuo {
     body .main-menu li.ns-mega:hover > ul.sub-menu {
         display: grid;
         grid-auto-flow: column;
-        grid-template-rows: repeat(5, auto);
+        grid-template-rows: repeat(6, auto);
         column-gap: 4px;
         left: -22px;
         right: auto;
@@ -3868,93 +3868,71 @@ body .ns-content .ns-poruchy {
 }
 
 body .ns-content .ns-porucha {
+    --ns-karta: var(--ns-ruzova);
     display: flex;
     flex-direction: column;
     align-items: flex-start;
     container-type: inline-size;
-    padding: 36px;
-    border-radius: 28px;
-}
-
-body .ns-content .ns-porucha-ruzova {
-    background: var(--ns-ruzova);
+    padding: 44px 44px 40px;
+    border: 2px solid var(--ns-karta);
+    border-radius: 32px;
+    background: linear-gradient(135deg, #FFFFFF 0%, #FAFBFC 100%);
+    box-shadow: 0 1px 2px rgba(45, 66, 85, .03), 0 4px 12px -8px rgba(45, 66, 85, .08);
 }
 
 body .ns-content .ns-porucha-tmava {
-    background: var(--ns-base);
+    --ns-karta: var(--ns-base);
 }
 
 body .ns-content .ns-porucha-modra {
-    background: #213C92;
+    --ns-karta: #00A9E0;
 }
 
 body .ns-content .ns-porucha-biela {
-    border: 1px solid #EDEDF3;
-    background: #fff;
-    box-shadow: var(--ns-tien);
+    --ns-karta: #7AB800;
 }
 
 body .ns-content .ns-porucha-znak {
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 52px;
-    height: 52px;
-    margin-bottom: 20px;
+    width: 64px;
+    height: 64px;
+    margin-bottom: 24px;
     border-radius: 50%;
-    background: #fff;
-    color: var(--ns-ruzova);
-}
-
-body .ns-content .ns-porucha-tmava .ns-porucha-znak {
-    color: var(--ns-base);
-}
-
-body .ns-content .ns-porucha-modra .ns-porucha-znak {
-    color: #213C92;
-}
-
-body .ns-content .ns-porucha-biela .ns-porucha-znak {
-    background: var(--ns-ruzova);
+    background: var(--ns-karta);
     color: #fff;
 }
 
 body .ns-content .ns-porucha-znak .uv-ikona {
-    width: 24px;
-    height: 24px;
+    width: 28px;
+    height: 28px;
 }
 
 body section.ns-content .col-lg-8 .ns-poruchy .ns-porucha h2 {
     margin: 0 0 8px;
     padding: 0;
-    font-size: 22px;
-    line-height: 28px;
+    font-size: 26px;
+    line-height: 32px;
+    color: var(--ns-base);
 }
 
 body .ns-content .ns-porucha p {
     margin: 0;
     font-size: 16px;
-    line-height: 24px;
-}
-
-body .ns-content .ns-porucha h2,
-body .ns-content .ns-porucha p {
-    color: #fff;
-}
-
-body section.ns-content .col-lg-8 .ns-poruchy .ns-porucha-biela h2 {
-    color: var(--ns-base);
+    line-height: 25px;
+    color: #5E6670;
 }
 
 body .ns-content a.ns-porucha-cislo {
     display: block;
     margin: auto 0 6px;
-    padding: 4px 0;
+    padding: 18px 0 4px;
     font-size: 34px;
     font-weight: 900;
     line-height: 1.1;
     white-space: nowrap;
-    color: #fff;
+    color: var(--ns-karta);
     text-decoration: none;
 }
 
@@ -3974,19 +3952,31 @@ body .ns-content .ns-porucha-sms {
 }
 
 body .ns-content a.ns-porucha-cislo:hover {
-    color: #fff;
+    color: var(--ns-karta);
     text-decoration: underline;
+    text-decoration-thickness: 3px;
+    text-underline-offset: 6px;
 }
 
 body .ns-content a.ns-porucha-tlacidlo {
-    margin-top: 24px;
-    background: #fff;
-    color: #213C92;
+    margin-top: auto;
+    padding-top: 16px;
+    background: var(--ns-ruzova);
+    color: #fff;
+}
+
+body .ns-content .ns-porucha p + a.ns-porucha-tlacidlo {
+    margin-top: 28px;
 }
 
 body .ns-content a.ns-porucha-tlacidlo:hover {
-    background: #E9EDF8;
-    color: #213C92;
+    background: var(--ns-ruzova-tmava);
+    color: #fff;
+}
+
+body .ns-content a.ns-porucha-tlacidlo .uv-ikona {
+    width: 20px;
+    height: 20px;
 }
 
 body .ns-content a.ns-porucha-mail {
@@ -3995,8 +3985,13 @@ body .ns-content a.ns-porucha-mail {
     font-size: 19px;
     font-weight: 900;
     line-height: 1.3;
-    color: var(--ns-ruzova);
+    color: var(--ns-base);
     text-decoration: none;
+}
+
+body .ns-content h2 + a.ns-porucha-mail {
+    margin-top: auto;
+    padding-top: 18px;
 }
 
 @supports (font-size: 1cqi) {
@@ -4006,7 +4001,9 @@ body .ns-content a.ns-porucha-mail {
 }
 
 body .ns-content a.ns-porucha-mail:hover {
-    color: var(--ns-ruzova-tmava);
+    color: var(--ns-base);
+    text-decoration: underline;
+    text-underline-offset: 5px;
 }
 
 body section.ns-content .ns-bez-boku {
@@ -4026,16 +4023,19 @@ body section.ns-content .ns-bez-boku {
     }
 
     body .ns-content .ns-porucha {
-        padding: 24px;
-        border-radius: 22px;
+        padding: 32px 24px 28px;
+        border-radius: 24px;
     }
 
     body .ns-content .ns-porucha-znak {
-        margin-bottom: 14px;
+        width: 56px;
+        height: 56px;
+        margin-bottom: 20px;
     }
 
-    body .ns-content a.ns-porucha-tlacidlo {
-        margin-top: 18px;
+    body section.ns-content .col-lg-8 .ns-poruchy .ns-porucha h2 {
+        font-size: 23px;
+        line-height: 29px;
     }
 }
 
