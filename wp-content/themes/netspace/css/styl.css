@@ -2675,23 +2675,19 @@ body .uv-vyhody .uv-vyhoda-odkaz:hover {
     color: #5A8A00;
 }
 
-body .uv-vyhody li.uv-vyhoda-klik {
-    padding-right: 44px;
-}
-
-body .uv-vyhody .uv-vyhoda-sipka {
-    position: absolute;
-    top: 50%;
-    right: 4px;
-    width: 24px;
-    height: 24px;
-    margin-top: -12px;
-    color: var(--ns-zelena);
-    pointer-events: none;
-}
-
-body .uv-vyhody li:hover .uv-vyhoda-sipka {
+body .uv-vyhody .uv-vyhoda-viac {
+    grid-column: 2;
+    justify-self: start;
+    margin-top: 8px;
+    border-bottom: 1.5px solid var(--ns-zelena);
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 20px;
     color: #5A8A00;
+}
+
+body .uv-vyhody li:hover .uv-vyhoda-viac {
+    border-bottom-color: #5A8A00;
 }
 
 body .uv-vyhoda-ikona {
