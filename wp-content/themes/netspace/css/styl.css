@@ -4324,6 +4324,18 @@ body .ns-content ul.ns-fajky > li::before {
     }
 }
 
+body .ns-content blockquote cite {
+    position: relative;
+}
+
+body .ns-content blockquote cite::after {
+    top: 100%;
+    right: 34px;
+    margin-top: -16px;
+    line-height: 90px;
+    pointer-events: none;
+}
+
 body .ns-len-citacky {
     position: absolute;
     width: 1px;
