@@ -12,6 +12,7 @@
     --ns-modra: #00A9E0;
     --ns-zelena: #7AB800;
     --ns-tmavomodra: #213C92;
+    --ns-hlavicka: 74px;
     --ns-base: #2D4255;
     --ns-siva: #F6F6FB;
     --ns-ramik: #E8E8E8;
@@ -20,12 +21,12 @@
 }
 
 html {
-    scroll-padding-top: 100px;
+    scroll-padding-top: calc(var(--ns-hlavicka) + 12px);
 }
 
 @media (max-width:1279px) {
-    html {
-        scroll-padding-top: 84px;
+    :root {
+        --ns-hlavicka: 63px;
     }
 }
 
@@ -181,10 +182,10 @@ body .ns-cta:hover .nuo-w {
         position: relative;
         top: auto;
         display: grid;
-        grid-template-columns: 140px minmax(0, 1fr) max-content;
+        grid-template-columns: 160px minmax(0, 1fr) max-content;
         align-items: center;
         gap: 24px;
-        height: 88px;
+        height: var(--ns-hlavicka);
         max-width: 1290px;
         margin: 0 auto;
         padding: 0 24px;
@@ -196,7 +197,7 @@ body .ns-cta:hover .nuo-w {
         align-items: center;
         flex: none;
         float: none;
-        width: 140px;
+        width: 160px;
         max-width: none;
         margin: 0;
     }
@@ -288,7 +289,7 @@ body .ns-cta:hover .nuo-w {
     }
 
     body .main-menu li.menu-item-has-children ul.sub-menu {
-        top: calc(100% + 22px);
+        top: calc(100% + 15px);
         left: -18px;
         z-index: 1000;
         min-width: 200px;
@@ -303,10 +304,10 @@ body .ns-cta:hover .nuo-w {
     body .main-menu li.menu-item-has-children ul.sub-menu::before {
         content: "";
         position: absolute;
-        top: -24px;
+        top: -17px;
         left: 0;
         right: 0;
-        height: 24px;
+        height: 17px;
     }
 
     body .main-menu li.menu-item-has-children ul.sub-menu li {
@@ -384,7 +385,6 @@ body .ns-cta:hover .nuo-w {
         top: 0;
         left: 0;
         right: 0;
-        height: 72px;
         padding: 0 16px;
         display: flex;
         align-items: center;
@@ -398,17 +398,30 @@ body .ns-cta:hover .nuo-w {
     body #ns_burger.ns-burger {
         display: block !important;
         position: fixed;
-        top: 14px;
+        top: 9px;
         right: 16px;
     }
+}
 
+@media (min-width:601px) and (max-width:1279px) {
     body header.page {
-        min-height: 72px !important;
+        min-height: var(--ns-hlavicka) !important;
+    }
+}
+
+@media (max-width:600px) {
+    body .ns-logo {
+        max-width: 160px;
     }
 }
 
 @media (max-width:1279px) {
+    body .ns-logo {
+        margin: 0;
+    }
+
     body .ns-menu-bar {
+        height: var(--ns-hlavicka);
         border-bottom: 1px solid transparent;
         background: rgba(255, 255, 255, .8);
         -webkit-backdrop-filter: blur(20px);
@@ -442,7 +455,7 @@ body .ns-cta:hover .nuo-w {
     }
 
     body #ns_burger.ns-burger {
-        top: 14px;
+        top: 9px;
         right: 16px;
         width: 44px;
         height: 44px;
@@ -519,10 +532,10 @@ body .ns-cta:hover .nuo-w {
     }
 
     body #ns_burger_menu {
-        top: 72px;
+        top: var(--ns-hlavicka);
         display: block !important;
-        height: calc(100vh - 72px);
-        height: calc(100lvh - 72px);
+        height: calc(100vh - var(--ns-hlavicka));
+        height: calc(100lvh - var(--ns-hlavicka));
         min-height: 0;
         overflow-y: auto;
         overscroll-behavior: contain;
@@ -742,7 +755,7 @@ body .ns-sercar::after {
 @media (max-width:1279px) {
     body .ns-sercar::before,
     body .ns-sercar::after {
-        top: 72px;
+        top: var(--ns-hlavicka);
     }
 }
 
@@ -1907,7 +1920,7 @@ body section.ns-content:last-of-type {
 
 @media (max-width:1279px) {
     body section.ns-content:first-of-type:not(.pred-hlavickou) {
-        padding-top: 72px;
+        padding-top: var(--ns-hlavicka);
     }
 }
 
@@ -2191,13 +2204,23 @@ html body footer #cmplz-manage-consent .cmplz-manage-consent {
 
 @media (max-width:1279px) {
     body .ns-sercar {
-        padding-top: 88px;
+        padding-top: calc(var(--ns-hlavicka) + 16px);
     }
 }
 
 @media (min-width:900px) and (max-width:1023px) {
     body .ns-sercar .ns-serv picture {
         width: 54%;
+    }
+}
+
+@media (min-width:900px) {
+    body .ns-sercar .ns-serv:nth-child(5) picture {
+        width: 52%;
+    }
+
+    body .ns-sercar .ns-serv:nth-child(6) picture {
+        width: 49%;
     }
 }
 
@@ -2246,11 +2269,29 @@ html body footer #cmplz-manage-consent .cmplz-manage-consent {
     }
 }
 
+@media (max-width:429px) {
+    body .ns-sercar .ns-serv:nth-child(-n+2) picture {
+        width: calc(54% - (430px - 100vw) * .5);
+    }
+}
+
+@media (min-width:641px) and (max-width:860px) {
+    body .ns-sercar .ns-serv:nth-child(-n+2) picture {
+        width: calc(45% - (768px - 100vw) * .3);
+    }
+}
+
+@media (min-width:1024px) and (max-width:1179px) {
+    body .ns-sercar .ns-serv:first-child picture {
+        width: 55%;
+    }
+}
+
 @media (max-width:640px) {
     body .ns-sercar {
         grid-template-columns: minmax(0, 1fr);
         gap: 12px;
-        padding: 88px 16px 56px;
+        padding: calc(var(--ns-hlavicka) + 16px) 16px 56px;
     }
 
     body section.ns-top-block,
@@ -3077,14 +3118,8 @@ body #ns_cta_phone_bottom {
 
 @media (min-width:1025px) {
     body .sticky-element {
-        top: 96px;
+        top: calc(var(--ns-hlavicka) + 24px);
         z-index: 1;
-    }
-}
-
-@media (min-width:1280px) {
-    body .sticky-element {
-        top: 112px;
     }
 }
 
@@ -3396,16 +3431,10 @@ body section.ns-top-block + section.ns-content {
 @media (min-width:1025px) {
     body .sidebar-item .sticky-element {
         z-index: 2;
-        top: 72px;
+        top: var(--ns-hlavicka);
         margin-top: -24px;
         padding-top: 24px;
         background: #fff;
-    }
-}
-
-@media (min-width:1280px) {
-    body .sidebar-item .sticky-element {
-        top: 88px;
     }
 }
 
