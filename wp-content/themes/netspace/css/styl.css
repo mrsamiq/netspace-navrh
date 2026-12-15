@@ -4036,6 +4036,10 @@ body section.ns-content .ns-bez-boku {
         line-height: 29px;
     }
 
+    body .ns-content .ns-porucha-modra {
+        order: -1;
+    }
+
     body .ns-content a.ns-porucha-tlacidlo {
         align-self: stretch;
     }
