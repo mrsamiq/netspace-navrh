@@ -3549,8 +3549,8 @@ body .ns-content ul.wp-block-list > li,
 body .ns-content ul.dot > li,
 body .ns-content #cmplz-document ul > li {
     position: relative;
-    margin: 0 0 10px;
-    padding: 0 0 0 32px;
+    margin: 0 0 12px;
+    padding: 0 0 0 26px;
 }
 
 body .ns-content ul.wp-block-list > li::marker,
@@ -3564,12 +3564,24 @@ body .ns-content ul.dot > li::before,
 body .ns-content #cmplz-document ul > li::before {
     content: "";
     position: absolute !important;
-    top: 3px;
+    top: 8px;
     left: 0;
-    width: 20px;
-    height: 20px;
+    width: 10px;
+    height: 10px;
     border-radius: 50%;
-    background: #FBE6F6 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23C3009E' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center / 12px 12px no-repeat;
+    background: var(--ns-ruzova);
+}
+
+body .ns-content ul.wp-block-list > li:nth-child(3n+2)::before,
+body .ns-content ul.dot > li:nth-child(3n+2)::before,
+body .ns-content #cmplz-document ul > li:nth-child(3n+2)::before {
+    background: var(--ns-modra);
+}
+
+body .ns-content ul.wp-block-list > li:nth-child(3n)::before,
+body .ns-content ul.dot > li:nth-child(3n)::before,
+body .ns-content #cmplz-document ul > li:nth-child(3n)::before {
+    background: var(--ns-zelena);
 }
 
 body .ns-content .flex-content h4,
@@ -4343,25 +4355,13 @@ body .ns-blog-zoznam .blog-list .blog-list-desc h5 {
 body .ns-content ul.ns-fajky {
     display: grid;
     grid-auto-flow: dense;
-    gap: 12px;
+    gap: 12px 40px;
     margin: 16px 0 28px;
 }
 
 body .ns-content ul.ns-fajky > li {
     margin: 0;
-    padding: 16px 20px 16px 54px;
-    border-radius: 16px;
-    background: var(--ns-siva);
-    line-height: 24px;
     color: var(--ns-base);
-}
-
-body .ns-content ul.ns-fajky > li::before {
-    top: 16px;
-    left: 18px;
-    width: 24px;
-    height: 24px;
-    background-size: 14px 14px;
 }
 
 @media (min-width:768px) {
@@ -4376,31 +4376,6 @@ body .ns-content ul.ns-fajky > li::before {
 
 body .ns-content .wp-block-column ul.ns-fajky {
     grid-template-columns: minmax(0, 1fr);
-    gap: 8px;
-}
-
-body .ns-content .wp-block-column ul.ns-fajky > li {
-    padding-top: 12px;
-    padding-bottom: 12px;
-}
-
-body .ns-content .wp-block-column ul.ns-fajky > li::before {
-    top: 12px;
-}
-
-@media (max-width:767px) {
-    body .ns-content ul.ns-fajky {
-        gap: 8px;
-    }
-
-    body .ns-content ul.ns-fajky > li {
-        padding: 12px 16px 12px 50px;
-    }
-
-    body .ns-content ul.ns-fajky > li::before {
-        top: 12px;
-        left: 14px;
-    }
 }
 
 body .ns-content .ns-kroky {
