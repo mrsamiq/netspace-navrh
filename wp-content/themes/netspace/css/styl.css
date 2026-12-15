@@ -2035,18 +2035,8 @@ body footer p.copyright {
     color: rgba(203, 219, 234, .75);
 }
 
-body footer p.copyright:first-child {
-    margin-right: auto;
-}
-
 body footer p.copyright a {
     color: inherit;
-}
-
-@media (min-width:769px) {
-    body footer p.copyright + p.copyright {
-        order: 1;
-    }
 }
 
 html body footer #cmplz-manage-consent {
