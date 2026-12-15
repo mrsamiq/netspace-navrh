@@ -3724,6 +3724,10 @@ body #pokrytie .obce:not(.obce-vsetky) li:nth-child(n+23) {
     display: none;
 }
 
+body #pokrytie .obce-dalsie .uv-tlacidlo {
+    background: transparent;
+}
+
 body #pokrytie .obce-dalsie {
     margin: 24px 0 0;
     text-align: center;
