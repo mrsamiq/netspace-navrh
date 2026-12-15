@@ -3706,6 +3706,12 @@ body #pokrytie .mapa-centrala-mobil {
 }
 
 @media (max-width:991px) {
+    body #pokrytie .mapa {
+        width: calc(100% + 44px);
+        max-width: none;
+        margin: -12px -22px 0;
+    }
+
     body #pokrytie .mapa-stitky {
         display: none;
     }
