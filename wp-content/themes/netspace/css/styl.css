@@ -3955,11 +3955,10 @@ body .ns-content a.ns-porucha-cislo:hover {
 }
 
 body .ns-content a.ns-porucha-tlacidlo {
-    align-self: stretch;
     margin-top: auto;
     padding-top: 16px;
     font-weight: 400;
-    background: var(--ns-ruzova);
+    background: var(--ns-modra);
     color: #fff;
 }
 
@@ -3968,7 +3967,7 @@ body .ns-content .ns-porucha-modra p {
 }
 
 body .ns-content a.ns-porucha-tlacidlo:hover {
-    background: var(--ns-ruzova-tmava);
+    background: #0090C0;
     color: #fff;
 }
 
@@ -4035,6 +4034,10 @@ body section.ns-content .ns-bez-boku {
     body section.ns-content .col-lg-8 .ns-poruchy .ns-porucha h2 {
         font-size: 23px;
         line-height: 29px;
+    }
+
+    body .ns-content a.ns-porucha-tlacidlo {
+        align-self: stretch;
     }
 }
 
