@@ -424,7 +424,7 @@ body .ns-cta:hover .nuo-w {
 
     body.burger-body .ns-menu-bar,
     body.burger-body header.je-posunuta .ns-menu-bar {
-        border-bottom-color: #D5D9E1;
+        border-bottom-color: transparent;
         background: #fff;
         box-shadow: none;
     }
