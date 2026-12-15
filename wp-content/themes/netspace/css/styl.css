@@ -4460,27 +4460,27 @@ body .ns-len-citacky {
     white-space: nowrap;
 }
 
-body .ns-content .ns-otazky {
+body :is(.ns-content, .uv-sekcia) .ns-otazky {
     display: grid;
     gap: 12px;
 }
 
-body .ns-content .ns-otazka {
+body :is(.ns-content, .uv-sekcia) .ns-otazka {
     --ns-znak: var(--ns-ruzova);
     border: 1px solid var(--ns-ramik);
     border-radius: 20px;
     background: #fff;
 }
 
-body .ns-content .ns-otazka:nth-child(3n+2) {
+body :is(.ns-content, .uv-sekcia) .ns-otazka:nth-child(3n+2) {
     --ns-znak: var(--ns-modra);
 }
 
-body .ns-content .ns-otazka:nth-child(3n) {
+body :is(.ns-content, .uv-sekcia) .ns-otazka:nth-child(3n) {
     --ns-znak: var(--ns-zelena);
 }
 
-body .ns-content .ns-otazka summary {
+body :is(.ns-content, .uv-sekcia) .ns-otazka summary {
     display: flex;
     align-items: center;
     gap: 16px;
@@ -4490,16 +4490,16 @@ body .ns-content .ns-otazka summary {
     cursor: pointer;
 }
 
-body .ns-content .ns-otazka summary::-webkit-details-marker {
+body :is(.ns-content, .uv-sekcia) .ns-otazka summary::-webkit-details-marker {
     display: none;
 }
 
-body .ns-content .ns-otazka summary:focus-visible {
+body :is(.ns-content, .uv-sekcia) .ns-otazka summary:focus-visible {
     outline: 2px solid var(--ns-ruzova);
     outline-offset: 2px;
 }
 
-body .ns-content .ns-otazka summary::after {
+body :is(.ns-content, .uv-sekcia) .ns-otazka summary::after {
     content: "";
     flex: none;
     width: 20px;
@@ -4511,11 +4511,11 @@ body .ns-content .ns-otazka summary::after {
     transition: transform .2s ease;
 }
 
-body .ns-content .ns-otazka[open] summary::after {
+body :is(.ns-content, .uv-sekcia) .ns-otazka[open] summary::after {
     transform: rotate(180deg);
 }
 
-body .ns-content .ns-otazka-znak {
+body :is(.ns-content, .uv-sekcia) .ns-otazka-znak {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -4527,12 +4527,13 @@ body .ns-content .ns-otazka-znak {
     color: #fff;
 }
 
-body .ns-content .ns-otazka-znak .uv-ikona {
+body :is(.ns-content, .uv-sekcia) .ns-otazka-znak .uv-ikona {
     width: 22px;
     height: 22px;
 }
 
-body section.ns-content .col-lg-8 .ns-otazka h2 {
+body section.ns-content .col-lg-8 .ns-otazka h2,
+body .uv-sekcia .ns-otazka h3 {
     margin: 0;
     padding: 0;
     font-size: 18px;
@@ -4540,7 +4541,7 @@ body section.ns-content .col-lg-8 .ns-otazka h2 {
     color: var(--ns-base);
 }
 
-body .ns-content .ns-otazka p {
+body :is(.ns-content, .uv-sekcia) .ns-otazka p {
     max-width: 820px;
     margin: 0;
     padding: 0 24px 22px 80px;
@@ -4549,40 +4550,41 @@ body .ns-content .ns-otazka p {
     color: #5E6670;
 }
 
-body .ns-content .ns-otazka p a {
+body :is(.ns-content, .uv-sekcia) .ns-otazka p a {
     color: var(--ns-ruzova);
     text-decoration: underline;
     text-underline-offset: 3px;
 }
 
-body .ns-content .ns-otazka p a[href^="tel:"],
-body .ns-content .ns-otazka p a[href^="sms:"],
-body .ns-content .ns-otazka p a[href^="mailto:"] {
+body :is(.ns-content, .uv-sekcia) .ns-otazka p a[href^="tel:"],
+body :is(.ns-content, .uv-sekcia) .ns-otazka p a[href^="sms:"],
+body :is(.ns-content, .uv-sekcia) .ns-otazka p a[href^="mailto:"] {
     white-space: nowrap;
 }
 
-body .ns-content .ns-otazka p a:hover {
+body :is(.ns-content, .uv-sekcia) .ns-otazka p a:hover {
     color: var(--ns-ruzova-tmava);
 }
 
 @media (max-width:600px) {
-    body .ns-content .ns-otazka summary {
+    body :is(.ns-content, .uv-sekcia) .ns-otazka summary {
         gap: 12px;
         padding: 14px 16px;
     }
 
-    body section.ns-content .col-lg-8 .ns-otazka h2 {
+    body section.ns-content .col-lg-8 .ns-otazka h2,
+    body .uv-sekcia .ns-otazka h3 {
         font-size: 17px;
         line-height: 22px;
     }
 
-    body .ns-content .ns-otazka p {
+    body :is(.ns-content, .uv-sekcia) .ns-otazka p {
         padding: 0 16px 18px;
     }
 }
 
 @media (prefers-reduced-motion: reduce) {
-    body .ns-content .ns-otazka summary::after {
+    body :is(.ns-content, .uv-sekcia) .ns-otazka summary::after {
         transition: none;
     }
 }
