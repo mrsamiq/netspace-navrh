@@ -105,14 +105,13 @@ body h6 {
         padding: 0;
         color: var(--ns-base);
         opacity: 1;
+        font-size: 14px;
         font-weight: 400;
+        line-height: 21px;
         white-space: nowrap;
     }
 
-    body .ns-top-bar .tb-menu li:first-child a {
-        font-weight: 700;
-    }
-
+    body .ns-top-bar .tb-menu li:first-child a,
     body .ns-top-bar .tb-menu li:last-child:not(:first-child) a {
         font-weight: 400;
         opacity: 1;
@@ -512,7 +511,7 @@ body .ns-cta:hover .nuo-w {
         height: 2px;
         border-radius: 2px;
         background: currentColor;
-        transition: transform .38s cubic-bezier(.34, 1.32, .5, 1);
+        transition: transform .2s ease;
     }
 
     body #ns_burger .menu-ciary span:first-child {
@@ -539,21 +538,20 @@ body .ns-cta:hover .nuo-w {
         min-height: 0;
         overflow-y: auto;
         overscroll-behavior: contain;
-        padding: 8px 16px 120px;
+        padding: 14px 20px 120px;
         border: 0;
         box-shadow: none;
         filter: none;
         visibility: hidden;
-        clip-path: inset(0 0 100% 0);
-        transition: clip-path .35s ease, visibility 0s linear .35s;
+        opacity: 0;
+        transition: opacity .2s ease, visibility .2s ease;
         animation: none;
     }
 
     body #ns_burger_menu.active {
         visibility: visible;
-        clip-path: inset(0);
+        opacity: 1;
         filter: none;
-        transition: clip-path .35s ease;
         animation: none;
     }
 
@@ -587,13 +585,8 @@ body .ns-cta:hover .nuo-w {
     body #ns_burger_menu .ontop-menu > li {
         float: none;
         width: auto;
-        border-bottom: 1px solid var(--ns-ramik);
-        transition: opacity .3s ease, transform .35s ease;
-    }
-
-    body #ns_burger_menu:not(.active) .ontop-menu > li {
-        opacity: 0;
-        transform: translateY(-12px);
+        margin-bottom: 4px;
+        border-bottom: 1px solid #F1F5F9;
     }
 
     body #ns_burger_menu .ontop-menu > li > a,
@@ -603,10 +596,10 @@ body .ns-cta:hover .nuo-w {
         justify-content: space-between;
         float: none;
         width: auto;
-        padding: 14px 0;
+        padding: 11px 4px;
         font-size: 17px;
         font-weight: 700;
-        line-height: 24px;
+        line-height: 25px;
         letter-spacing: 0;
         text-transform: none;
         color: var(--ns-base);
@@ -635,7 +628,7 @@ body .ns-cta:hover .nuo-w {
     body #ns_burger_menu .ontop-menu li.menu-item-has-children ul.sub-menu {
         float: none;
         width: auto;
-        padding: 0 0 8px 16px;
+        padding: 0 0 8px 18px;
         border-radius: 0;
     }
 
@@ -666,18 +659,21 @@ body .ns-cta:hover .nuo-w {
     }
 
     body #ns_burger_menu .ontop-menu > li.mob-nuo {
+        margin-bottom: 0;
         border-bottom: 0;
     }
 
     body #ns_burger_menu .ontop-menu > li.mob-nuo > a {
         justify-content: center;
-        margin-top: 16px;
-        padding: 12px 20px;
+        height: 48px;
+        margin-top: 24px;
+        padding: 3px 20px 0;
         border: 1.5px solid var(--ns-ruzova);
         border-radius: 100px;
         background: #fff !important;
-        font-size: 15px;
-        line-height: 22px;
+        font-size: 16px;
+        font-weight: 900;
+        line-height: 24px;
         color: var(--ns-ruzova) !important;
         transition: color .2s ease, border-color .2s ease;
     }
@@ -688,29 +684,32 @@ body .ns-cta:hover .nuo-w {
     }
 
     body #ns_burger_menu .ontop-menu > li.mob-nuo > a i {
-        margin-right: 8px;
+        margin: -3px 8px 0 0;
         color: var(--ns-ruzova);
-        font-size: 15px;
+        font-size: 18px;
         line-height: 1;
     }
 
     body #ns_burger_menu .ontop-menu > li.mob-kontakt {
+        margin-bottom: 0;
         border-bottom: 0;
     }
 
     body #ns_burger_menu .ontop-menu > li.mob-kontakt > a {
         justify-content: center;
+        height: 48px;
         margin-top: 10px;
-        padding: 12px 20px;
-        border: 1.5px solid var(--ns-base);
+        padding: 3px 20px 0;
+        border: 1.5px solid #333366;
         border-radius: 100px;
-        font-size: 15px;
-        line-height: 22px;
+        font-size: 16px;
+        font-weight: 900;
+        line-height: 24px;
     }
 
     body #ns_burger_menu .ontop-menu > li.mob-kontakt > a i {
-        margin-right: 8px;
-        font-size: 15px;
+        margin: -3px 8px 0 0;
+        font-size: 18px;
         line-height: 1;
     }
 }
@@ -2407,7 +2406,7 @@ body .ns-cta-menu a {
 }
 
 body .ontop-menu li.menu-item-has-children.active ul.sub-menu {
-    animation: ns-podmenu .25s ease;
+    animation: ns-podmenu .2s ease;
 }
 
 @keyframes ns-podmenu {
@@ -2558,8 +2557,8 @@ body .uv-od-cena {
 
 body .uv-od-cena-uz,
 body .uv-od-cena-za {
-    font-size: 17px;
-    font-weight: 700;
+    font-size: 20px;
+    font-weight: 400;
     line-height: 24px;
 }
 
@@ -2567,7 +2566,7 @@ body .uv-od-cena-suma {
     font-size: 52px;
     font-weight: 900;
     line-height: 1;
-    letter-spacing: -.02em;
+    letter-spacing: -.01em;
     color: var(--ns-zelena);
 }
 
@@ -2601,7 +2600,7 @@ body .uv-dvojica-kontakt .uv-od-cena {
 }
 
 body .uv-dvojica-kontakt .uv-od-cena-uz {
-    min-width: 78px;
+    min-width: 92px;
 }
 
 body .uv-dvojica-kontakt .uv-od-cena-suma {
@@ -2865,7 +2864,7 @@ body .uv-kontakt-linka p {
 }
 
 body .uv-kontakt-linka p a {
-    font-weight: 700;
+    font-weight: 900;
     color: var(--uv-karta);
     white-space: nowrap;
 }
@@ -2941,7 +2940,7 @@ body .uv-kontakt-spojenie a {
     margin: -3px 0;
     padding: 3px 0;
     font-size: 19px;
-    font-weight: 700;
+    font-weight: 900;
     line-height: 26px;
     color: var(--ns-base);
     text-decoration: none;
@@ -3914,7 +3913,7 @@ body .ns-content .ns-prevadzky-info ul li a.tel {
     margin: 0;
     padding: 3px 0;
     font-size: 19px;
-    font-weight: 700;
+    font-weight: 900;
     line-height: 26px;
     color: var(--ns-base);
     text-decoration: none;
