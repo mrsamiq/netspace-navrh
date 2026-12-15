@@ -3572,60 +3572,6 @@ body .ns-content #cmplz-document ul > li::before {
     background: #FBE6F6 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23C3009E' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center / 12px 12px no-repeat;
 }
 
-body .ns-ikonbox .ns-ikon i.fa-check {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 36px;
-    height: 36px;
-    margin: 0 0 10px;
-    border-radius: 50%;
-    background: #FBE6F6;
-    font-size: 18px;
-    color: var(--ns-ruzova);
-}
-
-body .ns-ikonbox .ns-ikon i.fa-check::before {
-    vertical-align: 0;
-    -webkit-mask-size: 18px 18px;
-    mask-size: 18px 18px;
-}
-
-body .ns-ikonbox .ns-ikon h5 {
-    font-size: 16px;
-    font-weight: 900;
-    line-height: 24px;
-    color: var(--ns-base);
-}
-
-@media (max-width:991px) {
-    body .ns-ikonbox .ns-ikon {
-        display: flex;
-        align-items: flex-start;
-        gap: 12px;
-        margin-bottom: 14px;
-    }
-
-    body .ns-ikonbox .ns-ikon i.fa-check {
-        flex: none;
-        float: none;
-        width: 24px;
-        height: 24px;
-        margin: 0;
-        font-size: 14px;
-    }
-
-    body .ns-ikonbox .ns-ikon i.fa-check::before {
-        -webkit-mask-size: 14px 14px;
-        mask-size: 14px 14px;
-    }
-
-    body .ns-ikonbox .ns-ikon h5 {
-        margin: 0;
-        padding: 0;
-    }
-}
-
 body .ns-content .flex-content h4,
 body .ns-content .step h4 {
     font-size: 17px;
@@ -4397,18 +4343,25 @@ body .ns-blog-zoznam .blog-list .blog-list-desc h5 {
 body .ns-content ul.ns-fajky {
     display: grid;
     grid-auto-flow: dense;
-    gap: 16px 48px;
-    margin-top: 4px;
+    gap: 12px;
+    margin: 16px 0 28px;
 }
 
 body .ns-content ul.ns-fajky > li {
     margin: 0;
-    padding-top: 0;
-    padding-bottom: 0;
+    padding: 16px 20px 16px 54px;
+    border-radius: 16px;
+    background: var(--ns-siva);
+    line-height: 24px;
+    color: var(--ns-base);
 }
 
 body .ns-content ul.ns-fajky > li::before {
-    top: 3px;
+    top: 16px;
+    left: 18px;
+    width: 24px;
+    height: 24px;
+    background-size: 14px 14px;
 }
 
 @media (min-width:768px) {
@@ -4418,6 +4371,35 @@ body .ns-content ul.ns-fajky > li::before {
 
     body .ns-content ul.ns-fajky > li.ns-fajka-dlha {
         grid-column: 1 / -1;
+    }
+}
+
+body .ns-content .wp-block-column ul.ns-fajky {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+}
+
+body .ns-content .wp-block-column ul.ns-fajky > li {
+    padding-top: 12px;
+    padding-bottom: 12px;
+}
+
+body .ns-content .wp-block-column ul.ns-fajky > li::before {
+    top: 12px;
+}
+
+@media (max-width:767px) {
+    body .ns-content ul.ns-fajky {
+        gap: 8px;
+    }
+
+    body .ns-content ul.ns-fajky > li {
+        padding: 12px 16px 12px 50px;
+    }
+
+    body .ns-content ul.ns-fajky > li::before {
+        top: 12px;
+        left: 14px;
     }
 }
 
