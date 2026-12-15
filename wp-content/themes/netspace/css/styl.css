@@ -2010,6 +2010,7 @@ body footer .social-links li a:hover {
 body footer .footer-widget .partners {
     --ns-logo: 1;
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
     max-width: 342px;
@@ -2051,6 +2052,11 @@ body footer .footer-widget .partners a:nth-child(3) img {
 @media (max-width:359px) {
     body footer .footer-widget .partners {
         --ns-logo: .88;
+    }
+
+    body footer .footer-widget .footer-menu li,
+    body footer .footer-widget .footer-menu a {
+        font-size: 14px;
     }
 }
 
