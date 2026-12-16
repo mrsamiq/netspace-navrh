@@ -2299,7 +2299,7 @@ html body footer #cmplz-manage-consent .cmplz-manage-consent {
     }
 
     body header.page ~ section.ns-top-block {
-        padding: 32px 0 40px;
+        padding: 48px 0 56px;
     }
 
     body .ns-cta-section .ns-cta-content {
@@ -3425,6 +3425,32 @@ body section.ns-top-block + section.ns-content {
     body section.ns-top-block + section.ns-content {
         padding-top: 40px;
     }
+
+    body header.page ~ section.ns-top-block {
+        padding: 59px 0 40px;
+    }
+
+    body .rank-math-breadcrumb {
+        margin-top: 0;
+    }
+}
+
+@media (min-width:601px) and (max-width:767px) {
+    body header.page ~ section.ns-top-block,
+    body section.ns-content .blog-heading.text-center {
+        padding-top: 41px;
+    }
+}
+
+body .ntb-content > h1:last-child,
+body .ns-blog-zoznam .blog-heading h1:last-child {
+    margin-bottom: -.26em;
+}
+
+@media (max-width:600px), (min-width:992px) {
+    body .ntb-content > p:last-child {
+        margin-bottom: -9px;
+    }
 }
 
 @media (min-width:1025px) {
@@ -4381,7 +4407,7 @@ body .ns-blog-zoznam .blog-heading {
     z-index: 0;
     margin-bottom: 56px;
     padding-top: 48px;
-    padding-bottom: 48px;
+    padding-bottom: 56px;
     text-align: left !important;
 }
 
@@ -4521,7 +4547,7 @@ body .ns-blog-zoznam .blog-list .blog-list-desc h5 {
 @media (max-width:600px) {
     body .ns-blog-zoznam .blog-heading {
         margin-bottom: 40px;
-        padding: 32px 5px 40px;
+        padding: 59px 5px 40px;
     }
 
     body .ns-blog-zoznam .button-group {
