@@ -36,16 +36,6 @@
         return mapa.querySelector('.mapa-oblast[data-oblast="' + kluc + '"]');
     };
 
-    var pohlad = function (kluc) {
-        if (!kluc) {
-            return { x: SIRKA / 2, y: VYSKA / 2, w: SIRKA, pomer: SIRKA / (tablet.matches ? 580 : VYSKA) };
-        }
-        var b = cisla(oblastPodla(kluc), 'data-box');
-        var pomer = mobil.matches ? 0.85 : tablet.matches ? 1.3 : SIRKA / VYSKA;
-        var okraj = mobil.matches ? 1.2 : 1.26;
-        return { x: (b[0] + b[2]) / 2, y: (b[1] + b[3]) / 2, w: Math.max(b[2] - b[0], (b[3] - b[1]) * pomer) * okraj, pomer: pomer };
-    };
-
     var nastav = function (p) {
         var h = p.w / p.pomer;
         mapa.setAttribute('viewBox', [p.x - p.w / 2, p.y - h / 2, p.w, h].map(function (c) { return c.toFixed(3); }).join(' '));
@@ -64,28 +54,54 @@
         return a.x < b.x + b.w && b.x < a.x + a.w && a.y < b.y + b.h && b.y < a.y + a.h;
     };
 
+    var POSUNY = [];
+    for (var px = -60; px <= 60; px += 3) {
+        for (var py = -36; py <= 36; py += 3) {
+            POSUNY.push([px, py, px * px + 1.6 * py * py]);
+        }
+    }
+    POSUNY.sort(function (a, b) { return a[2] - b[2]; });
+
     var najdiMiesto = function (n, obsadene, sirka, vyska) {
-        var najlepsie = null;
-        n.moznosti.forEach(function (m) {
-            if (najlepsie && m[2] >= najlepsie.cena) { return; }
-            var r = { x: m[0] - n.w / 2, y: m[1] - n.h / 2, w: n.w, h: n.h };
-            if (r.x < OKRAJ * sirka || r.y < OKRAJ * vyska || r.x + r.w > (1 - OKRAJ) * sirka || r.y + r.h > (1 - OKRAJ) * vyska) { return; }
-            if (obsadene.some(function (o) { return pretina(r, o); })) { return; }
-            najlepsie = { x: m[0], y: m[1], cena: m[2], r: r };
-        });
-        return najlepsie;
+        for (var i = 0; i < POSUNY.length; i++) {
+            var r = { x: n.x + POSUNY[i][0] - n.w / 2, y: n.y + POSUNY[i][1] - n.h / 2, w: n.w, h: n.h, cena: POSUNY[i][2] };
+            if (r.x >= OKRAJ * sirka && r.y >= OKRAJ * vyska && r.x + r.w <= (1 - OKRAJ) * sirka && r.y + r.h <= (1 - OKRAJ) * vyska
+                && !obsadene.some(function (o) { return o && pretina(r, o); })) { return r; }
+        }
+        return null;
     };
 
-    var moznosti = function (body, w, h) {
-        var vysledok = [];
-        body.forEach(function (b, i) {
-            [0, -0.5, 0.5, -1, 1, -1.5, 1.5].forEach(function (dy) {
-                [0, -0.2, 0.2, -0.45, 0.45].forEach(function (dx) {
-                    vysledok.push([b[0] + dx * w, b[1] + dy * h, i * 5 + Math.abs(dy) * h * 1.3 + Math.abs(dx) * w * 0.5]);
-                });
-            });
+    var velkostPisma = function () {
+        return okno.clientWidth < 360 ? 10 : mobil.matches ? 11 : tablet.matches ? 13 : okno.clientWidth < 1100 ? 14 : 15;
+    };
+
+    var popisyOblasti = function (kluc) {
+        var velkost = velkostPisma();
+        return Array.prototype.map.call(oblastPodla(kluc).querySelectorAll('.mapa-obec'), function (obec) {
+            var nazov = obec.getAttribute('data-obec'), stred = cisla(obec, 'data-stred');
+            return { nazov: nazov, stred: stred, w: sirkaTextu(nazov, 900, velkost) + velkost, h: velkost * 1.45 };
         });
-        return vysledok;
+    };
+
+    var pohlad = function (kluc) {
+        if (!kluc) {
+            return { x: SIRKA / 2, y: VYSKA / 2, w: SIRKA, pomer: SIRKA / (tablet.matches ? 580 : VYSKA) };
+        }
+        var b = cisla(oblastPodla(kluc), 'data-box');
+        var pomer = mobil.matches ? 0.85 : tablet.matches ? 1.3 : SIRKA / VYSKA;
+        var sirka = okno.clientWidth, popisy = popisyOblasti(kluc);
+        var w = Math.max(b[2] - b[0], (b[3] - b[1]) * pomer) * 1.14;
+        for (var i = 0; i < 4; i++) {
+            var s = sirka / w, okraj = OKRAJ * w * 1.3;
+            var x0 = b[0] - w * 0.06, x1 = b[2] + w * 0.06, y0 = b[1] - w / pomer * 0.07, y1 = b[3] + w / pomer * 0.07;
+            popisy.forEach(function (n) {
+                x0 = Math.min(x0, n.stred[0] - n.w / 2 / s - okraj);
+                x1 = Math.max(x1, n.stred[0] + n.w / 2 / s + okraj);
+                y1 = Math.max(y1, n.stred[1] + n.h / 2 / s + okraj);
+            });
+            w = Math.max(x1 - x0, (y1 - y0) * pomer);
+        }
+        return { x: (x0 + x1) / 2, y: (y0 + y1) / 2, w: w, pomer: pomer };
     };
 
     var nakresli = function (meno, atributy) {
@@ -95,25 +111,21 @@
         return e;
     };
 
-    var rozmiestni = function (nazvyObci, obsadene, sirka, vyska) {
-        var poradie = nazvyObci.slice().sort(function (a, b) { return a.plocha - b.plocha; });
+    var rozmiestni = function (popisy, prekazky, sirka, vyska) {
         var najlepsie = null;
-        for (var pokus = 0; pokus < 40; pokus++) {
-            var zatial = obsadene.slice(), miesta = [], chybaju = [], cena = 0;
-            poradie.forEach(function (n) {
-                var m = najdiMiesto(n, zatial, sirka, vyska);
-                if (m) {
-                    zatial.push(m.r);
-                    miesta.push([n, m]);
-                    cena += m.cena;
-                } else {
-                    chybaju.push(n);
-                    cena += 1000;
-                }
-            });
+        for (var pokus = 0; pokus < 24; pokus++) {
+            var miesta = popisy.map(function () { return null; });
+            var poradie = popisy.map(function (n, i) { return [i, pokus ? Math.sin((i + 1) * (pokus + 1) * 12.9898) : -n.w]; })
+                .sort(function (a, b) { return a[1] - b[1]; });
+            for (var kolo = 0; kolo < 3; kolo++) {
+                poradie.forEach(function (p) {
+                    miesta[p[0]] = null;
+                    miesta[p[0]] = najdiMiesto(popisy[p[0]], miesta.concat(prekazky), sirka, vyska);
+                });
+            }
+            var cena = miesta.reduce(function (spolu, m) { return spolu + (m ? m.cena : 100000); }, 0);
             if (!najlepsie || cena < najlepsie.cena) { najlepsie = { cena: cena, miesta: miesta }; }
-            if (!chybaju.length) { break; }
-            poradie = chybaju.concat(poradie.filter(function (n) { return chybaju.indexOf(n) < 0; }));
+            if (!cena) { break; }
         }
         return najlepsie.miesta;
     };
@@ -123,25 +135,21 @@
         if (!vybrana) { return; }
         var v = aktualny, sirka = okno.clientWidth, vyska = okno.clientHeight, s = sirka / v.w;
         var x0 = v.x - v.w / 2, y0 = v.y - v.w / v.pomer / 2;
-        var velkost = mobil.matches ? 12 : tablet.matches ? 14 : 16;
-        var naObraz = function (x, y) { return [(x - x0) * s, (y - y0) * s]; };
-        var popisy = [], obsadene = [];
-        kazdy(oblastPodla(vybrana).querySelectorAll('.mapa-obec'), function (obec) {
-            var nazov = obec.getAttribute('data-obec');
-            var w = sirkaTextu(nazov, 900, velkost) + velkost * 1.1, h = velkost * 1.55;
-            var c = cisla(obec, 'data-body'), body = [], box = obec.getBBox();
-            for (var i = 0; i < c.length; i += 2) { body.push(naObraz(c[i], c[i + 1])); }
-            popisy.push({ nazov: nazov, w: w, h: h, plocha: box.width * box.height, moznosti: moznosti(body, w, h) });
+        var velkost = velkostPisma(), prekazky = [];
+        var popisy = popisyOblasti(vybrana);
+        popisy.forEach(function (n) {
+            n.x = (n.stred[0] - x0) * s;
+            n.y = (n.stred[1] - y0) * s;
         });
         if (vybrana === 'detva') {
-            var c = naObraz(CENTRALA[0], CENTRALA[1]);
-            obsadene.push({ x: c[0] - 8, y: c[1] - 8, w: 16, h: 16 });
-            nakresli('circle', { cx: CENTRALA[0], cy: CENTRALA[1], r: (mobil.matches ? 4 : 6) / s });
+            var bod = mobil.matches ? 4 : 6;
+            prekazky.push({ x: (CENTRALA[0] - x0) * s - bod - 2, y: (CENTRALA[1] - y0) * s - bod - 2, w: bod * 2 + 4, h: bod * 2 + 4 });
+            nakresli('circle', { cx: CENTRALA[0], cy: CENTRALA[1], r: bod / s });
         }
-        rozmiestni(popisy, obsadene, sirka, vyska).forEach(function (d) {
-            var r = d[1].r;
+        rozmiestni(popisy, prekazky, sirka, vyska).forEach(function (r, i) {
+            if (!r) { return; }
             nakresli('rect', { x: (r.x / s + x0).toFixed(3), y: (r.y / s + y0).toFixed(3), width: (r.w / s).toFixed(3), height: (r.h / s).toFixed(3), rx: (r.h / 2 / s).toFixed(3) });
-            nakresli('text', { x: (d[1].x / s + x0).toFixed(3), y: ((d[1].y + velkost * 0.35) / s + y0).toFixed(3), 'font-size': (velkost / s).toFixed(3) }).textContent = d[0].nazov;
+            nakresli('text', { x: ((r.x + r.w / 2) / s + x0).toFixed(3), y: ((r.y + r.h / 2 + velkost * 0.35) / s + y0).toFixed(3), 'font-size': (velkost / s).toFixed(3) }).textContent = popisy[i].nazov;
         });
     };
 
