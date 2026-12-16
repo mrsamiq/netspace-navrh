@@ -3597,18 +3597,6 @@ body .ns-content #cmplz-document ul > li::before {
     background: var(--ns-ruzova);
 }
 
-body .ns-content ul.wp-block-list > li:nth-child(3n+2)::before,
-body .ns-content ul.dot > li:nth-child(3n+2)::before,
-body .ns-content #cmplz-document ul > li:nth-child(3n+2)::before {
-    background: var(--ns-modra);
-}
-
-body .ns-content ul.wp-block-list > li:nth-child(3n)::before,
-body .ns-content ul.dot > li:nth-child(3n)::before,
-body .ns-content #cmplz-document ul > li:nth-child(3n)::before {
-    background: var(--ns-zelena);
-}
-
 body .ns-content .flex-content h4,
 body .ns-content .step h4 {
     font-size: 17px;
