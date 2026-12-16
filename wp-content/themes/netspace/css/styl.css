@@ -2440,6 +2440,11 @@ body .ontop-menu li.menu-item-has-children.active ul.sub-menu {
         transform: none;
     }
 
+    body #pokrytie .mapa-okno::after,
+    body #pokrytie .mapa-okres,
+    body #pokrytie .mapa-kraje,
+    body #pokrytie .mapa-mena,
+    body #pokrytie .mapa-stitky,
     body #ns_burger .menu-ciary span,
     body #ns_burger_menu,
     body #ns_burger_menu.active,
@@ -3681,8 +3686,64 @@ body #pokrytie .legenda-kancelaria {
     box-shadow: 0 0 0 1px var(--ns-base);
 }
 
-body #pokrytie .pokrytie-mapa {
+body #pokrytie .pokrytie-prepinac {
     position: relative;
+    z-index: 1;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 24px 0 16px;
+}
+
+body #pokrytie .pokrytie-prepinac button {
+    padding: 11px 18px 9px;
+    border: 1.5px solid var(--ns-ramik);
+    border-radius: 100px;
+    background: #fff;
+    font-family: 'Flexo', system-ui, sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 20px;
+    color: var(--ns-base);
+    cursor: pointer;
+    transition: color .2s ease, background-color .2s ease, border-color .2s ease;
+}
+
+body #pokrytie .pokrytie-prepinac button:hover {
+    border-color: var(--ns-ruzova);
+}
+
+body #pokrytie .pokrytie-prepinac button:focus:not(:focus-visible) {
+    outline: 0;
+}
+
+body #pokrytie .pokrytie-prepinac button[aria-pressed="true"] {
+    border-color: var(--ns-ruzova);
+    background: var(--ns-ruzova);
+    color: #fff;
+}
+
+body #pokrytie .mapa-okno {
+    position: relative;
+    aspect-ratio: 1101 / 631;
+    overflow: hidden;
+    contain: layout paint;
+}
+
+body #pokrytie .mapa-okno::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(to right, #F6F6FB, rgba(246, 246, 251, 0) 7%, rgba(246, 246, 251, 0) 93%, #F6F6FB),
+        linear-gradient(to bottom, #F6F6FB, rgba(246, 246, 251, 0) 8%, rgba(246, 246, 251, 0) 92%, #F6F6FB);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity .4s ease;
+}
+
+body #pokrytie .mapa-okno.je-priblizena::after {
+    opacity: 1;
 }
 
 body #pokrytie .obce {
@@ -3713,7 +3774,25 @@ body #pokrytie .obce a:hover {
     color: var(--ns-ruzova-tmava);
 }
 
+body #pokrytie .obce a.je-zvyraznena {
+    border-color: var(--ns-ruzova);
+    background: var(--ns-ruzova);
+    color: #fff;
+}
+
 body #pokrytie .obce:not(.obce-vsetky) li:nth-child(n+23) {
+    display: none;
+}
+
+body #pokrytie .obce.obce-vyber:nth-child(n) li:nth-child(n) {
+    display: none;
+}
+
+body #pokrytie .obce.obce-vyber:nth-child(n) li.je-v-oblasti:nth-child(n) {
+    display: block;
+}
+
+body #pokrytie .obce-vyber + .obce-dalsie {
     display: none;
 }
 
@@ -3729,12 +3808,58 @@ body #pokrytie .obce-dalsie {
 body #pokrytie .mapa {
     display: block;
     width: 100%;
-    height: auto;
+    height: 100%;
 }
 
 body #pokrytie .mapa rect,
 body #pokrytie .mapa circle {
     fill: var(--ns-base);
+}
+
+body #pokrytie .mapa-oblast,
+body #pokrytie .mapa-stitok {
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+}
+
+body #pokrytie .mapa a {
+    outline: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+body #pokrytie .mapa-stitky,
+body #pokrytie .mapa-centrala-mobil {
+    transition: opacity .25s ease;
+}
+
+body #pokrytie .je-priblizena .mapa-stitky,
+body #pokrytie .je-priblizena .mapa-centrala-mobil {
+    opacity: 0;
+    pointer-events: none;
+}
+
+body #pokrytie .mapa-mena {
+    display: none;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity .25s ease;
+}
+
+body #pokrytie .mapa-mena.je-vybrana {
+    display: inline;
+}
+
+body #pokrytie .je-hotova .mapa-mena.je-vybrana {
+    opacity: 1;
+}
+
+body #pokrytie .mapa-mena-mobil {
+    display: none;
+}
+
+body #pokrytie .mapa .mapa-meno-sused {
+    font-weight: 400;
+    fill: var(--ns-tlmena);
 }
 
 body #pokrytie .mapa circle {
@@ -3783,6 +3908,61 @@ body #pokrytie .mapa-okres {
     stroke-width: 1.2;
     stroke-linejoin: round;
     vector-effect: non-scaling-stroke;
+    transition: fill .35s ease;
+}
+
+body #pokrytie .mapa-oblast.je-nad .mapa-okres {
+    fill: var(--ns-ruzova-tmava);
+}
+
+body #pokrytie .je-priblizena .mapa-okres {
+    fill: #EFF1F7;
+    stroke: none;
+}
+
+body #pokrytie .mapa-nase {
+    display: none;
+}
+
+body #pokrytie .je-priblizena .mapa-nase {
+    display: inline;
+}
+
+body #pokrytie .mapa-nase-podklad,
+body #pokrytie .mapa-obec path {
+    fill: var(--ns-ruzova);
+    fill-rule: evenodd;
+}
+
+body #pokrytie .mapa-obec path {
+    transition: fill .15s ease;
+}
+
+body #pokrytie .mapa-obec.je-zvyraznena path {
+    fill: var(--ns-ruzova-tmava);
+}
+
+body #pokrytie .mapa-nase-hranice {
+    fill: none;
+    stroke: #fff;
+    stroke-width: 1.5;
+    stroke-linejoin: round;
+    stroke-linecap: round;
+    vector-effect: non-scaling-stroke;
+    pointer-events: none;
+}
+
+body #pokrytie .mapa-kraje,
+body #pokrytie .mapa-hranica {
+    pointer-events: none;
+}
+
+body #pokrytie .mapa-kraje {
+    transition: opacity .35s ease;
+}
+
+body #pokrytie .je-priblizena .mapa-kraje {
+    opacity: 0;
 }
 
 body #pokrytie .mapa-centrala-mobil {
@@ -3796,14 +3976,21 @@ body #pokrytie .mapa-centrala-mobil {
 }
 
 @media (max-width:991px) {
-    body #pokrytie .mapa {
-        width: calc(100% + 44px);
-        max-width: none;
-        margin: -12px -22px 0;
+    body #pokrytie .mapa-okno {
+        margin: 0 -16px;
+        aspect-ratio: 1101 / 580;
     }
 
     body #pokrytie .mapa-stitky {
         display: none;
+    }
+
+    body #pokrytie .mapa-mena-pc {
+        display: none;
+    }
+
+    body #pokrytie .mapa-mena-mobil {
+        display: inline;
     }
 
     body #pokrytie .obce:not(.obce-vsetky) li:nth-child(n+13) {
@@ -3827,6 +4014,15 @@ body #pokrytie .mapa-centrala-mobil {
 
     body #pokrytie .obce a {
         padding: 8px 14px;
+        font-size: 14px;
+    }
+
+    body #pokrytie .pokrytie-prepinac {
+        margin: 20px 0 12px;
+    }
+
+    body #pokrytie .pokrytie-prepinac button {
+        padding: 10px 14px 8px;
         font-size: 14px;
     }
 }
