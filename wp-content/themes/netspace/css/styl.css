@@ -3949,25 +3949,6 @@ body #pokrytie .je-priblizena.je-hotova .mapa-nazvy {
     transition: opacity .25s ease;
 }
 
-body #pokrytie .mapa .mapa-nazov-sused {
-    font-weight: 700;
-    fill: #7D0065;
-}
-
-body #pokrytie .mapa .mapa-nazov-mesto {
-    font-weight: 400;
-    fill: #6B7886;
-}
-
-body #pokrytie .mapa .mapa-mesto-bod {
-    fill: #A9B4BF;
-    stroke: none;
-}
-
-body #pokrytie .mapa-mesta {
-    display: none;
-}
-
 body #pokrytie .mapa-centrala-mobil {
     display: none;
 }
