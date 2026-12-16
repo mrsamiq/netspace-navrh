@@ -18,6 +18,7 @@
     var VYSKA = 631;
     var TRVANIE = 750;
     var OKRAJ = 0.035;
+    var MEDZERA = 4;
     var CENTRALA = [497.3, 374.2];
     var vybrana = '';
     var aktualny = null;
@@ -51,35 +52,54 @@
     };
 
     var pretina = function (a, b) {
-        return a.x < b.x + b.w && b.x < a.x + a.w && a.y < b.y + b.h && b.y < a.y + a.h;
+        return a.x < b.x + b.w + MEDZERA && b.x < a.x + a.w + MEDZERA && a.y < b.y + b.h + MEDZERA && b.y < a.y + a.h + MEDZERA;
     };
 
     var POSUNY = [];
-    for (var px = -60; px <= 60; px += 3) {
-        for (var py = -36; py <= 36; py += 3) {
+    for (var px = -70; px <= 70; px += 2) {
+        for (var py = -44; py <= 44; py += 2) {
             POSUNY.push([px, py, px * px + 1.6 * py * py]);
         }
     }
     POSUNY.sort(function (a, b) { return a[2] - b[2]; });
 
     var najdiMiesto = function (n, obsadene, sirka, vyska) {
-        for (var i = 0; i < POSUNY.length; i++) {
-            var r = { x: n.x + POSUNY[i][0] - n.w / 2, y: n.y + POSUNY[i][1] - n.h / 2, w: n.w, h: n.h, cena: POSUNY[i][2] };
-            if (r.x >= OKRAJ * sirka && r.y >= OKRAJ * vyska && r.x + r.w <= (1 - OKRAJ) * sirka && r.y + r.h <= (1 - OKRAJ) * vyska
-                && !obsadene.some(function (o) { return o && pretina(r, o); })) { return r; }
-        }
-        return null;
+        var najlepsie = null;
+        n.tvary.forEach(function (v) {
+            for (var i = 0; i < POSUNY.length; i++) {
+                var cena = POSUNY[i][2] + v.navyse;
+                if (najlepsie && cena >= najlepsie.cena) { return; }
+                var r = { x: n.x + POSUNY[i][0] - v.w / 2, y: n.y + POSUNY[i][1] - v.h / 2, w: v.w, h: v.h, riadky: v.riadky, cena: cena };
+                if (r.x >= OKRAJ * sirka && r.y >= OKRAJ * vyska && r.x + r.w <= (1 - OKRAJ) * sirka && r.y + r.h <= (1 - OKRAJ) * vyska
+                    && !obsadene.some(function (o) { return o && pretina(r, o); })) {
+                    najlepsie = r;
+                    return;
+                }
+            }
+        });
+        return najlepsie;
     };
 
     var velkostPisma = function () {
         return okno.clientWidth < 360 ? 10 : mobil.matches ? 11 : tablet.matches ? 13 : okno.clientWidth < 1100 ? 14 : 15;
     };
 
+    var tvaryNazvu = function (nazov, velkost) {
+        var sirka = function (text) { return sirkaTextu(text, 900, velkost) + velkost; };
+        var tvary = [{ riadky: [nazov], w: sirka(nazov), h: velkost * 1.45, navyse: 0 }];
+        var slova = nazov.split(' ');
+        for (var i = 1; i < slova.length && mobil.matches; i++) {
+            var riadky = [slova.slice(0, i).join(' '), slova.slice(i).join(' ')];
+            tvary.push({ riadky: riadky, w: Math.max(sirka(riadky[0]), sirka(riadky[1])), h: velkost * 2.5, navyse: 40 });
+        }
+        return tvary;
+    };
+
     var popisyOblasti = function (kluc) {
         var velkost = velkostPisma();
         return Array.prototype.map.call(oblastPodla(kluc).querySelectorAll('.mapa-obec'), function (obec) {
-            var nazov = obec.getAttribute('data-obec'), stred = cisla(obec, 'data-stred');
-            return { nazov: nazov, stred: stred, w: sirkaTextu(nazov, 900, velkost) + velkost, h: velkost * 1.45 };
+            var tvary = tvaryNazvu(obec.getAttribute('data-obec'), velkost);
+            return { stred: cisla(obec, 'data-stred'), tvary: tvary, w: Math.min.apply(null, tvary.map(function (v) { return v.w; })), h: tvary[tvary.length - 1].h };
         });
     };
 
@@ -146,10 +166,13 @@
             prekazky.push({ x: (CENTRALA[0] - x0) * s - bod - 2, y: (CENTRALA[1] - y0) * s - bod - 2, w: bod * 2 + 4, h: bod * 2 + 4 });
             nakresli('circle', { cx: CENTRALA[0], cy: CENTRALA[1], r: bod / s });
         }
-        rozmiestni(popisy, prekazky, sirka, vyska).forEach(function (r, i) {
+        rozmiestni(popisy, prekazky, sirka, vyska).forEach(function (r) {
             if (!r) { return; }
-            nakresli('rect', { x: (r.x / s + x0).toFixed(3), y: (r.y / s + y0).toFixed(3), width: (r.w / s).toFixed(3), height: (r.h / s).toFixed(3), rx: (r.h / 2 / s).toFixed(3) });
-            nakresli('text', { x: ((r.x + r.w / 2) / s + x0).toFixed(3), y: ((r.y + r.h / 2 + velkost * 0.35) / s + y0).toFixed(3), 'font-size': (velkost / s).toFixed(3) }).textContent = popisy[i].nazov;
+            nakresli('rect', { x: (r.x / s + x0).toFixed(3), y: (r.y / s + y0).toFixed(3), width: (r.w / s).toFixed(3), height: (r.h / s).toFixed(3), rx: (velkost * 0.72 / s).toFixed(3) });
+            r.riadky.forEach(function (riadok, i) {
+                var y = r.y + r.h / 2 + (i - (r.riadky.length - 1) / 2) * velkost * 1.08 + velkost * 0.35;
+                nakresli('text', { x: ((r.x + r.w / 2) / s + x0).toFixed(3), y: (y / s + y0).toFixed(3), 'font-size': (velkost / s).toFixed(3) }).textContent = riadok;
+            });
         });
     };
 
