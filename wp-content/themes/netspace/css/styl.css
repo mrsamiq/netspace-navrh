@@ -2789,8 +2789,8 @@ body .uv-kontakt-pobocka {
     --uv-karta: var(--ns-ruzova);
     --uv-karta-tmava: var(--ns-ruzova-tmava);
     padding: 30px;
-    border: 2px solid var(--uv-karta);
-    border-radius: 28px;
+    border: 1px solid #EDEDF3;
+    border-radius: 20px;
     background: linear-gradient(135deg, #FFFFFF 0%, #FAFBFC 100%);
     box-shadow: 0 1px 2px rgba(45, 66, 85, .03), 0 4px 12px -8px rgba(45, 66, 85, .08);
 }
@@ -3099,14 +3099,9 @@ body .uv-sekcia-odkaz:hover {
         font-size: clamp(22px, 7.2vw, 28px);
     }
 
-    body .uv-kontakt-linka {
-        padding: 22px;
-        border-radius: 22px;
-    }
-
+    body .uv-kontakt-linka,
     body .uv-kontakt-pobocka {
         padding: 22px;
-        border-radius: 22px;
     }
 }
 
