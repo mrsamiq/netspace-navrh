@@ -794,6 +794,17 @@ body .ns-sercar .ns-serv[style*="2d4255"] {
     background: #213C92 !important;
 }
 
+body a:hover,
+body a:focus,
+body footer a:hover,
+body .ns-content p a:hover,
+body .blog-side-feed a.read-more:hover,
+body .ns-table tr td a:hover,
+body .ns-table tr td span:hover,
+body .btn-ser-con span:hover {
+    text-decoration: none;
+}
+
 body .ns-sercar .ns-serv .c1,
 body .ns-sercar .ns-serv .c2 {
     display: none;
@@ -2021,8 +2032,6 @@ body footer a {
 
 body footer a:hover {
     color: #fff;
-    text-decoration: underline;
-    text-underline-offset: 4px;
 }
 
 body footer .footer-widget u {
@@ -2588,10 +2597,6 @@ body a.uv-od-cena-suma {
     text-decoration: none;
 }
 
-body a.uv-od-cena-suma:hover {
-    text-decoration: underline;
-}
-
 body .uv-dvojica-kontakt {
     display: flex;
     flex-direction: column;
@@ -2842,7 +2847,6 @@ body .uv-kontakt-telefon {
 
 body .uv-kontakt-telefon:hover {
     color: var(--uv-karta);
-    text-decoration: underline;
 }
 
 body .uv-kontakt-sms {
@@ -2875,7 +2879,6 @@ body .uv-kontakt-linka p a {
 
 body .uv-kontakt-linka p a:hover {
     color: var(--uv-karta);
-    text-decoration: underline;
 }
 
 body .uv-kontakt-linka .uv-tlacidlo {
@@ -2981,7 +2984,6 @@ body .uv-sekcia-odkaz {
 
 body .uv-sekcia-odkaz:hover {
     color: var(--ns-ruzova-tmava);
-    text-decoration: underline;
 }
 
 @media (max-width:1180px) {
@@ -4235,9 +4237,6 @@ body .ns-content .ns-porucha-sms {
 
 body .ns-content a.ns-porucha-cislo:hover {
     color: var(--ns-karta);
-    text-decoration: underline;
-    text-decoration-thickness: 3px;
-    text-underline-offset: 6px;
 }
 
 body .ns-content a.ns-porucha-tlacidlo {
@@ -4286,8 +4285,6 @@ body .ns-content h2 + a.ns-porucha-mail {
 
 body .ns-content a.ns-porucha-mail:hover {
     color: var(--ns-base);
-    text-decoration: underline;
-    text-underline-offset: 5px;
 }
 
 body section.ns-content .ns-bez-boku {
